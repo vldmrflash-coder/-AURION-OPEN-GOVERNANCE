@@ -96,6 +96,6 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [JULIA777 Research Framework](docs/JULIA777_RESEARCH_FRAMEWORK.md) — source-grounded workflow for separating archive claims from independently verified facts.
 - [JULIA777 Claim Audit Pilot](data/JULIA777_CLAIM_AUDIT_PILOT.csv) — ten priority claims with external status and next verification steps.
 
-- [Efremov Source Dossiers 081–090](docs/EFREMOV_ARTICLE_DOSSIERS_081_090.md) — source-faithful reconstruction with 55 atomic claims and 57 extracted internal links.
+- [Efremov Source Dossiers 081–090](docs/EFREMOV_ARTICLE_DOSSIERS_081_090.md) — source-faithful reconstruction with 57 atomic claims and 57 extracted internal links.
 - [Efremov 081–090 Claim Register](data/EFREMOV_081_090_CLAIM_REGISTER.csv) — atomic claims and verification requirements.
 - [Efremov 081–090 Link Review](data/EFREMOV_081_090_LINK_REVIEW.csv) — 57 G1 hyperlink occurrences and 47 distinct targets.
