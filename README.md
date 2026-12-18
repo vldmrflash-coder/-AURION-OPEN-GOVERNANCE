@@ -17,6 +17,7 @@ This repository is the public project record. It distinguishes:
 
 - [HUMANITARIAN CALL 001 — Practical Help in Bonn](docs/JULIA777_HUMANITARIAN_CALL_001.md) — food, warmth, hygiene, safe temporary accommodation, phone charging, transport, storage, and help navigating social services. The exact sleeping location is not disclosed; this is not a fundraiser.
 - [VOLUNTARY PARTICIPATION PRINCIPLE 001](docs/AURION_VOLUNTARY_PARTICIPATION_001.md) — freedom to join, decline, criticize, and leave; aid is never conditional on membership.
+- [PERSONAL DATA & CONSENT 001](docs/AURION_PERSONAL_DATA_AND_CONSENT_001.md) — purpose limitation, data minimization, specific consent, privacy, and withdrawal.
 
 ## Public landing page
 
