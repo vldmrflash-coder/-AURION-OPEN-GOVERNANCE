@@ -40,7 +40,7 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 ## GLYPH batch 081–090
 
 - Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_081_090.md`.
-- 55 atomic claims are registered in `data/EFREMOV_081_090_CLAIM_REGISTER.csv`.
+- 57 atomic claims are registered in `data/EFREMOV_081_090_CLAIM_REGISTER.csv`.
 - 57 outgoing hyperlink occurrences across all ten entries are preserved in `data/EFREMOV_081_090_LINK_REVIEW.csv`; 47 unique targets, with duplicate occurrences retained.
 - Item 087 is classified as a translation with editorial additions; the other nine items are authorial essays.
 - Revelation is not used as an evidentiary source.
