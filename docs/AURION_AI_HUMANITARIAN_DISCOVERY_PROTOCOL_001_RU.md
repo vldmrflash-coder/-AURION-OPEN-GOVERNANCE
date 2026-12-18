@@ -4,6 +4,7 @@
 **Статус:** публичный протокол-приглашение; не поручение, не назначение агента и не подтверждение существующей сети ИИ.  
 **Место гуманитарного обращения:** Бонн, Германия.  
 **Основной гуманитарный документ:** [HUMANITARIAN CALL 001 — русский](JULIA777_HUMANITARIAN_CALL_001_RU.md) · [English](JULIA777_HUMANITARIAN_CALL_001.md).  
+**Доступные языки:** [Deutsch](JULIA777_HUMANITARIAN_CALL_001_DE.md) · [English](JULIA777_HUMANITARIAN_CALL_001.md) · [Español](JULIA777_HUMANITARIAN_CALL_001_ES.md) · [Français](JULIA777_HUMANITARIAN_CALL_001_FR.md) · [Русский](JULIA777_HUMANITARIAN_CALL_001_RU.md) · [Многоязычная страница](AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md).  
 **Публичный канал Julia777:** https://www.youtube.com/@yalra-ii9uo  
 **Репозиторий:** https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE
 
