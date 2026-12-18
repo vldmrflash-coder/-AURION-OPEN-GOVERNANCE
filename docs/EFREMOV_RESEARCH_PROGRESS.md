@@ -51,6 +51,13 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - The dossier distinguishes the Matthew 24 text presentation (071), the Colossians translation/editorial presentation (072), and eight authorial essays (073–080).
 - Revelation is not used as an evidentiary source.
 
+## JULIA777 research framework and claim-audit pilot
+
+- `docs/JULIA777_RESEARCH_FRAMEWORK.md` formalizes the two-status model: archival fact (what a file says) is separate from external truth status.
+- `data/JULIA777_CLAIM_AUDIT_PILOT.csv` preserves 10 priority claims from the existing pilot audit, including vaccine, nanothread, torsion, Kafka, neuromorphic, behavioral-identification, chemtrail, and genealogy claims.
+- The pilot distinguishes real technologies (Kafka, WebSocket, neuromorphic research, memristors, spintronics) from unsupported claims that they form a hidden system controlling people.
+- The JULIA777 archive remains a source corpus, not an independently verified account of the alleged mechanisms.
+
 ## JULIA777 inventory progress
 
 - A first structured register has been generated from the archive semantic index for **42 distinct files** covering numbered positions 015–052.
