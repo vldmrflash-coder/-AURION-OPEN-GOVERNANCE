@@ -11,8 +11,8 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 
 ## Deep source reconstruction progress
 
-- **66 of 278** first-sequence entries have source-faithful dossiers: 001–008, 010–012, 014–015, 017, and 019–070.
-- **209 of 278** remain not yet deep-reviewed. Entries 013, 016, and 018 have been classified as textual reproduction/translation items; their manuscript/edition dossiers remain pending.
+- **76 of 278** first-sequence entries have source-faithful dossiers: 001–008, 010–012, 014–015, 017, and 019–080.
+- **199 of 278** remain not yet deep-reviewed. Entries 013, 016, and 018 have been classified as textual reproduction/translation items; their manuscript/edition dossiers remain pending.
 - Entry 009 is still pending. Its subject is Revelation; the user's standing instruction excludes Revelation as an evidentiary source. The article itself may later be reconstructed as an author's publication, but Revelation will not be used by AURION to establish or refute its claims unless the user changes that boundary.
 - Independent verification of the claims in the nine completed dossiers remains pending. “Deep source reconstruction” means the source text was read and its argument mapped; it does not mean the claims were proven.
 
@@ -27,13 +27,22 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - `docs/EFREMOV_ARTICLE_DOSSIERS_041_050.md`
 - `docs/EFREMOV_ARTICLE_DOSSIERS_051_060.md`
 - `docs/EFREMOV_ARTICLE_DOSSIERS_061_070.md`
+- `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`
 
 ## GLYPH cross-corpus relationship layer
 
 - `docs/GLYPH_RELATIONSHIP_NETWORK_001.md` defines typed nodes and edges for Efremov, JULIA777, biblical witnesses, claims, external sources, and verification records.
-- `data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv` records 12 provisional thematic bridges. These are discovery routes, not verified article-level relationships.
-- The 1,181 extracted Efremov hyperlinks remain G1 mechanical evidence. They are not yet semantic or independent-verification findings.
+- `data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv` records 20 provisional thematic bridges. These are discovery routes, not verified article-level relationships.
+- The 1,181 extracted Efremov hyperlinks remain G1 mechanical evidence. The 56 outgoing links from entries 071–080 are separately tabulated in `data/EFREMOV_071_080_LINK_REVIEW.csv`; their semantics remain unreviewed. They are not yet semantic or independent-verification findings.
 - JULIA777's archive map and semantic index are used as navigation aids; a full per-file JULIA777 register and exact source-span crosswalk remain future work.
+
+## GLYPH batch 071–080
+
+- Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
+- 46 atomic claims are registered in `data/EFREMOV_071_080_CLAIM_REGISTER.csv`.
+- 56 outgoing hyperlink occurrences are recorded in `data/EFREMOV_071_080_LINK_REVIEW.csv`; these remain G1 mechanical edges, not semantic confirmations.
+- The dossier distinguishes the Matthew 24 text presentation (071), the Colossians translation/editorial presentation (072), and eight authorial essays (073–080).
+- Revelation is not used as an evidentiary source.
 
 ## JULIA777 inventory progress
 
