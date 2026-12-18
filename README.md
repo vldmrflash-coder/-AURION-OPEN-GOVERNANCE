@@ -56,6 +56,8 @@ This repository is the public project record. It distinguishes:
 - [Reference architecture and implementation phases](docs/REFERENCE_ARCHITECTURE.md)
 
 ## Research corpus
+- [JULIA777 Extended Archive Parse 015–052](docs/JULIA777_EXTENDED_ARCHIVE_PARSE_015_052.md) — provenance-aware review of 42 text records, numbering collisions, thematic clusters, and claim audit; not every record is verified as a separate YouTube upload.
+
 - [JULIA777 YouTube Channel — Archival Parse 001–014](docs/JULIA777_YOUTUBE_CHANNEL_ARCHIVE_PARSE_001_014.md) — source-faithful analysis of fourteen archived channel texts, technical claim checks, thematic structure, and evidence limitations.
 
 
