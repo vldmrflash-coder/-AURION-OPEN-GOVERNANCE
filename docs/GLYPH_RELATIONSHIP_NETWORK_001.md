@@ -37,6 +37,16 @@ Counts in the archive refer to different inventory units and snapshots: 52 JULIA
 
 The present public crosswalk uses the archive map and semantic index as navigation aids. It does not publish private full texts or certify their factual claims.
 
+## 2A. Complete source graph datasets
+
+The current machine-readable GLYPH layer now contains:
+- **306 Efremov article nodes** in `data/GLYPH_EFREMOV_306_NODE_REGISTER.csv`;
+- **1,181 extracted Efremov hyperlink edges** in `data/GLYPH_EFREMOV_306_EDGE_LIST.csv`;
+- **279 archive-entry nodes** in `data/GLYPH_JULIA777_ARCHIVE_NODE_REGISTER.csv`;
+- **38 provisional cross-corpus thematic bridges** in `data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv`.
+
+The 1,181 edges are all typed `EXPLICIT_HYPERLINK` at G1 mechanical status. The source extraction label is preserved separately. The node register includes every catalogue item, but node existence does not imply full-text review. The Julia archive node register preserves all entries, including Efremov materials, images, and supporting files; the category field determines corpus role. Eight filenames are visibly corrupted in the catalogue's encoding and remain preserved/flagged pending ZIP central-directory reconciliation.
+
 ## 3. Typed node model
 
 Every graph node must have a stable ID and provenance.
