@@ -35,6 +35,12 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - The 1,181 extracted Efremov hyperlinks remain G1 mechanical evidence. They are not yet semantic or independent-verification findings.
 - JULIA777's archive map and semantic index are used as navigation aids; a full per-file JULIA777 register and exact source-span crosswalk remain future work.
 
+## JULIA777 inventory progress
+
+- A first structured register has been generated from the archive semantic index for **42 distinct files** covering numbered positions 015–052.
+- Four positions (034, 035, 036, 037) each have two distinct filenames; these are intentionally not collapsed.
+- The register is summary-derived, not a substitute for reading the original article files. Positions 001–014 and event/external files still require a separate exact manifest and source-level ingestion.
+
 ## Machine-readable tracking
 
 - `data/EFREMOV_278_DOSSIER_REGISTER.csv` — exact titles, displayed dates, source URLs, EPUB paths, per-entry source hashes, approximate body sizes, internal-link counts, provisional content classes, and dossier status.
