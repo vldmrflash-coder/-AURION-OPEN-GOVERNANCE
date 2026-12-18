@@ -46,6 +46,8 @@ This repository is the public project record. It distinguishes:
 
 ## Pyotr Vladimirovich Efremov — dedicated research corpus
 
+- [Current dossier progress and review boundaries](docs/EFREMOV_RESEARCH_PROGRESS.md)
+
 - [Author-centered research framework](docs/EFREMOV_AUTHOR_RESEARCH_FRAMEWORK.md)
 - [306-item corpus structure and inspection findings](docs/EFREMOV_306_CORPUS_STRUCTURE.md)
 - [Machine-readable 306-item article catalog](data/EFREMOV_306_ARTICLE_CATALOG.csv)
