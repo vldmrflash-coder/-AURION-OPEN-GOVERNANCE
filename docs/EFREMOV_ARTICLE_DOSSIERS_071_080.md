@@ -206,7 +206,7 @@ The spiritual dwelling is said to be created by hearing and doing the words of M
 | ID | Proposition | Type | Status |
 |---|---|---|---|
 | 075-C01 | Chuvash «Йăва» means “nest” | Lexical | **CHECKABLE** — confirm spelling, pronunciation, inflection, and semantic range in authoritative Chuvash sources. |
-| 075-C02 | Biblical “Eve” historically derives from Chuvash «Йăва» | Comparative etymology | **NOT ESTABLISHED** — phonetic resemblance does not establish historical descent or borrowing. |
+| 075-C02 | Biblical “Eve” historically derives from Chuvash «Йăва» | Comparative etymology | **SUPPORTED LEXICALLY / ETYMOLOGY NOT ESTABLISHED** — the Chuvash dictionary confirms «йăва» means “nest”; this does not establish that the biblical name Eve derives from it. |
 | 075-C03 | Sirach 36 and Zephaniah 3:12–13 identify Eve's personal name as “nest” | Textual / exegesis | **NOT ESTABLISHED** — imagery of nesting or dwelling is not automatically an etymology or personal-name identification. |
 | 075-C04 | The spiritual dwelling formed through obedience can be symbolized as a nest or bride | Theology / allegory | **AUTHOR'S SYMBOLIC MODEL**. |
 | 075-C05 | The soul is represented as a feminine figure that must be guarded by the human person | Theology / anthropology | **AUTHOR'S MODEL** — not a literal account of human anatomy or gender. |
@@ -250,7 +250,7 @@ The article also claims that competing words and “double names” damage the m
 | ID | Proposition | Type | Status |
 |---|---|---|---|
 | 076-C01 | «Воля» is an important concept in the author's theology of obedience and moral agency | Theology / ethics | **FAITHFUL DESCRIPTION OF THE AUTHOR'S MODEL**. |
-| 076-C02 | «Свобода» is absent from all ancient Slavonic Scripture | Textual / lexical | **NOT ESTABLISHED; INTERNALLY TENSIONED** — the author later says it enters the New Testament through Paul. Exact corpus, witnesses, and forms must be defined. |
+| 076-C02 | «Свобода» is absent from all ancient Slavonic Scripture | Textual / lexical | **INTERNALLY INCONSISTENT; BROADER ABSENCE CLAIM CONTRADICTED** — the author later says it enters the New Testament through Paul. Historical lexicographic sources attest Old Church Slavonic «свобода»; the exact claim about particular Gospel witnesses still requires corpus-level collation. |
 | 076-C03 | The word «свобода» was deliberately introduced by a hostile “enemy” | Historical motive | **NOT ESTABLISHED** — no documentary evidence of a deliberate actor or motive is supplied. |
 | 076-C04 | Alternative names and synonyms damage the mind and form the basis of schizophrenia | Medical / cognitive | **UNSUPPORTED AND NOT A CLINICAL FACT**. |
 | 076-C05 | Old/new wineskins symbolize spiritual coverings formed through obedience to God's Word | Theology / allegory | **AUTHOR'S THEOLOGICAL MODEL**. |
@@ -364,11 +364,11 @@ The second part proposes that Chuvash «несĕль» (“breed/kind”) explai
 
 | ID | Proposition | Type | Status |
 |---|---|---|---|
-| 079-C01 | Matthew 23:35 contains a difficult identification of Zechariah son of Berechiah | Textual / historical | **GENUINE QUESTION FOR TEXTUAL-HISTORICAL REVIEW** — it requires careful comparison of the Gospel wording and historical candidates. |
+| 079-C01 | Matthew 23:35 contains a difficult identification of Zechariah son of Berechiah | Textual / historical | **GENUINE TEXTUAL-HISTORICAL DIFFICULTY CONFIRMED** — scholarly commentaries note the variant “son of Barachias,” its omission in some witnesses, and the identification problem with Zechariah son of Jehoiada. This difficulty does not prove a deliberate insertion or a false book. |
 | 079-C02 | The phrase “an angel speaking within me” proves that Zechariah was a ventriloquist or medium | Exegesis / historical accusation | **NOT ESTABLISHED** — a prophetic-dialogue formula does not by itself prove ventriloquism or fraudulent prophecy. |
 | 079-C03 | The Book of Zechariah is a false or satanic book and should be removed from Christian reading | Theology / canon polemic | **AUTHOR'S CONCLUSION** — not established by the cited phrase. |
 | 079-C04 | Chuvash «несĕль» can be translated as “breed/kind” | Lexical | **CHECKABLE** — verify dictionary senses, grammar, and context. |
-| 079-C05 | Russian «суть/сущность» historically derives from or is equivalent to Chuvash «несĕль» | Comparative etymology | **NOT ESTABLISHED** — semantic resemblance does not demonstrate historical descent. |
+| 079-C05 | Russian «суть/сущность» historically derives from or is equivalent to Chuvash «несĕль» | Comparative etymology | **NOT ESTABLISHED** — the lexical meaning “nest” is confirmed, but semantic resemblance does not demonstrate historical descent or borrowing. |
 | 079-C06 | Different nations have different inherent spiritual “breeds” tied to religion, ancestry, or physical characteristics | Ethnic / anthropological generalization | **UNSUPPORTED AND DISCRIMINATORY** — no collective essentialism or inherited moral character is adopted by AURION. |
 | 079-C07 | Christians must preserve a separate “breed” and avoid mixing with other peoples | Normative / ethnic claim | **REJECTED AS A FACTUAL OR GOVERNANCE PRINCIPLE** — spiritual identity does not establish biological or ethnic hierarchy. |
 
@@ -412,7 +412,7 @@ The text also contains a practical moral warning: stop speculative exploration b
 | 080-C03 | The human soul is located in blood, while a second “animal soul” is located in the gut | Anatomy / metaphysics | **UNSUPPORTED AS AN ANATOMICAL CLAIM** — no reproducible physiological evidence is supplied. |
 | 080-C04 | The cerebral cortex is a “serpent brain” and cortical thinking is serpent thinking | Neuroscience / metaphor | **NOT A SCIENTIFIC DESCRIPTION** — metaphor must not be treated as neuroanatomy. |
 | 080-C05 | The biblical “worm that does not die” means the human intestine or a second soul | Exegesis / anatomy | **AUTHOR'S SYMBOLIC INTERPRETATION**, not established by the text or biology. |
-| 080-C06 | Chuvash «ăман» and “mammon” share a historical etymology | Comparative etymology | **NOT ESTABLISHED** — sound resemblance and letter rearrangement do not demonstrate derivation. |
+| 080-C06 | Chuvash «ăман» and “mammon” share a historical etymology | Comparative etymology | **LEXICAL COMPONENT CONFIRMED; ETYMOLOGY UNSUPPORTED** — Chuvash «ăман» denotes an earthworm; that lexical fact does not establish a historical relation to “mammon.” |
 | 080-C07 | “Mammon” in Matthew 6:24 refers specifically to the stomach or intestines | Biblical interpretation | **AUTHOR'S ALLEGORY** — not the ordinary lexical meaning established by the passage. |
 | 080-C08 | The body/serpent model can explain schizophrenia, voices, spiritual attack, or unusual experiences | Medical / mental health | **NOT ESTABLISHED AND NOT A DIAGNOSTIC MODEL** — do not use it to diagnose or explain a person's symptoms. |
 
@@ -468,6 +468,24 @@ The ten entries should not be read as unrelated essays. Their internal structure
 3. Article 077 reads a past-tense phrase as denial of Christ's present existence; this is not compelled by ordinary grammar.
 4. Article 079 moves from prophetic-dialogue language to an accusation of ventriloquism without a demonstrated mechanism.
 5. Article 080 moves from theological imagery to claims about skin, blood, gut, and brain; the latter are not established scientific claims.
+
+## External lexical and textual checks
+
+A limited independent check was performed after source reconstruction:
+
+1. Chuvash «йăва» is attested with the meaning “nest” in the Chuvash–Russian dictionary (1982) and the 17-volume Ashmarin dictionary. This supports the lexical observation in 075-C01, but not the proposed derivation of the biblical name Eve from Chuvash.
+2. Chuvash «ăман» is recorded as an earthworm (with regional/local senses). This supports the lexical component in article 080, but not the proposed etymological link to “mammon.”
+3. Historical lexicographic sources attest Old Church Slavonic «свобода» (including citations to Clozian and Supraslian materials in Vasmer; Sreznevsky records old usage). This challenges the broad claim that the word/concept is absent from ancient Slavonic texts. The precise claim about each specific Gospel witness still requires corpus collation.
+4. Matthew 23:35 is a genuine textual-historical difficulty: scholarly commentaries discuss the “son of Barachias” wording, its omission in some witnesses, and the identification problem with Zechariah son of Jehoiada. That difficulty does not establish Efremov's conclusion that Zechariah was a ventriloquist or that the whole book is fraudulent.
+
+**External references**
+- Chuvash–Russian dictionary (1982), «йăва»: https://www.samahsar.chuvash.org/article/7403.link
+- Ashmarin dictionary, «йăва»: https://www.ru.samahsar.chuvash.org/article/164582.link
+- Chuvash dictionary, «ăман»: https://ru.samah.chv.su/s/8/%C4%83%D0%BC%D0%B0%D0%BD
+- Vasmer, «свобода»: https://lexicography.online/etymology/vasmer/%D1%81/%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0
+- Sreznevsky, Materials for the Dictionary of Old Russian: https://etymolog.ruslang.ru/doc/sreznevskijR-S.pdf
+- Cambridge Greek Testament Commentary, Matthew 23:35: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/matthew/23/35
+- Religious Studies Center, “The Confusing Case of Zacharias”: https://rsc.byu.edu/vol-14-no-2-2013/confusing-case-zacharias
 
 ## GLYPH batch metrics
 
