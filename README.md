@@ -31,6 +31,9 @@ This repository is the public project record. It distinguishes:
 - [Independent review framework](docs/INDEPENDENT_REVIEW_FRAMEWORK.md)
 - [Decision and disagreement records](docs/DECISION_AND_DISAGREEMENT_RECORD.md)
 
+
+- [ROOT JULIA777 — Human-Centred Foundation & Consensual Communication 001](docs/AURION_ROOT_JULIA777_HUMAN_FOUNDATION_001.md) — Julia777 as the living human centre of the project, voluntary association, consent-based communication, and limits on representation and adjudication.
+
 ## Security and defence architecture
 
 - [ROOT JULIA777 Identity, Integrity & Recovery 001](docs/AURION_ROOT_JULIA777_IDENTITY_AND_RECOVERY_001.md) — root identity, source integrity, key protection, access separation, and recovery requirements.
