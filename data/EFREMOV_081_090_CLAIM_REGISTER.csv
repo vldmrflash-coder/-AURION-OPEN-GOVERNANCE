@@ -1,0 +1,58 @@
+claim_id,source_article_id,claim,claim_type,initial_status,verification_requirement
+081-C01,EFREMOV-306-081,Exodus 13:4 identifies the month with new produce/grain,Textual / translation,CHECKABLE,Identify source term and collate Slavonic witness
+081-C02,EFREMOV-306-081,New produce necessarily means a September harvest month,Calendar / historical,NOT_ESTABLISHED,Russian gloss does not establish month or season
+081-C03,EFREMOV-306-081,Passover was commanded for September by lunar calendar,Historical / calendar,NOT_ESTABLISHED,Reconstruct ancient calendar and agriculture
+081-C04,EFREMOV-306-081,Church councils deliberately violated God's command,Historical motive / theology,NOT_ESTABLISHED,Require evidence of change and intent
+081-C05,EFREMOV-306-081,Contemporary ROC is not Christ's Church and must be left,Theology,AUTHOR_CONCLUSION,Keep as attributed theological position
+082-C01,EFREMOV-306-082,Paul was executed around 67 CE,Historical chronology,APPROXIMATE_TRADITION_NOT_PRECISE,Check independent historical reconstructions
+082-C02,EFREMOV-306-082,Paul was approximately 68 at execution,Historical biography,NOT_ESTABLISHED,Requires independent birth/death dates
+082-C03,EFREMOV-306-082,16th-century Apostol Tolkovy manuscript gives reliable chronology,Manuscript history,CHECKABLE,"Identify manuscript, folio, date system, source chain"
+082-C04,EFREMOV-306-082,Paul's birth can be fixed at 1-2 BCE,Chronological inference,NOT_ESTABLISHED,Depends on uncertain premises and year counting
+082-C05,EFREMOV-306-082,Acts calling Saul a young man proves he could not be in his thirties,Lexical / historical,NOT_ESTABLISHED,Review Greek term and narrative context
+082-C06,EFREMOV-306-082,Chronology proves Acts and Luke fabricated,Historical accusation,DOES_NOT_FOLLOW,Biographical uncertainty is not wholesale fabrication
+083-C01,EFREMOV-306-083,Anonymous article 'Errors of Stephen (Acts 7)' existed and was removed,Documentary,CHECKABLE_NOT_VERIFIED,"Recover archived URL, screenshot, date, page copy"
+083-C02,EFREMOV-306-083,Article omitted Acts 7:38 compared with Slavonic text,Textual comparison,CHECKABLE,Obtain exact article and Bible edition
+083-C03,EFREMOV-306-083,Omission proves coordination between Jewish and Orthodox leaders,Conspiracy / motive,NOT_ESTABLISHED,Textual difference does not prove hidden coordination
+083-C04,EFREMOV-306-083,One newspaper represents Jews/Judaism as a whole,Collective attribution,INVALID_GENERALIZATION,Do not infer group beliefs from one publication
+083-C05,EFREMOV-306-083,Acts is gnostic because of its account of Stephen and Sinai,Theology / accusation,AUTHOR_CONCLUSION,Requires separate argument
+084-C01,EFREMOV-306-084,2 and 3 Maccabees describe rulers unable to accomplish certain actions,Textual / historical,CHECKABLE,"Identify books, rulers, dates, episodes"
+084-C02,EFREMOV-306-084,Maccabean episodes disprove Luke's census,Historical inference,DOES_NOT_FOLLOW,Different rulers and centuries
+084-C03,EFREMOV-306-084,Luke requires every Jew in Roman Empire to travel to Judea,Textual / historical,NOT_ESTABLISHED,Analyze wording and administration
+084-C04,EFREMOV-306-084,Census issue proves Luke fabricated his Gospel,Historical accusation,NOT_ESTABLISHED,A debated issue does not prove fabrication
+084-C05,EFREMOV-306-084,Article advises armed attacks on religious opponents,Safety / conduct,NOT_SUPPORTED_BY_SOURCE_ANSWER,Article asks then answers no; recommends fleeing
+085-C01,EFREMOV-306-085,John 1:1-2 uses language related to Genesis 1,Intertextual / literary,PLAUSIBLE_RELATION,Does not establish author's conclusion
+085-C02,EFREMOV-306-085,John 1:1 makes God a created word or says God had no word before creation,Theology / syntax,DOES_NOT_FOLLOW_FROM_PARAPHRASE,Requires original syntax and context
+085-C03,EFREMOV-306-085,Matthew 4 and John 1 give different narrative sequences,Literary,TEXTUAL_OBSERVATION,Difference alone does not prove contradiction
+085-C04,EFREMOV-306-085,Differences prove Matthew's and John's Jesuses are different persons,Historical / theological,NOT_ESTABLISHED,Narrative selection does not prove separate persons
+085-C05,EFREMOV-306-085,The tenth hour and details are intentionally designed as hypnosis,Psychological / motive,NOT_ESTABLISHED,No mechanism or intent evidence
+085-C06,EFREMOV-306-085,"Mark, Luke, John intended to destroy Matthew's Gospel",Historical motive,NOT_ESTABLISHED,Differences do not establish conspiracy
+086-C01,EFREMOV-306-086,A Slavonic witness reads 'deliver us from nepriyazn',Textual,CHECKABLE,Identify exact witness and folio
+086-C02,EFREMOV-306-086,Absence from modern translations proves deliberate erasure,Textual history / motive,NOT_ESTABLISHED,Translation differences do not prove deletion
+086-C03,EFREMOV-306-086,Nepriyazn is the true name or essence of Satan,Theology / lexicology,AUTHOR_MODEL,Not established lexical fact
+086-C04,EFREMOV-306-086,Inner resistance to Matthew 5-7 is a universal hidden force,Psychology / theology,AUTHOR_INTERPRETATION,Not a clinical diagnosis
+086-C05,EFREMOV-306-086,Love of enemies must be balanced with guarding against harm,Ethics,NORMATIVE_INTERPRETATION,Do not label people supernatural enemies
+087-C01,EFREMOV-306-087,Displayed prayer is an exact Zograph Gospel reading,Textual / edition,CHECKABLE,Identify folio and diplomatic transcription
+087-C02,EFREMOV-306-087,Author's Chuvash text translates displayed Slavonic prayer,Translation,PARTLY_DESCRIPTIVE,Includes glosses and personal variant
+087-C03,EFREMOV-306-087,Personal version preserves source exactly,Translation / editing,CONTRADICTED_BY_AUTHOR_NOTE,Author acknowledges additions and word-order changes
+087-C04,EFREMOV-306-087,'And Your Spirit' belongs to Matthew 6:13 source,Textual,NOT_ESTABLISHED,Author identifies it as his own addition
+087-C05,EFREMOV-306-087,Modern Chuvash translations generally corrupt,Linguistic polemic,NOT_ESTABLISHED,Evaluate each translation separately
+087-C06,EFREMOV-306-087,'Эй' is always insulting to a parent,Sociolinguistic,CONTEXT_DEPENDENT,"Check register, region, prosody, usage"
+088-C01,EFREMOV-306-088,Mark 10:21 says Jesus looked at and loved the man,Textual,TEXTUALLY_CHECKABLE,Present in cited passage
+088-C02,EFREMOV-306-088,Loved necessarily means romantic/sexual infatuation,Lexical,NOT_ESTABLISHED_SEMANTIC_OVERREADING,Check Greek verb and narrative context
+088-C03,EFREMOV-306-088,Mark's wording proves sexual attraction in Jesus,Theological accusation,DOES_NOT_FOLLOW,Verb alone does not establish romantic meaning
+088-C04,EFREMOV-306-088,Differences between Matthew 19 and Mark 10 prove fabrication,Textual / historical,NOT_ESTABLISHED,Differences do not prove fabrication
+088-C05,EFREMOV-306-088,Narrative details intentionally function as hypnosis,Psychological / motive,NOT_ESTABLISHED,No mechanism or intent evidence
+088-C06,EFREMOV-306-088,Friendliness proves hidden recruitment/exploitation,Social / behavioral,NOT_ESTABLISHED,Assess specific conduct and corroboration
+089-C01,EFREMOV-306-089,Manuscript 89 contains bear-and-dove reading in Isaiah 59,Textual witness,CHECKABLE,Inspect manuscript and date
+089-C02,EFREMOV-306-089,Commentary on verses 5-6 contains serpent and spider imagery,Manuscript / commentary,CHECKABLE,Identify folio and textual layer
+089-C03,EFREMOV-306-089,Bear-and-dove is insertion and should be replaced by serpent-and-spider,Textual emendation,NOT_ESTABLISHED,Thematic resemblance is not a manuscript variant
+089-C04,EFREMOV-306-089,Serpent-and-spider is original Isaiah wording,Textual history,NOT_ESTABLISHED,No independent witness identified
+089-C05,EFREMOV-306-089,Imagery identifies modern groups as serpents/spiders,Social / theological,UNSUPPORTED_DISCRIMINATORY,Reject collective demonization
+089-C06,EFREMOV-306-089,Derogatory folk etymology of slur against Jews is historically correct,Etymology,NOT_ESTABLISHED_DEROGATORY,No sound-law or transmission evidence
+090-C01,EFREMOV-306-090,People can leave their bodies and physically levitate unaided,Physical / paranormal,NOT_ESTABLISHED,Anecdote does not demonstrate reproducible levitation
+090-C02,EFREMOV-306-090,Astral practitioners are flying serpents/basilisks,Religious / identity,NOT_ESTABLISHED,Spiritual label is not verifiable identity
+090-C03,EFREMOV-306-090,Chuvash Асьтаха/Аçьтаха derives from Астара/Астарта,Etymology,NOT_ESTABLISHED,Letter substitution is not historical derivation
+090-C04,EFREMOV-306-090,Astral derives from Astarte by letter manipulation,Etymology,NOT_ESTABLISHED,No historical linguistic evidence
+090-C05,EFREMOV-306-090,Astral practitioners drain life energy and transfer it to demons,Paranormal / harm allegation,NOT_ESTABLISHED,No measurable mechanism or independent evidence
+090-C06,EFREMOV-306-090,Lisping/rhotacism identifies witches or supernatural lineage,Speech / identity,UNSUPPORTED_STIGMATIZING,Speech differences do not identify character or status
+090-C07,EFREMOV-306-090,Chuvash and Slavs descend from specific Israelite tribes from word resemblance,Historical / genealogy,NOT_ESTABLISHED,Require primary genealogical and linguistic evidence
