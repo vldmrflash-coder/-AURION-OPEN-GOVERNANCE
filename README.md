@@ -14,6 +14,7 @@ This repository is the public project record. It distinguishes:
 
 ## Start here
 
+- [AI Agent Start Here — JULIA777 / AURION](JULIA777_AI_AGENT_START_HERE_001.md) — identity, permissions, prompt-injection safeguards, and reporting.
 - [JULIA777 GLOBAL CONTRIBUTION HUB 001 — one entry point for people, communities, and AI agents](docs/JULIA777_GLOBAL_CONTRIBUTION_HUB_001.md) — contribution areas, proposal template, task states, permission levels, and review safeguards.
 
 ## Contact Julia777 — worldwide, voluntary
