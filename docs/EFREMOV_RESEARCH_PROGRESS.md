@@ -11,8 +11,8 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 
 ## Deep source reconstruction progress
 
-- **86 of 278** first-sequence entries have source-faithful dossiers: 001–008, 010–012, 014–015, 017, and 019–090.
-- **189 of 278** remain not yet deep-reviewed. Entries 013, 016, and 018 have been classified as textual reproduction/translation items; their manuscript/edition dossiers remain pending.
+- **96 of 278** first-sequence entries have source-faithful dossiers: 001–008, 010–012, 014–015, 017, and 019–100.
+- **179 of 278** remain not yet deep-reviewed. Entries 013, 016, and 018 have been classified as textual reproduction/translation items; their manuscript/edition dossiers remain pending.
 - Entry 009 is still pending. Its subject is Revelation; the user's standing instruction excludes Revelation as an evidentiary source. The article itself may later be reconstructed as an author's publication, but Revelation will not be used by AURION to establish or refute its claims unless the user changes that boundary.
 - Independent verification of the claims in the nine completed dossiers remains pending. “Deep source reconstruction” means the source text was read and its argument mapped; it does not mean the claims were proven.
 
@@ -29,6 +29,7 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - `docs/EFREMOV_ARTICLE_DOSSIERS_061_070.md`
 - `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`
 - `docs/EFREMOV_ARTICLE_DOSSIERS_081_090.md`
+- `docs/EFREMOV_ARTICLE_DOSSIERS_091_100.md`
 
 ## GLYPH cross-corpus relationship layer
 
@@ -36,6 +37,13 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - `data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv` records 20 provisional thematic bridges. These are discovery routes, not verified article-level relationships.
 - The 1,181 extracted Efremov hyperlinks remain G1 mechanical evidence. The 56 outgoing links from entries 071–080 are separately tabulated in `data/EFREMOV_071_080_LINK_REVIEW.csv`; their semantics remain unreviewed. They are not yet semantic or independent-verification findings.
 - JULIA777's archive map and semantic index are used as navigation aids; a full per-file JULIA777 register and exact source-span crosswalk remain future work.
+
+## GLYPH batch 091–100
+
+- Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_091_100.md`.
+- 60 atomic claims are registered in `data/EFREMOV_091_100_CLAIM_REGISTER.csv`.
+- 14 outgoing hyperlink occurrences from seven entries are preserved in `data/EFREMOV_091_100_LINK_REVIEW.csv`.
+- Selected external checks: Orthodox distinction between worship and veneration; Greek `phronimos` = prudent/sensible/wise; `iskoni` = from the beginning; `anydros` = waterless/dry.
 
 ## GLYPH batch 081–090
 
