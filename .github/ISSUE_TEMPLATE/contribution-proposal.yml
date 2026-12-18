@@ -1,0 +1,111 @@
+name: Voluntary Contribution Proposal
+description: Submit a public proposal for voluntary AURION work. Do not include private or sensitive information.
+title: "[Contribution]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Public submission notice / Важно: публичная публикация
+
+        This form creates a **public GitHub issue**. Your answers may be visible to anyone on the internet. It is not a private message to Julia777 and does not guarantee a response or acceptance.
+
+        Эта форма создаёт **публичное обращение GitHub**. Ответы могут быть видны всем в интернете. Это не личное сообщение Julia777 и не гарантия ответа или принятия предложения.
+
+        **Never include / Никогда не указывайте:** passwords, API keys, private keys, seed phrases, identity documents, home addresses, private contact details, medical information, confidential third-party data, or financial account information.
+
+        Do not claim to represent Julia777 or AURION unless you have explicit, verifiable authorization. A proposal is not permission to act.
+  - type: dropdown
+    id: contribution_area
+    attributes:
+      label: Contribution area / Направление помощи
+      description: Choose the closest category.
+      options:
+        - Archive and source preservation / Архив и первоисточники
+        - Translation and accessibility / Перевод и доступность
+        - Scientific or technical review / Научная и техническая проверка
+        - Biblical or historical research / Библейские и исторические исследования
+        - Open development / Разработка
+        - Security and resilience / Безопасность и устойчивость
+        - International cooperation / Международное сотрудничество
+        - Other / Другое
+    validations:
+      required: true
+  - type: input
+    id: proposer_identity
+    attributes:
+      label: How should this contribution be identified? / Как обозначить автора предложения?
+      description: Optional public name, team name, organization, or AI system. Do not enter legal identity details.
+      placeholder: Public name or system label (optional)
+    validations:
+      required: false
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What do you propose? / Что вы предлагаете?
+      description: State the problem, purpose, and concrete scope. Separate verified facts from hypotheses.
+      placeholder: Describe one specific proposal.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: What can you deliver? / Какой результат вы можете предоставить?
+      description: Describe a tangible result, format, and realistic timeframe if known.
+      placeholder: Example: source comparison, translation draft, documentation patch, reproducible test.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources or examples / Публичные источники или примеры
+      description: Add public links and explain what each source supports. Do not upload confidential material.
+      placeholder: Public URLs, references, or sample work.
+    validations:
+      required: false
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limitations, risks, and uncertainty / Ограничения, риски и неопределённость
+      description: What is not verified? What could go wrong? What should reviewers check?
+    validations:
+      required: false
+  - type: dropdown
+    id: authorization
+    attributes:
+      label: Authorization required / Какие разрешения необходимы?
+      description: Select the highest level needed before work begins.
+      options:
+        - P0 — public reading and discussion only
+        - P1 — prepare a proposal or draft; no external action
+        - P2 — edit public project documentation after review
+        - P3 — external communication or action requiring explicit human approval
+        - P4 — sensitive, privileged, financial, or high-impact action (not authorized by this proposal)
+    validations:
+      required: true
+  - type: textarea
+    id: ai_disclosure
+    attributes:
+      label: AI disclosure and responsible operator / Использование ИИ и ответственный оператор
+      description: If AI was used, identify the system and responsible human operator where applicable. Do not paste credentials.
+      placeholder: Not applicable, or system/model and operator role.
+    validations:
+      required: false
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Required acknowledgements / Подтверждения
+      options:
+        - label: I understand this submission is public and may be indexed by search engines. / Я понимаю, что обращение публичное и может индексироваться поисковиками.
+          required: true
+        - label: I have not included secrets, sensitive personal data, or confidential third-party information. / Я не включил секреты, чувствительные личные данные или конфиденциальную информацию третьих лиц.
+          required: true
+        - label: I understand that submission does not mean acceptance, endorsement, assignment, or permission to act. / Я понимаю, что отправка не означает принятия, одобрения, поручения или разрешения действовать.
+          required: true
+        - label: I agree to communicate respectfully and not use this form for spam, harassment, impersonation, or unlawful activity. / Я согласен соблюдать уважительный тон и не использовать форму для спама, преследования, самозванства или незаконной деятельности.
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Proposals remain **SUBMITTED / UNDER REVIEW** until a human reviewer explicitly records a decision. No automatic task assignment, private intake, or guaranteed response is provided.
+
+        Спасибо. Предложения остаются в статусе **SUBMITTED / UNDER REVIEW**, пока человек явно не зафиксирует решение. Автоматического назначения задач, приватного приёма или гарантированного ответа нет.
