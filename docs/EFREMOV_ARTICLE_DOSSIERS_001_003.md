@@ -175,7 +175,7 @@ The article's primary research question is the relationship between Genesis 10 a
 **Displayed date:** 13 Sep 2019  
 **Original URL recorded in EPUB:** https://m.vk.ru/@totalrecall2019-satana-ili-po-inomu-nepriyazn-pochemu-nepriyazn  
 **Source locator:** OEBPS/article-003.xhtml  
-**Source text SHA-256:** 6695d... (see the exact full digest in the 278-item dossier register)  
+**Source text SHA-256:** a02b507f687581f1c8f77276732784776664bdc3efa402f8f47e8459b6b07279  
 **AURION locator:** paragraphs 1–46; main lexical/textual argument at paragraphs 3, 11–25; theological synthesis at paragraphs 26–42.
 
 ### A. Author's central thesis — faithful reconstruction
