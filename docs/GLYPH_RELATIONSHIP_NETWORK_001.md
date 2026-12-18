@@ -143,6 +143,10 @@ These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsemen
 
 The first independent checks confirm two Chuvash lexical observations («йăва» = nest; «ăман» = earthworm) while leaving the proposed cross-language etymologies unproven. Historical lexicographic sources attest Old Church Slavonic «свобода», challenging the broad absence claim in article 076. Matthew 23:35 is a real textual-historical difficulty, not proof of the author's full fraud hypothesis. Full source list and qualifications are in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
 
+## JULIA777 claim-audit pilot
+
+The companion framework `docs/JULIA777_RESEARCH_FRAMEWORK.md` defines a two-status model: what the archive says versus what independent evidence supports. The ten-row pilot dataset `data/JULIA777_CLAIM_AUDIT_PILOT.csv` records priority claims about vaccines, nanothreads, neuromorphic systems, torsion fields, Kafka, behavior-based identification, chemtrails, and genealogy. Real software and computing research are not treated as proof of the larger hidden-control claims.
+
 ## 10. Implementation sequence
 
 1. Preserve the 306-item catalogue and 1,181-link extraction as immutable source-derived datasets.
