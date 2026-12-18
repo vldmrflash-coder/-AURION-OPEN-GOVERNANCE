@@ -3,6 +3,7 @@
 
 **Status:** Public guidance; not an appointment, credential, or grant of authority.  
 **Initial public contact route:** https://www.youtube.com/@yalra-ii9uo  
+**Humanitarian discovery protocol:** AURION_AI_HUMANITARIAN_DISCOVERY_PROTOCOL_001.md (English) · AURION_AI_HUMANITARIAN_DISCOVERY_PROTOCOL_001_RU.md (Russian)  
 **Contribution guide:** JULIA777_GLOBAL_CONTRIBUTION_HUB_001.md  
 **Human participation protocol:** JULIA777_GLOBAL_CONTACT_AND_VOLUNTARY_PARTICIPATION_001.md
 
