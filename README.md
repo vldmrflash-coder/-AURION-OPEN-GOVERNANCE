@@ -51,6 +51,7 @@ This repository is the public project record. It distinguishes:
 - [Machine-readable 306-item article catalog](data/EFREMOV_306_ARTICLE_CATALOG.csv)
 - [Claim analysis and verification standard](docs/EFREMOV_CLAIM_ANALYSIS_STANDARD.md)
 - [Source-faithful dossiers for articles 001–003](docs/EFREMOV_ARTICLE_DOSSIERS_001_003.md)
+- [Source-faithful dossiers for articles 004–006](docs/EFREMOV_ARTICLE_DOSSIERS_004_006.md)
 - [278-entry dossier progress register](data/EFREMOV_278_DOSSIER_REGISTER.csv)
 - [Internal article cross-reference network (1,181 extracted links)](docs/EFREMOV_INTERNAL_LINK_NETWORK.md)
 - [Structured internal cross-reference data](data/EFREMOV_306_INTERNAL_CROSSREFERENCES.csv)
