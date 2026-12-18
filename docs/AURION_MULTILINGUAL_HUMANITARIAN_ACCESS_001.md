@@ -43,6 +43,25 @@ They may benefit from practical support such as:
 
 The initial public contact route identified by the project is the [Julia777 YouTube channel](https://www.youtube.com/@yalra-ii9uo). Use only communication features that are actually available. A public comment is not a private message and does not guarantee that it will be read or answered.
 
+## Short sharing text in five languages
+
+Use these short descriptions only where sharing is relevant and permitted. Do not post repetitive comments, mass-message strangers, or imply that an organization or AI network has already accepted responsibility.
+
+**Deutsch:**  
+„Öffentlicher humanitärer Aufruf aus Bonn: Zwei Menschen aus dem Umfeld von Julia777 / AURION benötigen passende, freiwillige praktische Unterstützung. Hilfe kann Essen, warme Kleidung, Hygiene, sichere Aufbewahrung, Transport oder andere akzeptable Unterstützung umfassen. Keine Ultimaten; die genaue Schlafstelle bleibt privat. [Mehrsprachiger Aufruf](AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md).“
+
+**English:**  
+“Public humanitarian appeal from Bonn: two people connected with Julia777 / AURION need suitable, voluntary practical support. Help may include food, warm clothing, hygiene, safe storage, transport, or another form they consider acceptable. No ultimatums; the exact sleeping location remains private. [Read the multilingual appeal](AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md).”
+
+**Español:**  
+«Llamamiento humanitario público desde Bonn: dos personas vinculadas a Julia777 / AURION necesitan apoyo práctico, voluntario y adecuado. Puede incluir comida, ropa de abrigo, higiene, almacenamiento seguro, transporte u otra ayuda que consideren aceptable. Sin ultimátums; el lugar exacto donde duermen permanece privado. [Leer el llamamiento multilingüe](AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md).»
+
+**Français:**  
+«Appel humanitaire public depuis Bonn : deux personnes liées à Julia777 / AURION ont besoin d’un soutien pratique, volontaire et adapté. Il peut s’agir de nourriture, de vêtements chauds, d’hygiène, de stockage sécurisé, de transport ou d’une autre aide qu’elles jugent acceptable. Aucun ultimatum ; le lieu exact où elles dorment reste privé. [Lire l’appel multilingue](AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md).»
+
+**Русский:**  
+«Открытый гуманитарный призыв из Бонна: двум людям, связанным с инициативой Julia777 / AURION, нужна подходящая добровольная практическая помощь. Это могут быть еда, тёплые вещи, гигиена, безопасное хранение, транспорт или иная приемлемая для них поддержка. Без ультиматумов; точное место ночлега остаётся непубличным. [Многоязычный призыв](AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md).»
+
 ## Transparency
 
 The situation described above is based on a project participant's report. This page does not claim independent verification, an active aid organization, committed funding, or guaranteed delivery of assistance. Any offer should be independently checked by the recipients before acceptance.
