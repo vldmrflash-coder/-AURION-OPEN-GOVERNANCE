@@ -13,15 +13,13 @@ The archive is not dismissed because some claims are unverified. Equally, a stat
 
 ## 2. Verified inventory boundary
 
-The semantic index reports 134 indexed text files, distributed among:
-- 78 files in the JULIA777 articles/events/methodology group;
-- 50 files in the Pyotr Vladimirovich library and archive-management group;
-- 4 other/service files;
-- 2 biblical/Old Slavonic source files.
+The verified archive catalogue lists **279 ZIP entries** in total, with integrity check passed. Its top-level groups are 67 JULIA777 article/event/methodology files; 54 Efremov library/archive-management files; 135 images; 2 TotalRecall EPUB assets; 16 YouTube assets; and 5 biblical/Old Slavonic source files. These categories sum to 279.
 
-The separate article register currently contains 42 distinct files for numbered positions 015–052. Four numbered positions (034–037) have duplicate filenames and remain distinct records. These counts describe different scopes and must not be collapsed.
+Within the JULIA777 article series, the semantic index identifies 14 YouTube-origin text articles numbered 001–014 and 42 distinct article files covering positions 015–052. The latter include duplicate filenames for numbered positions 034–037, which remain separate source objects. Together these are 56 article text files across 52 numbered positions.
 
-The index is machine-generated navigation metadata. It is not a substitute for reading the original files. The original ZIP and full text files remain private source material.
+The semantic index separately reports 134 indexed text files across the archive. This is an indexing count, not the total ZIP entry count or the number of JULIA777 article files. The full ZIP, catalogue, semantic index, and article register are different inventory objects and must not be merged into one denominator.
+
+The 14 YouTube article summaries are now registered in `data/JULIA777_YOUTUBE_ARTICLE_REGISTER_001_014.csv`; the 42 files for positions 015–052 remain in `data/JULIA777_ARTICLE_REGISTER_015_052.csv`. The new triage document is summary-derived, not a substitute for reading the original article files. The original ZIP and full text files remain private source material.
 
 ## 3. Mandatory two-status model
 
@@ -174,3 +172,8 @@ The goal is not to confirm or disprove the entire JULIA777 concept in advance. T
 ## 11. External technical checks
 
 The pilot audit is supplemented by `docs/JULIA777_EXTERNAL_CHECKS_PILOT.md`. This limited review confirms that Kafka is a software event-streaming platform and that neuromorphic spintronics is a real research field, while separating those facts from unsupported claims of neural control or torsion transmission. CDC archived sources contradict the microchip claim for the COVID-19 vaccines covered by those pages. “Not established in this pilot” is not a universal proof of nonexistence.
+
+
+## JULIA777 YouTube articles 001–014
+
+The 14 YouTube-origin articles have a separate summary-derived register and triage: `data/JULIA777_YOUTUBE_ARTICLE_REGISTER_001_014.csv` and `docs/JULIA777_YOUTUBE_ARTICLES_001_014_TRIAGE.md`. Their key pattern is the progression from real software and computing concepts to unverified claims about implants, torsion/resonance channels, phase-shifting, soul-fragment extraction, and digital replacement. The technical substrate and the additional alleged mechanism must be evaluated separately.
