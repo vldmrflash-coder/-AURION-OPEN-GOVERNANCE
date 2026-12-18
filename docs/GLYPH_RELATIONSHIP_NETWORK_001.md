@@ -139,6 +139,15 @@ The full source reconstruction for EFREMOV-306-071 through EFREMOV-306-080 is pu
 
 These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsement, contradiction, and evidentiary support remain unresolved until the exact target texts are compared. The 072 translation/text presentation has no outgoing internal hyperlink in the current extraction.
 
+## Batch 081–090
+
+The full source reconstruction for EFREMOV-306-081 through EFREMOV-306-090 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_081_090.md`. This batch adds:
+- 57 mechanically extracted outgoing hyperlink occurrences across all ten items, targeting 47 distinct articles;
+- 55 atomic claims in `data/EFREMOV_081_090_CLAIM_REGISTER.csv`;
+- a G1-only link table in `data/EFREMOV_081_090_LINK_REVIEW.csv`.
+
+Important distinctions: item 087 is a Chuvash translation with explicit editorial additions; article 088's interpretation of “loved him” as sexual attraction is not established; article 089's “serpent and spider” reading is a conjectural emendation; article 090's levitation and energy-theft claims are not independently supported. No real person is to be classified as a supernatural entity based on these texts.
+
 ## Lexical checks in 071–080
 
 The first independent checks confirm two Chuvash lexical observations («йăва» = nest; «ăман» = earthworm) while leaving the proposed cross-language etymologies unproven. Historical lexicographic sources attest Old Church Slavonic «свобода», challenging the broad absence claim in article 076. Matthew 23:35 is a real textual-historical difficulty, not proof of the author's full fraud hypothesis. Full source list and qualifications are in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
