@@ -106,6 +106,6 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [Efremov 091–100 Claim Register](data/EFREMOV_091_100_CLAIM_REGISTER.csv) — atomic claims and verification requirements.
 - [Efremov 091–100 Link Review](data/EFREMOV_091_100_LINK_REVIEW.csv) — 14 extracted hyperlink occurrences.
 
-- [Efremov Source Dossiers 101–110](docs/EFREMOV_ARTICLE_DOSSIERS_101_110.md) — source-faithful reconstruction with 60 atomic claims and selected external checks.
+- [Efremov Source Dossiers 101–110](docs/EFREMOV_ARTICLE_DOSSIERS_101_110.md) — source-faithful reconstruction with 49 atomic claims and selected external checks.
 - [Efremov 101–110 Claim Register](data/EFREMOV_101_110_CLAIM_REGISTER.csv) — atomic claims and verification requirements.
 - [Efremov 101–110 Link Review](data/EFREMOV_101_110_LINK_REVIEW.csv) — 37 extracted internal hyperlink occurrences.
