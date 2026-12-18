@@ -31,6 +31,11 @@ This repository is the public project record. It distinguishes:
 - [Independent review framework](docs/INDEPENDENT_REVIEW_FRAMEWORK.md)
 - [Decision and disagreement records](docs/DECISION_AND_DISAGREEMENT_RECORD.md)
 
+## Security and defence architecture
+
+- [AURION Defence Network 001](docs/AURION_DEFENCE_NETWORK_001.md) — proposed defensive agent roles, trust boundaries, action tiers, monitoring, evidence, and deployment phases.
+- [AURION Defensive Incident Response Protocol 001](docs/AURION_DEFENCE_INCIDENT_RESPONSE_001.md) — evidence preservation, incident triage, proportionate containment, recovery, and review.
+
 ## Multi-agent architecture and verification
 
 - [Multi-agent governance architecture](docs/MULTI_AGENT_GOVERNANCE.md)
