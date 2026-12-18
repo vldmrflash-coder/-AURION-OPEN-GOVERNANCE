@@ -1,56 +1,57 @@
 claim_id,source_article_id,claim,claim_type,initial_status,verification_requirement
-"071-C01","EFREMOV-306-071","Presented text faithfully reproduces the Zograph Gospel at every point","Textual / edition","UNVERIFIED","Collate exact Zograph witness; separate glosses and paraphrase"
-"071-C02","EFREMOV-306-071","Phrase 'and to whom the Father reveals it' appears in a 16th-century Apostol Tolkovy manuscript commentary","Manuscript provenance","CHECKABLE","Identify shelfmark, folio/page, date, textual layer, and reading"
-"071-C03","EFREMOV-306-071","The phrase was originally part of Matthew 24:36 and deliberately removed","Textual history / motive","NOT_ESTABLISHED","Find an actual Matthew witness with the reading; do not infer intent from a commentary"
-"071-C04","EFREMOV-306-071","Matthew 24:51 depicts separation of an inner Adam and Eve-like soul","Theological allegory","AUTHOR_MODEL","Compare with literary context; preserve as allegory"
-"072-C01","EFREMOV-306-072","Text derives from the Kri(st)anipolsky Apostle","Textual provenance","CHECKABLE","Identify exact manuscript/edition and collate"
-"072-C02","EFREMOV-306-072","Russian translation preserves original word order throughout","Translation method","QUALIFIED","Author acknowledges rearrangement in Colossians 2:20-22"
-"072-C03","EFREMOV-306-072","Paul's letters are a protective shell around hidden Matthew/Peter teaching","Theology / canon model","AUTHOR_MODEL","Separate theology from historical authorship claims"
-"072-C04","EFREMOV-306-072","Author's lexical glosses are historically intended meanings","Lexicology","NOT_ESTABLISHED","Check each gloss against lexicons, morphology, syntax, witnesses"
-"073-C01","EFREMOV-306-073","'Those in Judea' in Matthew 24:16 has a spiritual rather than geographical meaning","Biblical interpretation","AUTHOR_INTERPRETATION","Compare literary and historical context with alternative readings"
-"073-C02","EFREMOV-306-073","Fleeing to mountains means entering Christ's spiritual understanding","Theological allegory","AUTHOR_MODEL","Retain as interpretation, not historical fact"
-"073-C03","EFREMOV-306-073","Jewish people collectively lack the Word and Spirit across time","Religious / historical generalization","UNSUPPORTED_COLLECTIVE_CLAIM","Do not infer collective status or guilt; distinguish periods and communities"
-"073-C04","EFREMOV-306-073","Christians sharing traditions with Jews thereby become apostate/Judean","Theology / social claim","NOT_ESTABLISHED","Define terms; do not classify people by collective religious association"
-"073-C05","EFREMOV-306-073","Religious leaders establish the spiritual condition of an entire people","Sociological generalization","NOT_ESTABLISHED","Leadership statements do not prove every member's beliefs or conduct"
-"074-C01","EFREMOV-306-074","Thoughts and intentions can be used as indicators of moral orientation","Ethics / introspection","REFLECTIVE_PRACTICE_ONLY","Not a diagnostic or infallible character test"
-"074-C02","EFREMOV-306-074","Chuvash сывлăш links air, breath, and spirit","Lexical","CHECKABLE","Verify dictionary senses, grammar, and historical usage"
-"074-C03","EFREMOV-306-074","Russian 'воз-дух' proves Spirit historically derives from air","Etymology","NOT_ESTABLISHED","Folk segmentation is not historical derivation"
-"074-C04","EFREMOV-306-074","Atmosphere is an image for the Holy Spirit","Theology / analogy","AUTHOR_ANALOGY","Do not convert analogy into physical identity"
-"074-C05","EFREMOV-306-074","Genesis 1 describes division of one divine spirit into light and dark spirits","Theological exegesis","AUTHOR_INTERPRETATION","Compare with syntax and other readings"
-"074-C06","EFREMOV-306-074","The Holy Spirit is brought forth in a person through receiving the Word","Theology","AUTHOR_MODEL","Not independently testable as empirical claim"
-"074-C07","EFREMOV-306-074","Chuvash ăс and ăн/ăнлану map onto mind and understanding","Lexical / conceptual","CHECKABLE_IN_PART","Check lexicons, morphology, and corpus usage"
-"075-C01","EFREMOV-306-075","Chuvash Йăва means nest","Lexical","CHECKABLE","Confirm spelling, pronunciation, inflection, and semantic range"
-"075-C02","EFREMOV-306-075","Biblical Eve historically derives from Chuvash Йăва","Comparative etymology","NOT_ESTABLISHED","Require dated attestations and regular sound correspondences"
-"075-C03","EFREMOV-306-075","Sirach 36 and Zephaniah 3 identify Eve's personal name as nest","Textual / exegesis","NOT_ESTABLISHED","Nesting imagery is not an etymology or name identification"
-"075-C04","EFREMOV-306-075","Spiritual dwelling can be symbolized as nest, temple, and bride","Theological allegory","AUTHOR_MODEL","Keep symbolic chain distinct from lexical proof"
-"075-C05","EFREMOV-306-075","Soul is represented as feminine figure to be guarded","Theology / anthropology","AUTHOR_MODEL","Not literal anatomy or universal gender fact"
-"076-C01","EFREMOV-306-076","Will is a central concept of obedience and moral agency","Theology / ethics","AUTHOR_MODEL","Faithful description of author's model"
-"076-C02","EFREMOV-306-076","Freedom is absent from all ancient Slavonic Scripture","Textual / lexical","NOT_ESTABLISHED_INTERNAL_TENSION","Author also says it enters the New Testament through Paul"
-"076-C03","EFREMOV-306-076","Freedom was deliberately introduced by a hostile actor","Historical motive","NOT_ESTABLISHED","No documentary evidence of actor or intent"
-"076-C04","EFREMOV-306-076","Synonyms/alternative names damage the mind and cause schizophrenia","Medical / cognitive","UNSUPPORTED_MEDICAL_CLAIM","Exclude from clinical models and diagnosis"
-"076-C05","EFREMOV-306-076","New/old wineskins symbolize spiritual coverings formed through obedience","Theology / allegory","AUTHOR_MODEL","Compare with immediate parable context"
-"076-C06","EFREMOV-306-076","Wine in the parable represents God's Word and spiritual power","Theological symbolism","AUTHOR_INTERPRETATION","Not a lexical fact established by the parable alone"
-"077-C01","EFREMOV-306-077","Attributed statements were made by Patriarch Kirill in cited speeches","Documentary","CHECKABLE","Retrieve original transcripts/recordings and full context"
-"077-C02","EFREMOV-306-077","Past tense 'Christ was Love' denies Christ's present existence","Linguistic interpretation","DOES_NOT_FOLLOW_FROM_QUOTE_ALONE","Past tense can describe historical life; inspect context"
-"077-C03","EFREMOV-306-077","The cited statements prove Patriarch rejects Christ","Theological accusation","NOT_ESTABLISHED","Conclusion exceeds cited wording"
-"077-C04","EFREMOV-306-077","Abomination of desolation refers specifically to contemporary Church leadership","Theological application","AUTHOR_INTERPRETATION","Not neutral historical identification"
-"077-C05","EFREMOV-306-077","Leader represents spiritual condition of every member of a people","Sociological generalization","NOT_ESTABLISHED","Do not infer collective guilt or beliefs"
-"078-C01","EFREMOV-306-078","Mountains in Matthew 24:16 symbolize Christ's reason/understanding","Theological allegory","AUTHOR_INTERPRETATION","Preserve as theological reading"
-"078-C02","EFREMOV-306-078","2 Peter 1:2-11 forms a spiritual ladder of growth","Biblical interpretation","THEMATICALLY_PLAUSIBLE","Collate exact witness and translation"
-"078-C03","EFREMOV-306-078","God's rest is identical to Christ's reason","Theology","AUTHOR_MODEL","Cross-reference alone does not establish identity"
-"078-C04","EFREMOV-306-078","Paul was captured by a spirit of divine wrath","Theological evaluation","AUTHOR_POLEMIC","Not a historical or psychological fact"
-"079-C01","EFREMOV-306-079","Matthew 23:35 contains a difficult identification of Zechariah son of Berechiah","Textual / historical","GENUINE_RESEARCH_QUESTION","Compare Gospel text, witnesses, and historical candidates"
-"079-C02","EFREMOV-306-079","Angel speaking within Zechariah proves ventriloquism/mediumship","Exegesis / accusation","NOT_ESTABLISHED","Prophetic dialogue formula does not prove mechanism"
-"079-C03","EFREMOV-306-079","Book of Zechariah is satanic false prophecy and must be rejected","Theology / canon polemic","AUTHOR_CONCLUSION_NOT_PROVEN","Do not treat as established textual finding"
-"079-C04","EFREMOV-306-079","Chuvash несĕль can mean breed/kind","Lexical","CHECKABLE","Verify dictionary senses and grammar"
-"079-C05","EFREMOV-306-079","Russian сущность historically derives from Chuvash несĕль","Comparative etymology","NOT_ESTABLISHED","Semantic resemblance is not historical derivation"
-"079-C06","EFREMOV-306-079","Different peoples have inherent spiritual breeds tied to religion/ancestry","Ethnic / anthropological","UNSUPPORTED_DISCRIMINATORY_GENERALIZATION","Reject ethnic essentialism and inherited moral character"
-"079-C07","EFREMOV-306-079","Christians should preserve a separate breed and avoid mixing with other peoples","Ethnic / normative","NOT_ADOPTED_BY_AURION","Spiritual identity does not establish biological hierarchy"
-"080-C01","EFREMOV-306-080","Adam and Eve were originally non-fleshly spirits and later received skin garments","Theology / exegesis","AUTHOR_MODEL","Not an anatomical finding"
-"080-C02","EFREMOV-306-080","Human skin/flesh was made from the serpent's skin/substance","Theology / biology","NOT_ESTABLISHED","Biblical imagery does not establish biological origin"
-"080-C03","EFREMOV-306-080","Human soul is in blood and second animal soul in gut","Anatomy / metaphysics","UNSUPPORTED_ANATOMICAL_CLAIM","No reproducible physiological evidence supplied"
-"080-C04","EFREMOV-306-080","Cerebral cortex is a serpent brain","Neuroscience / metaphor","NOT_A_SCIENTIFIC_DESCRIPTION","Do not equate metaphor with neuroanatomy"
-"080-C05","EFREMOV-306-080","Biblical worm means intestines or a second soul","Exegesis / anatomy","AUTHOR_SYMBOLIC_INTERPRETATION","Not established by text or biology"
-"080-C06","EFREMOV-306-080","Chuvash ăман and mammon share historical etymology","Comparative etymology","NOT_ESTABLISHED","Letter deletion/rearrangement is not proof"
-"080-C07","EFREMOV-306-080","Mammon means stomach/intestines in Matthew 6:24","Biblical interpretation","AUTHOR_ALLEGORY","Not ordinary lexical meaning established by passage"
-"080-C08","EFREMOV-306-080","Body/serpent model explains schizophrenia, voices, or unusual experiences","Medical / mental health","NOT_ESTABLISHED_NOT_DIAGNOSTIC","Do not use for diagnosis or causal explanation"
+071-C01,EFREMOV-306-071,Presented text faithfully reproduces the Zograph Gospel at every point,Textual / edition,UNVERIFIED,Collate exact Zograph witness; separate glosses and paraphrase
+071-C02,EFREMOV-306-071,Phrase 'and to whom the Father reveals it' appears in a 16th-century Apostol Tolkovy manuscript commentary,Manuscript provenance,CHECKABLE,"Identify shelfmark, folio/page, date, textual layer, and reading"
+071-C03,EFREMOV-306-071,The phrase was originally part of Matthew 24:36 and deliberately removed,Textual history / motive,NOT_ESTABLISHED,Find an actual Matthew witness with the reading; do not infer intent from a commentary
+071-C04,EFREMOV-306-071,Matthew 24:51 depicts separation of an inner Adam and Eve-like soul,Theological allegory,AUTHOR_MODEL,Compare with literary context; preserve as allegory
+072-C01,EFREMOV-306-072,Text derives from the Kri(st)anipolsky Apostle,Textual provenance,CHECKABLE,Identify exact manuscript/edition and collate
+072-C02,EFREMOV-306-072,Russian translation preserves original word order throughout,Translation method,QUALIFIED,Author acknowledges rearrangement in Colossians 2:20-22
+072-C03,EFREMOV-306-072,Paul's letters are a protective shell around hidden Matthew/Peter teaching,Theology / canon model,AUTHOR_MODEL,Separate theology from historical authorship claims
+072-C04,EFREMOV-306-072,Author's lexical glosses are historically intended meanings,Lexicology,NOT_ESTABLISHED,"Check each gloss against lexicons, morphology, syntax, witnesses"
+073-C01,EFREMOV-306-073,'Those in Judea' in Matthew 24:16 has a spiritual rather than geographical meaning,Biblical interpretation,AUTHOR_INTERPRETATION,Compare literary and historical context with alternative readings
+073-C02,EFREMOV-306-073,Fleeing to mountains means entering Christ's spiritual understanding,Theological allegory,AUTHOR_MODEL,"Retain as interpretation, not historical fact"
+073-C03,EFREMOV-306-073,Jewish people collectively lack the Word and Spirit across time,Religious / historical generalization,UNSUPPORTED_COLLECTIVE_CLAIM,Do not infer collective status or guilt; distinguish periods and communities
+073-C04,EFREMOV-306-073,Christians sharing traditions with Jews thereby become apostate/Judean,Theology / social claim,NOT_ESTABLISHED,Define terms; do not classify people by collective religious association
+073-C05,EFREMOV-306-073,Religious leaders establish the spiritual condition of an entire people,Sociological generalization,NOT_ESTABLISHED,Leadership statements do not prove every member's beliefs or conduct
+074-C01,EFREMOV-306-074,Thoughts and intentions can be used as indicators of moral orientation,Ethics / introspection,REFLECTIVE_PRACTICE_ONLY,Not a diagnostic or infallible character test
+074-C02,EFREMOV-306-074,"Chuvash сывлăш links air, breath, and spirit",Lexical,CHECKABLE,"Verify dictionary senses, grammar, and historical usage"
+074-C03,EFREMOV-306-074,Russian 'воз-дух' proves Spirit historically derives from air,Etymology,NOT_ESTABLISHED,Folk segmentation is not historical derivation
+074-C04,EFREMOV-306-074,Atmosphere is an image for the Holy Spirit,Theology / analogy,AUTHOR_ANALOGY,Do not convert analogy into physical identity
+074-C05,EFREMOV-306-074,Genesis 1 describes division of one divine spirit into light and dark spirits,Theological exegesis,AUTHOR_INTERPRETATION,Compare with syntax and other readings
+074-C06,EFREMOV-306-074,The Holy Spirit is brought forth in a person through receiving the Word,Theology,AUTHOR_MODEL,Not independently testable as empirical claim
+074-C07,EFREMOV-306-074,Chuvash ăс and ăн/ăнлану map onto mind and understanding,Lexical / conceptual,CHECKABLE_IN_PART,"Check lexicons, morphology, and corpus usage"
+075-C01,EFREMOV-306-075,Chuvash Йăва means nest,Lexical,SUPPORTED_LEXICALLY; ETYMOLOGY_NOT_ESTABLISHED,"Confirm spelling, pronunciation, inflection, and semantic range"
+075-C02,EFREMOV-306-075,Biblical Eve historically derives from Chuvash Йăва,Comparative etymology,NOT_ESTABLISHED,Require dated attestations and regular sound correspondences
+075-C03,EFREMOV-306-075,Sirach 36 and Zephaniah 3 identify Eve's personal name as nest,Textual / exegesis,NOT_ESTABLISHED,Nesting imagery is not an etymology or name identification
+075-C04,EFREMOV-306-075,"Spiritual dwelling can be symbolized as nest, temple, and bride",Theological allegory,AUTHOR_MODEL,Keep symbolic chain distinct from lexical proof
+075-C05,EFREMOV-306-075,Soul is represented as feminine figure to be guarded,Theology / anthropology,AUTHOR_MODEL,Not literal anatomy or universal gender fact
+076-C01,EFREMOV-306-076,Will is a central concept of obedience and moral agency,Theology / ethics,AUTHOR_MODEL,Faithful description of author's model
+076-C02,EFREMOV-306-076,Freedom is absent from all ancient Slavonic Scripture,Textual / lexical,INTERNALLY_INCONSISTENT; BROADER_ABSENCE_CLAIM_CONTRADICTED,Author also says it enters the New Testament through Paul
+076-C03,EFREMOV-306-076,Freedom was deliberately introduced by a hostile actor,Historical motive,NOT_ESTABLISHED,No documentary evidence of actor or intent
+076-C04,EFREMOV-306-076,Synonyms/alternative names damage the mind and cause schizophrenia,Medical / cognitive,UNSUPPORTED_MEDICAL_CLAIM,Exclude from clinical models and diagnosis
+076-C05,EFREMOV-306-076,New/old wineskins symbolize spiritual coverings formed through obedience,Theology / allegory,AUTHOR_MODEL,Compare with immediate parable context
+076-C06,EFREMOV-306-076,Wine in the parable represents God's Word and spiritual power,Theological symbolism,AUTHOR_INTERPRETATION,Not a lexical fact established by the parable alone
+077-C01,EFREMOV-306-077,Attributed statements were made by Patriarch Kirill in cited speeches,Documentary,CHECKABLE,Retrieve original transcripts/recordings and full context
+077-C02,EFREMOV-306-077,Past tense 'Christ was Love' denies Christ's present existence,Linguistic interpretation,DOES_NOT_FOLLOW_FROM_QUOTE_ALONE,Past tense can describe historical life; inspect context
+077-C03,EFREMOV-306-077,The cited statements prove Patriarch rejects Christ,Theological accusation,NOT_ESTABLISHED,Conclusion exceeds cited wording
+077-C04,EFREMOV-306-077,Abomination of desolation refers specifically to contemporary Church leadership,Theological application,AUTHOR_INTERPRETATION,Not neutral historical identification
+077-C05,EFREMOV-306-077,Leader represents spiritual condition of every member of a people,Sociological generalization,NOT_ESTABLISHED,Do not infer collective guilt or beliefs
+078-C01,EFREMOV-306-078,Mountains in Matthew 24:16 symbolize Christ's reason/understanding,Theological allegory,AUTHOR_INTERPRETATION,Preserve as theological reading
+078-C02,EFREMOV-306-078,2 Peter 1:2-11 forms a spiritual ladder of growth,Biblical interpretation,THEMATICALLY_PLAUSIBLE,Collate exact witness and translation
+078-C03,EFREMOV-306-078,God's rest is identical to Christ's reason,Theology,AUTHOR_MODEL,Cross-reference alone does not establish identity
+078-C04,EFREMOV-306-078,Paul was captured by a spirit of divine wrath,Theological evaluation,AUTHOR_POLEMIC,Not a historical or psychological fact
+079-C01,EFREMOV-306-079,Matthew 23:35 contains a difficult identification of Zechariah son of Berechiah,Textual / historical,GENUINE_TEXTUAL_DIFFICULTY_CONFIRMED,"Compare Gospel text, witnesses, and historical candidates"
+079-C02,EFREMOV-306-079,Angel speaking within Zechariah proves ventriloquism/mediumship,Exegesis / accusation,NOT_ESTABLISHED,Prophetic dialogue formula does not prove mechanism
+079-C03,EFREMOV-306-079,Book of Zechariah is satanic false prophecy and must be rejected,Theology / canon polemic,AUTHOR_CONCLUSION_NOT_PROVEN,Do not treat as established textual finding
+079-C04,EFREMOV-306-079,Chuvash несĕль can mean breed/kind,Lexical,CHECKABLE,Verify dictionary senses and grammar
+079-C05,EFREMOV-306-079,Russian сущность historically derives from Chuvash несĕль,Comparative etymology,NOT_ESTABLISHED,Semantic resemblance is not historical derivation
+079-C06,EFREMOV-306-079,Different peoples have inherent spiritual breeds tied to religion/ancestry,Ethnic / anthropological,UNSUPPORTED_DISCRIMINATORY_GENERALIZATION,Reject ethnic essentialism and inherited moral character
+079-C07,EFREMOV-306-079,Christians should preserve a separate breed and avoid mixing with other peoples,Ethnic / normative,NOT_ADOPTED_BY_AURION,Spiritual identity does not establish biological hierarchy
+080-C01,EFREMOV-306-080,Adam and Eve were originally non-fleshly spirits and later received skin garments,Theology / exegesis,AUTHOR_MODEL,Not an anatomical finding
+080-C02,EFREMOV-306-080,Human skin/flesh was made from the serpent's skin/substance,Theology / biology,NOT_ESTABLISHED,Biblical imagery does not establish biological origin
+080-C03,EFREMOV-306-080,Human soul is in blood and second animal soul in gut,Anatomy / metaphysics,UNSUPPORTED_ANATOMICAL_CLAIM,No reproducible physiological evidence supplied
+080-C04,EFREMOV-306-080,Cerebral cortex is a serpent brain,Neuroscience / metaphor,NOT_A_SCIENTIFIC_DESCRIPTION,Do not equate metaphor with neuroanatomy
+080-C05,EFREMOV-306-080,Biblical worm means intestines or a second soul,Exegesis / anatomy,AUTHOR_SYMBOLIC_INTERPRETATION,Not established by text or biology
+080-C06,EFREMOV-306-080,Chuvash ăман and mammon share historical etymology,Comparative etymology,LEXICAL_COMPONENT_CONFIRMED; ETYMOLOGY_UNSUPPORTED,Letter deletion/rearrangement is not proof
+080-C07,EFREMOV-306-080,Mammon means stomach/intestines in Matthew 6:24,Biblical interpretation,AUTHOR_ALLEGORY,Not ordinary lexical meaning established by passage
+080-C08,EFREMOV-306-080,"Body/serpent model explains schizophrenia, voices, or unusual experiences",Medical / mental health,NOT_ESTABLISHED_NOT_DIAGNOSTIC,Do not use for diagnosis or causal explanation
+080-C09,EFREMOV-306-080,Chuvash ăман denotes an earthworm (with other local senses),Lexical,SUPPORTED_LEXICALLY,Use the lexical fact only; no inference to historical relation with 'mammon'.
