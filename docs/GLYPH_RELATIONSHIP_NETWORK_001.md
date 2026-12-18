@@ -1,0 +1,145 @@
+# AURION — GLYPH: Cross-Corpus Relationship Network (Efremov × JULIA777)
+
+**Document ID:** AURION-GLYPH-CROSS-CORPUS-001  
+**Version:** 1.0  
+**Status:** Architecture + provisional thematic crosswalk; semantic validation pending  
+**Date:** 2026-12-18
+
+## 1. Purpose and epistemic boundary
+
+GLYPH is the relationship layer connecting the 306-item Efremov collection, the JULIA777 archive, their source documents, biblical witnesses, external references, and AURION verification records.
+
+It maps what is explicitly linked, what is thematically similar, what is disputed, and what remains unresolved. It does **not** assume that the two authors share one doctrine, that one author confirms the other, or that thematic resemblance proves a real-world mechanism.
+
+A graph edge is not automatically evidence. Repetition in dependent files is not independent corroboration. A group of AI agents using the same corpus is not independent confirmation.
+
+## 2. Corpus inventory and scope
+
+### Efremov collection
+- Catalogue: 306 ordered XHTML items.
+- Entries 001–278: provisionally classified as authored essays/articles.
+- Entries 279–306: separately classified as biblical-text editions or transcriptions; do not automatically attribute their underlying text to Efremov.
+- Extracted internal-link dataset: 1,181 link occurrences, 255 source articles, 265 distinct targets (per the existing extraction).
+- The link dataset records hyperlinks, not semantic relevance, endorsement, argument support, or truth.
+
+Canonical public datasets:
+- `data/EFREMOV_306_ARTICLE_CATALOG.csv`
+- `data/EFREMOV_306_INTERNAL_CROSSREFERENCES.csv`
+
+### JULIA777 archive
+The archive map and semantic index describe:
+- a chronological JULIA777 record and articles #001–#052;
+- YouTube-origin material #001–#014 and article files #015–#052;
+- events/declarations, external research notes, verification hypotheses, images, and project-management files;
+- a method named in the archive as “авторефлексия архивариуса”.
+
+Counts in the archive refer to different inventory units and snapshots: 52 JULIA777 articles, 134 indexed text files, 279/280 ZIP entries, and a 292-entry Efremov master index are not interchangeable. Reconcile from the actual manifest before treating any one count as a universal denominator.
+
+The present public crosswalk uses the archive map and semantic index as navigation aids. It does not publish private full texts or certify their factual claims.
+
+## 3. Typed node model
+
+Every graph node must have a stable ID and provenance.
+
+| Node | ID pattern | Meaning |
+|---|---|---|
+| Efremov item | `EFREMOV-306-NNN` | One catalogue item |
+| JULIA777 item | `JULIA777-FILENAME` | One exact file; filenames disambiguate duplicate article numbers |
+| Biblical witness | `WITNESS-...` | Edition, manuscript, scan, or printed text |
+| External source | `SOURCE-...` | Scientific, historical, legal, technical, or other source |
+| Claim | `CLAIM-...` | Atomic proposition extracted from a source |
+| Theme | `THEME-...` | Controlled topic concept |
+| Verification | `VERIFY-...` | Dated review with evidence and reviewer |
+| Event | `EVENT-...` | Dated event or declaration in the archive |
+
+Retain original title, source file, source URL, displayed date, content class, SHA-256 where available, and review status. Derived nodes must point to the exact source span from which they were created.
+
+## 4. Typed relationship vocabulary
+
+| Edge type | Meaning | Minimum evidence |
+|---|---|---|
+| `EXPLICIT_HYPERLINK` | Source file contains a hyperlink to another item | Extracted href and source location |
+| `EXPLICIT_CITATION` | Source explicitly cites another work or passage | Exact citation and context |
+| `QUOTATION` | Source reproduces words from another source | Textual match and attribution status |
+| `CONTINUATION` | Item continues an earlier argument | Explicit statement or demonstrated sequence |
+| `RESPONSE_OR_COUNTERARGUMENT` | Item answers or disputes another item | Explicit response or argument correspondence |
+| `SHARED_BIBLICAL_WITNESS` | Items discuss the same identified passage/witness | Exact passage and edition |
+| `SHARED_EXTERNAL_SOURCE` | Items rely on the same external source | Exact source identity and citation |
+| `THEMATIC_PARALLEL` | Items address a similar theme, without proven dependence | Human-reviewed comparison |
+| `CONCEPTUAL_ANALOGY` | One vocabulary is used as an analogy for another | Explicitly marked analogy |
+| `CONTRADICTION` | Claims cannot both hold under the same definitions and scope | Atomic claims, definitions, context |
+| `DEPENDENCY` | Conclusion depends on a premise or source | Reconstructed argument |
+| `UNRESOLVED` | Plausible relation not yet established | Reason for uncertainty |
+
+`EXPLICIT_HYPERLINK` is not `EXPLICIT_CITATION`; `THEMATIC_PARALLEL` is not `SHARED_EXTERNAL_SOURCE`; neither is independent corroboration.
+
+## 5. First-pass cross-corpus thematic bridges
+
+The companion file `data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv` records provisional theme-level bridges. It does not pretend every bridge is a direct article-to-article citation.
+
+1. **Word, language, information, cognition:** Efremov's themes of word, truth, false knowledge, reason, and discernment compared with JULIA777's media, algorithms, Kafka, WebSocket, and information-control vocabulary.
+2. **Spiritual discernment and moral agency:** Efremov's themes of temptation, lawlessness, truth, mercy, and discernment compared with JULIA777's language of coherence, influence, and resistance.
+3. **Authority, law, governance:** Efremov's institutional/theological criticism compared with JULIA777's claims about legitimate authority and system governance. Comparison is not endorsement.
+4. **Body, mind, technology:** Efremov's spiritual anthropology and “напасть” vocabulary placed beside JULIA777's neuromorphic, chip, biological-terminal, and digital-double terminology only as a research comparison. This is not evidence that a hidden implant or control network exists.
+5. **Prophecy, eschatology, historical interpretation:** compare interpretive methods and source use while preserving genre, chronology, and evidentiary differences.
+6. **Textual witnesses and translation:** compare use of biblical editions, ancient-Slavic witnesses, quotations, and linguistic claims; trace each reading to a specific witness.
+7. **Ethical outcome and protection of life:** compare normative claims about conduct, harm, truth, responsibility, and human dignity without treating theological or symbolic language as empirical proof.
+
+## 6. High-priority candidate routes
+
+These are research candidates, not findings of agreement:
+
+- Efremov 037–040 (truth, word, language, and spiritual interpretation) ↔ JULIA777 items on Kafka, algorithms, event rewriting, and media influence.
+- Efremov 051–060 (spiritual vocabulary, discernment, will/freedom, moral agency) ↔ JULIA777 themes of coherence, templates, influence, and agency.
+- Efremov 061–070 (spiritual beings, language, Gospel interpretation, “Iudea”) ↔ JULIA777 themes of spiritual authority, governance, and biblical-historical claims.
+- Efremov 071–080 are catalogue-visible but **not yet reconstructed in this work unit**. Titles indicate candidate topics around Matthew 24, Colossians, heart/soul/Spirit, Eve, will/freedom, institutional criticism, Zechariah, and preservation of the flesh. Titles are discovery clues only; do not infer article conclusions from them.
+
+Upgrade a candidate only after full-text reading and exact passage-level comparison.
+
+## 7. Claim layers
+
+For every cross-corpus relation, store four separate layers:
+
+1. **Source statement:** what the source literally says, with quotation and locator.
+2. **Interpretation:** what the author appears to mean, with uncertainty noted.
+3. **External status:** independently supported, contradicted, mixed, untested, or not empirically testable.
+4. **Relationship status:** direct citation, explicit link, shared source, thematic parallel, analogy, contradiction, or unresolved.
+
+No source verifies itself. Repetition across dependent documents is not independent confirmation. AI consensus is not truth.
+
+## 8. Safety, dignity, and epistemic controls
+
+- Do not convert an author's allegation about an ethnic, religious, national, or other protected group into a factual graph node about that group. Record it as an attributed claim, assess it with evidence, and reject collective guilt.
+- Do not convert first-person spiritual experiences into diagnoses or proof of supernatural causation.
+- Medical, neuroscience, electromagnetic, quantum, and implant claims require domain-appropriate primary evidence. Technical vocabulary or analogy is not measurement.
+- Distinguish real technologies from claims that they were deployed against a named person or population.
+- Do not infer identity, ancestry, or lineage from word resemblance, symbols, or theological typology.
+- Preserve disagreement, counterevidence, uncertainty, and minority readings.
+- Keep private source files private unless publication rights and user intent are clear.
+
+## 9. Review levels and release gates
+
+- **G0 Inventory:** item exists.
+- **G1 Extracted:** metadata, links, or candidate themes extracted mechanically.
+- **G2 Reconstructed:** source argument and context read in full.
+- **G3 Compared:** relationship assessed against the other endpoint.
+- **G4 Externally checked:** relevant claims checked against independent domain sources.
+- **G5 Independently reviewed:** another reviewer can reproduce the reasoning.
+
+A relationship becomes reviewed only when both endpoints resolve, exact evidence spans are retained, the edge type is justified, source dependence is recorded, competing explanations are considered, and reviewer/date are recorded.
+
+The existing 1,181 hyperlink occurrences are G1 relationship data, not G3–G5 findings.
+
+## 10. Implementation sequence
+
+1. Preserve the 306-item catalogue and 1,181-link extraction as immutable source-derived datasets.
+2. Continue source-faithful dossiers from 071–080 when the original EPUB XHTML is available for full reading.
+3. Build a JULIA777 item register from actual files; preserve duplicate article numbers as distinct objects.
+4. Extract atomic claims from both corpora and attach exact source locators.
+5. Promote theme bridges to article-level edges only after full-text comparison.
+6. Add external verification records for empirical, historical, medical, technical, and textual claims.
+7. Generate visual glyph views from graph data; the graphic is a view, never the canonical evidence store.
+
+## 11. Source-status note
+
+The original 306-item EPUB and JULIA777 ZIP remain private source materials. The public repository contains catalogues, hashes, extracted hyperlink metadata, methods, and analytical dossiers—not a wholesale republication of source texts. A PDF rendition surfaced in Library search with text-extraction/font issues; it must not replace the original EPUB for source-faithful reconstruction.
