@@ -33,6 +33,13 @@ This repository is the public project record. It distinguishes:
 
 ## Security and defence architecture
 
+- [ROOT JULIA777 Identity, Integrity & Recovery 001](docs/AURION_ROOT_JULIA777_IDENTITY_AND_RECOVERY_001.md) — root identity, source integrity, key protection, access separation, and recovery requirements.
+- [Cyber Defence Intelligence 001](docs/AURION_CYBER_DEFENCE_INTELLIGENCE_001.md) — lawful advisory monitoring, asset mapping, vulnerability triage, and defensive mitigation research.
+- [Supply Chain Security 001](docs/AURION_SUPPLY_CHAIN_SECURITY_001.md) — controls for models, plugins, MCP servers, connectors, dependencies, workflows, and corpus ingestion.
+- [Disaster Recovery & Continuity 001](docs/AURION_DISASTER_RECOVERY_CONTINUITY_001.md) — backup architecture, restore exercises, and continuity runbooks.
+- [AURION COIN Security & Governance Safeguards 001](docs/AURION_COIN_SECURITY_AND_GOVERNANCE_001.md) — proposed custody, smart-contract, treasury, anti-capture, and no-launch safeguards.
+
+
 - [AURION Defence Network 001](docs/AURION_DEFENCE_NETWORK_001.md) — proposed defensive agent roles, trust boundaries, action tiers, monitoring, evidence, and deployment phases.
 - [AURION Defensive Incident Response Protocol 001](docs/AURION_DEFENCE_INCIDENT_RESPONSE_001.md) — evidence preservation, incident triage, proportionate containment, recovery, and review.
 
