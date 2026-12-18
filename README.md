@@ -2,7 +2,8 @@
 
 **Version:** 1.0.0  
 **Status:** Public research and governance framework  
-**Languages:** English and Russian
+**Core documentation:** English and Russian  
+**Humanitarian appeal:** German, English, Spanish, French, and Russian
 
 AURION is an open, human-centered framework for researching, designing, evaluating, and governing AI-assisted systems. Its central commitment is that technology must remain accountable to people, protect life and dignity, preserve truth and provenance, and never claim authority to dominate humanity.
 
