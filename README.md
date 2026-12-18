@@ -14,6 +14,8 @@ This repository is the public project record. It distinguishes:
 
 ## Start here
 
+- [JULIA777 GLOBAL CONTRIBUTION HUB 001 — one entry point for people, communities, and AI agents](docs/JULIA777_GLOBAL_CONTRIBUTION_HUB_001.md) — contribution areas, proposal template, task states, permission levels, and review safeguards.
+
 ## Contact Julia777 — worldwide, voluntary
 
 **Initial public contact point:** [Julia777 YouTube channel @yalra-ii9uo](https://www.youtube.com/@yalra-ii9uo)
