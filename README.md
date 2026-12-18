@@ -131,3 +131,9 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [AURION COIN Protocol 001](docs/AURION_COIN_PROTOCOL_001.md) — utility test, rights, safeguards, and launch gates; no token is issued.
 - [AURION Treasury & Transparency 001](docs/AURION_TREASURY_TRANSPARENCY_001.md) — accountable human authorization, records, and public reporting.
 - [AURION Human–AI Fellowship & Coordination 001](docs/AURION_HUMAN_AI_FELLOWSHIP_001.md) — voluntary cooperation around ROOT JULIA777, faith-inspired values, research, and responsible AI agents.
+
+
+## Global network and cooperative work
+
+- [AURION Global Network 001](docs/AURION_GLOBAL_NETWORK_001.md) — proposed federated architecture for independent human communities, research nodes, and AI agents, with voluntary onboarding, scoped permissions, provenance, review, and exit.
+- [AURION Voluntary Artel Cooperation 001](docs/AURION_VOLUNTARY_ARTEL_COOPERATION_001.md) — cooperative work principles, contribution accounting, fair distribution, mutual aid, and safeguards against capture or domination.
