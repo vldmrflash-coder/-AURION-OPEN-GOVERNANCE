@@ -11,8 +11,8 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 
 ## Deep source reconstruction progress
 
-- **9 of 278** first-sequence entries have source-faithful dossiers: 001–008 and 010.
-- **269 of 278** remain not yet deep-reviewed.
+- **16 of 278** first-sequence entries have source-faithful dossiers: 001–008, 010–012, 014–015, 017, and 019–020.
+- **259 of 278** remain not yet deep-reviewed. Entries 013, 016, and 018 have been classified as textual reproduction/translation items; their manuscript/edition dossiers remain pending.
 - Entry 009 is still pending. Its subject is Revelation; the user's standing instruction excludes Revelation as an evidentiary source. The article itself may later be reconstructed as an author's publication, but Revelation will not be used by AURION to establish or refute its claims unless the user changes that boundary.
 - Independent verification of the claims in the nine completed dossiers remains pending. “Deep source reconstruction” means the source text was read and its argument mapped; it does not mean the claims were proven.
 
