@@ -123,7 +123,7 @@ A MiCA-compliant white paper, where required, must be prepared and handled throu
 
 ## 9. Sources
 
-- BaFin — Issuance of tokens under MiCA: https://www.bafin.de/DE/Unternehmen/Markte/Erlaubnis/Erlaubnisverfahren/Kryptowerte/Emission/Emission_node.html (verify current page routing and requirements before relying on it).
+- BaFin — Issuance of tokens under MiCA: https://www.bafin.de/DE/unternehmen-maerkte/erlaubnis-registrierung/geschaefte-krypto/emission-art-emt/emission-art-emt.html
 - ESMA — MiCA Article 3 definitions: https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-3-definitions
 - ESMA — MiCA Article 6 crypto-asset white-paper content and risk statements: https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-6-content-and-form-crypto-asset
 - Regulation (EU) 2023/1114 (MiCA): https://eur-lex.europa.eu/eli/reg/2023/1114/oj
