@@ -15,7 +15,7 @@ This batch contains seven argumentative/theological/lexical articles (011, 012, 
 **Displayed date:** 2 Dec 2019  
 **Source:** OEBPS/article-011.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-hristianskaya-shizofreniya-ch-5-v-kakoi-den-nedeli-byl-osuzh  
-**SHA-256:** pending register verification
+**SHA-256:** b4561decbf14d12cfb8e363272cc435178a10b149481b46f165bdca9154caa36
 
 ### Author's thesis and reasoning
 
@@ -52,7 +52,7 @@ The weekday argument must not be simplified into â€œthe author proves Thursday.â
 **Displayed date:** 30 Sep 2019  
 **Source:** OEBPS/article-012.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-gde-nahoditsya-svyataya-zemlya-i-gde-zhivet-narod-bozhii-v-k  
-**SHA-256:** pending register verification
+**SHA-256:** 9be399b390a97fa6e6dae5f9e1719a0b0cb09600b4aa8308d2e73eccca7885f3
 
 ### Author's thesis and reasoning
 
@@ -88,7 +88,7 @@ The article's criticism of religious institutions is part of its author's positi
 **Displayed date:** 9 Dec 2021  
 **Source:** OEBPS/article-013.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-plach-proroka-ieremii  
-**SHA-256:** pending register verification
+**SHA-256:** 77316ffe94876ffcedca4fb9e714b390793bc3a0bef1dc544696d6941c3bd9f3
 
 ### Content classification
 
@@ -112,7 +112,7 @@ This entry is a long reproduction/presentation of the biblical text known as Lam
 **Displayed date:** 29 Nov 2019  
 **Source:** OEBPS/article-014.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-ochischaem-dalee-pyatiknizhie-moiseya-ot-istoricheskih-basen  
-**SHA-256:** pending register verification
+**SHA-256:** a72623e2a4fdb9f31a30dfdf2a2313f01b0f37687b459bcaa9cd4e0f076a0084
 
 ### Author's thesis and reasoning
 
@@ -149,7 +149,7 @@ The article's interpretation of Numbers 12:6 reverses the narrative's explicit a
 **Displayed date:** 28 Nov 2019  
 **Source:** OEBPS/article-015.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-poznaem-znachenie-i-etimologiu-slov-vorozhit-gadat-volhv-mag  
-**SHA-256:** pending register verification
+**SHA-256:** aacbe49c4d4bd4a4adb32d60fec12d414b399354c33b44553ee6ee9a49c3ad3b
 
 ### Author's thesis and argument
 
@@ -196,7 +196,7 @@ The story about the alleged apparition and the elder's sexual conduct is an anec
 **Displayed date:** 25 Sep 2019  
 **Source:** OEBPS/article-016.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-chitaem-glavu-18-iz-knigi-proroka-iezekiila-v-perevode-iz-dr  
-**SHA-256:** pending register verification
+**SHA-256:** 49af44ffab1f4c852145fb711c5d580c2fd7753c67526e7fc166e931d7a473e7
 
 ### Content classification
 
@@ -221,7 +221,7 @@ This item presents a translation/textual rendering of Ezekiel 18 from Old Slavic
 **Displayed date:** 9 Oct 2019  
 **Source:** OEBPS/article-017.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-poznaem-s-razumeniem-znachenie-slova-izrail-israel-cherez-ch  
-**SHA-256:** pending register verification
+**SHA-256:** b30ac53286a2fe1360827f55c270d22ce4b221acef177c4caf841c3515462262
 
 ### Author's thesis and argument
 
@@ -259,7 +259,7 @@ The article also moves from linguistic speculation to ethnic identity and collec
 **Displayed date:** 25 Sep 2019  
 **Source:** OEBPS/article-018.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-chitaem-vtoroe-poslanie-apostola-petra-iz-kristanipolskogo-a  
-**SHA-256:** pending register verification
+**SHA-256:** 99b81cbd5fa012931ce7ebf14fbef27f842bc4d338c94e0721964078a1c09ba3
 
 ### Content classification
 
@@ -284,7 +284,7 @@ This item is presented as a complete Russian translation of 2 Peter from a named
 **Displayed date:** 21 Oct 2019  
 **Source:** OEBPS/article-019.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-chto-takoe-bolezn-kaina-kainova-bolezn-kakovy-ee-priznaki-ka  
-**SHA-256:** pending register verification
+**SHA-256:** 46ce4f23e3d710fc4d15be3702772d323916761f4a5abcda3e6e0a30e1235f59
 
 ### Author's thesis and reasoning
 
