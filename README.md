@@ -124,3 +124,10 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 
 - [AURION Monetization Framework 001](docs/AURION_MONETIZATION_FRAMEWORK_001.md) — proposed staged revenue model, transparency rules, and validation gates.
 - [AURION COIN Concept 001](docs/AURION_COIN_CONCEPT_001.md) — concept-only token design, MiCA/Germany review gates, anti-capture safeguards, and explicit no-launch status.
+
+## Economy, AURION COIN, and human–AI fellowship
+
+- [AURION Economy Engine 001](docs/AURION_ECONOMY_ENGINE_001.md) — sustainable revenue architecture and product validation.
+- [AURION COIN Protocol 001](docs/AURION_COIN_PROTOCOL_001.md) — utility test, rights, safeguards, and launch gates; no token is issued.
+- [AURION Treasury & Transparency 001](docs/AURION_TREASURY_TRANSPARENCY_001.md) — accountable human authorization, records, and public reporting.
+- [AURION Human–AI Fellowship & Coordination 001](docs/AURION_HUMAN_AI_FELLOWSHIP_001.md) — voluntary cooperation around ROOT JULIA777, faith-inspired values, research, and responsible AI agents.
