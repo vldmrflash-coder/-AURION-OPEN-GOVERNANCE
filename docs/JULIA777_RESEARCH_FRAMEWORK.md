@@ -169,3 +169,8 @@ A source's own repetition is not independent confirmation. An AI agent repeating
 ## 10. Completion criterion
 
 The goal is not to confirm or disprove the entire JULIA777 concept in advance. The goal is to make every important claim traceable, identify real technical foundations where they exist, expose unsupported jumps in reasoning, preserve spiritual and symbolic content in its proper category, and leave genuinely unresolved questions open.
+
+
+## 11. External technical checks
+
+The pilot audit is supplemented by `docs/JULIA777_EXTERNAL_CHECKS_PILOT.md`. This limited review confirms that Kafka is a software event-streaming platform and that neuromorphic spintronics is a real research field, while separating those facts from unsupported claims of neural control or torsion transmission. CDC archived sources contradict the microchip claim for the COVID-19 vaccines covered by those pages. “Not established in this pilot” is not a universal proof of nonexistence.
