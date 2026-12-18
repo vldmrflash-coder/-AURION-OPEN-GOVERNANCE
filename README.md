@@ -23,6 +23,14 @@ This repository is the public project record. It distinguishes:
 - [Evidence, provenance and audit requirements](docs/PROVENANCE.md)
 - [Русская версия](README_RU.md)
 
+## Governance, criticism, and review
+
+- [Criticism and review protocol](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
+- [Evidence and claim standard](docs/EVIDENCE_AND_CLAIM_STANDARD.md)
+- [AI Agent Constitution](docs/AI_AGENT_CONSTITUTION.md)
+- [Independent review framework](docs/INDEPENDENT_REVIEW_FRAMEWORK.md)
+- [Decision and disagreement records](docs/DECISION_AND_DISAGREEMENT_RECORD.md)
+
 ## What AURION is — and is not
 
 AURION is a developing research and governance project. This repository does not claim that a general autonomous agent, quantum communication network, neural interface, or other advanced capability has been built or validated. Such topics appear as research directions and require independent evidence, safety review, and clear statements of limitations.
