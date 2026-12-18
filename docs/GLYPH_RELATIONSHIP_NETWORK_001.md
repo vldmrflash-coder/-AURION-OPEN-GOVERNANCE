@@ -143,7 +143,7 @@ These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsemen
 
 The full source reconstruction for EFREMOV-306-101 through EFREMOV-306-110 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_101_110.md`. This batch adds:
 - 37 outgoing hyperlink occurrences from nine source entries;
-- 60 atomic claims in `data/EFREMOV_101_110_CLAIM_REGISTER.csv`;
+- 49 atomic claims in `data/EFREMOV_101_110_CLAIM_REGISTER.csv`;
 - G1-only hyperlink records in `data/EFREMOV_101_110_LINK_REVIEW.csv`.
 
 Selected external checks: the ROC's own explanation of theosis by grace; the distinction between Nisan Passover and Tishri New Year; and the Church Slavonic reading of Genesis 2:4.
