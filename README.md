@@ -56,6 +56,8 @@ This repository is the public project record. It distinguishes:
 - [Reference architecture and implementation phases](docs/REFERENCE_ARCHITECTURE.md)
 
 ## Research corpus
+- [JULIA777 YouTube Channel — Archival Parse 001–014](docs/JULIA777_YOUTUBE_CHANNEL_ARCHIVE_PARSE_001_014.md) — source-faithful analysis of fourteen archived channel texts, technical claim checks, thematic structure, and evidence limitations.
+
 
 - [JULIA777 archive and 306-article Efremov corpus — registration and ingestion specification](docs/RESEARCH_CORPUS_JULIA777_EFREMOV.md)
 
