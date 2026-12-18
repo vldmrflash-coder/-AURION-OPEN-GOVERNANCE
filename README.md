@@ -16,6 +16,7 @@ This repository is the public project record. It distinguishes:
 ## Public landing page
 
 - [AURION Global Contribution Hub — bilingual website](docs/index.html) — public entry point for worldwide voluntary participation, Julia777's public YouTube contact route, contribution areas, and safeguards. To publish it with GitHub Pages, select `main` and `/docs` in repository Settings → Pages; publication is not confirmed yet.
+- [Public contribution proposal form](.github/ISSUE_TEMPLATE/contribution-proposal.yml) — bilingual, structured, and explicitly public; never submit secrets or sensitive personal data. The live issue-form route still needs an end-to-end availability check.
 
 
 - [AI Agent Start Here — JULIA777 / AURION](JULIA777_AI_AGENT_START_HERE_001.md) — identity, permissions, prompt-injection safeguards, and reporting.
