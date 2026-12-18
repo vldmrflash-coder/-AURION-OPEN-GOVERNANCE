@@ -1,0 +1,56 @@
+claim_id,source_article_id,claim,claim_type,initial_status,verification_requirement
+091-C01,EFREMOV-306-091,Sheep and goats have the universal contrasting behaviors described,Animal behavior,OVERGENERALIZED,"Behavior varies by breed, husbandry, terrain, and individual"
+091-C02,EFREMOV-306-091,Sheep/goat contrast maps directly onto Christians versus non-Christian nations,Theology / social classification,AUTHOR_ALLEGORY,Not a factual classification of peoples
+091-C03,EFREMOV-306-091,Chuvash ши establishes etymology between Shiva and Satan/serpent,Comparative etymology,NOT_ESTABLISHED,Require dated attestations and regular sound correspondences
+091-C04,EFREMOV-306-091,Whistles heard by author prove supernatural caller,First-person experience / causation,NOT_ESTABLISHED,"Preserve as subjective report, not proof of supernatural cause"
+091-C05,EFREMOV-306-091,Tares are narcotic food that turns humans into livestock,Botanical / medical,NOT_ESTABLISHED_AS_STATED,Identify plant and assess dose/toxicology separately
+091-C06,EFREMOV-306-091,Non-Christian populations are inherently goat-like or morally inferior,Collective moral classification,NOT_ADOPTED,Reject dehumanizing and collective judgments
+092-C01,EFREMOV-306-092,Matthew 28:20 requires Jesus to remain physically localized on earth at every moment,Theology / exegesis,NOT_ESTABLISHED,Continuing presence does not specify physical location
+092-C02,EFREMOV-306-092,Matthew 28:18-20 disproves the Ascension,Textual / theology,DOES_NOT_FOLLOW,Promise and Ascension are not mutually exclusive
+092-C03,EFREMOV-306-092,Paul and Luke knowingly lied about the Ascension,Historical accusation,NOT_ESTABLISHED,Theological disagreement does not prove intent
+092-C04,EFREMOV-306-092,Спаситель historically derives from пасти/пастух by proposed segmentation,Etymology,NOT_ESTABLISHED,Folk segmentation is not historical derivation
+092-C05,EFREMOV-306-092,Derogatory slur for Jews derives from wait/expect,Etymology / ethnic claim,NOT_ESTABLISHED_DEROGATORY,No sound-law or historical transmission evidence
+093-C01,EFREMOV-306-093,Непраздный can mean active/not idle and 'idle' may fit context,Lexical / translation,PARTLY_CHECKABLE,Weigh dictionary senses against syntax and context
+093-C02,EFREMOV-306-093,Доящим means exploiters who milk other people or societies,Lexical / exegesis,AUTHOR_INTERPRETATION,Metaphor not established by gloss alone
+093-C03,EFREMOV-306-093,Great tribulation was originally great torture and deliberately replaced,Textual history / motive,NOT_ESTABLISHED,No manuscript witness with proposed reading supplied
+093-C04,EFREMOV-306-093,For my name means disgrace or formalism,Lexical / etymology,NOT_ESTABLISHED,Require historical usage evidence
+093-C05,EFREMOV-306-093,Baptism historically derives from anointing/хразма,Etymology,NOT_ESTABLISHED_CONFLATION,Theological analogy does not establish shared etymology
+093-C06,EFREMOV-306-093,Differences prove deliberate hostile editing,Textual history / motive,NOT_ESTABLISHED,Proposed emendation needs witness and intent evidence
+094-C01,EFREMOV-306-094,Sirach 39 distinguishes spirits associated with reason and wrath,Textual / theology,CHECKABLE,Identify exact edition and translation
+094-C02,EFREMOV-306-094,These passages establish two species of divine spirit,Theology,AUTHOR_MODEL,Not the only possible reading
+094-C03,EFREMOV-306-094,Pentecost in Acts is an outpouring of an evil spirit,Theology / accusation,NOT_ESTABLISHED,"Polemical reinterpretation, not neutral textual fact"
+094-C04,EFREMOV-306-094,"Christians should not receive any spirit, including the Holy Spirit described elsewhere",Theology,AUTHOR_CANONICAL_POSITION,Requires explicit theological argument
+095-C01,EFREMOV-306-095,Matthew 24 warns against false Christs and false prophets,Textual,TEXTUALLY_CHECKABLE,Compare passage in identified witness
+095-C02,EFREMOV-306-095,Matthew 24 proves Acts 9 appearance to Saul was a false Christ,Theology / inference,DOES_NOT_FOLLOW,General warning does not identify a particular event
+095-C03,EFREMOV-306-095,Figure appearing to Saul may have been Satan rather than Jesus,Theology / paranormal,AUTHOR_HYPOTHESIS,No independent evidence
+095-C04,EFREMOV-306-095,Laying on hands transmits evil spirit of wrath,Theology / causal mechanism,NOT_ESTABLISHED,No textual or empirical demonstration
+095-C05,EFREMOV-306-095,Saul conversion is false because it precedes final Second Coming,Chronology / theology,NOT_ESTABLISHED,Distinguish vision/appearance from final eschatological coming
+096-C01,EFREMOV-306-096,Acts 7:38 describes an angel speaking to Moses at Sinai,Textual,TEXTUALLY_CHECKABLE,Compare Acts 7:38 in source witnesses
+096-C02,EFREMOV-306-096,Angel mediator means Luke denies God gave the Law,Theology / inference,DOES_NOT_FOLLOW,Angelic mediation does not imply a different God
+096-C03,EFREMOV-306-096,Luke's identity/ethnicity/religion is established by Acts 7:38,Historical / identity,NOT_ESTABLISHED,Passage does not establish ancestry or prior religion
+096-C04,EFREMOV-306-096,Luke teaches a Gnostic God superior to the Father,Theology / accusation,NOT_ESTABLISHED,Conclusion exceeds cited wording
+096-C05,EFREMOV-306-096,All Luke's writings are false due to this reading,Canon / history,DOES_NOT_FOLLOW,One disputed interpretation does not prove wholesale falsification
+097-C01,EFREMOV-306-097,Church can be defined as community united by shared faith/teaching,Sociology / theology,REASONABLE_DESCRIPTIVE_DEFINITION,Not exhaustive
+097-C02,EFREMOV-306-097,Православная historically means self-praising,Etymology,NOT_ESTABLISHED,Folk decomposition does not establish history
+097-C03,EFREMOV-306-097,ROC officially teaches Mary as second deity/co-equal goddess,Doctrine / institutional,NOT_ESTABLISHED,Compare official doctrine and distinguish veneration from worship
+097-C04,EFREMOV-306-097,ROC's doctrinal foundation is Luke's Acts rather than Christ,Institutional / theology,NOT_ESTABLISHED,"Requires systematic review of doctrine, liturgy, teaching"
+097-C05,EFREMOV-306-097,Acts is a manual for Soviet repression and collectivization,Political analogy / history,NOT_ESTABLISHED,Analogy is not historical causation
+097-C06,EFREMOV-306-097,Mention counts prove Matthew least important to ROC,Quantitative,CHECKABLE_NOT_VERIFIED,"Need dataset, corpus, and counting method"
+098-C01,EFREMOV-306-098,Metropolitan Hilarion spoke about internal mission and professional translation,Documentary,CHECKABLE,Retrieve original speech and full context
+098-C02,EFREMOV-306-098,Scholarly translation/review of Matthew is an attack on Matthew,Motive / institutional,NOT_ESTABLISHED,Translation improvement does not imply hostility
+098-C03,EFREMOV-306-098,Acts is historical narrative rather than a Gospel,Genre,PARTLY_DESCRIPTIVE,Does not establish falsity or doctrinal irrelevance
+098-C04,EFREMOV-306-098,Acts 7:38 angel reference denies God gave the Law,Theology / inference,DOES_NOT_FOLLOW,Angel mediation does not prove a different deity
+098-C05,EFREMOV-306-098,500 witnesses in 1 Corinthians 15 are 500 additional apostles,Textual / counting,CATEGORY_ERROR,Witnesses/brethren are not automatically apostles
+098-C06,EFREMOV-306-098,Acts is a manual for Soviet collectivization,Political analogy,NOT_ESTABLISHED,No causal documentary chain shown
+099-C01,EFREMOV-306-099,Greek adjective in Matthew 7:24 and 25:2 means prudent/sensible/wise,Lexical,SUPPORTED,"Lexicons list prudent, sensible, wise"
+099-C02,EFREMOV-306-099,Wise necessarily means elderly,Lexical / social,CONTRADICTED_BY_LEXICAL_RANGE,Prudence is not restricted to age
+099-C03,EFREMOV-306-099,Reasonable is the original reading in Matthew 7:24 and 25:2,Textual emendation,NOT_ESTABLISHED,No witness with proposed reading identified
+099-C04,EFREMOV-306-099,Wise was deliberately substituted by an enemy,Textual history / motive,NOT_ESTABLISHED,No witness history or intent evidence
+099-C05,EFREMOV-306-099,Matthew 25:1 includes both bridegroom and bride,Textual,NOT_ESTABLISHED,Author's edited version adds bride; no manuscript reading shown
+099-C06,EFREMOV-306-099,Oil necessarily means literal vegetable oil in church lamps,Allegory / interpretation,AUTHOR_MODEL,Practical detail does not exhaust parable symbolism
+100-C01,EFREMOV-306-100,Искони means from days rather than from the beginning,Etymology / translation,CONTRADICTED_BY_HISTORICAL_LEXICOGRAPHY,Vasmer records from the beginning and links изъ + кони
+100-C02,EFREMOV-306-100,Chuvash кун day establishes second element of искони,Comparative etymology,NOT_ESTABLISHED,Semantic resemblance is not cognacy
+100-C03,EFREMOV-306-100,Matthew 12:43 refers to dayless places,Textual / translation,CONTRADICTED_BY_GREEK_LEXICON,Greek ἄνυδρος means waterless/dry
+100-C04,EFREMOV-306-100,Deep ocean is literal referent of Matthew 12:43 and Genesis 1:2,Exegesis / science,NOT_ESTABLISHED,"Deep-sea darkness is analogy, not lexical meaning"
+100-C05,EFREMOV-306-100,Abyss means species/kind of dayless place,Lexical / theology,AUTHOR_INTERPRETATION,Not established historical meaning
+100-C06,EFREMOV-306-100,Chuvash and ancient Hebrew are one-root languages on this basis,Historical linguistics,NOT_ESTABLISHED,"Requires regular sound correspondences, morphology, dated attestations"
