@@ -50,6 +50,8 @@ This repository is the public project record. It distinguishes:
 - [306-item corpus structure and inspection findings](docs/EFREMOV_306_CORPUS_STRUCTURE.md)
 - [Machine-readable 306-item article catalog](data/EFREMOV_306_ARTICLE_CATALOG.csv)
 - [Claim analysis and verification standard](docs/EFREMOV_CLAIM_ANALYSIS_STANDARD.md)
+- [Internal article cross-reference network (1,181 extracted links)](docs/EFREMOV_INTERNAL_LINK_NETWORK.md)
+- [Structured internal cross-reference data](data/EFREMOV_306_INTERNAL_CROSSREFERENCES.csv)
 
 ## What AURION is — and is not
 
