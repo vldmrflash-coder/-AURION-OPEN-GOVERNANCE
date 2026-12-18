@@ -42,7 +42,7 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 ## GLYPH batch 101–110
 
 - Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_101_110.md`.
-- 60 atomic claims are registered in `data/EFREMOV_101_110_CLAIM_REGISTER.csv`.
+- 49 atomic claims are registered in `data/EFREMOV_101_110_CLAIM_REGISTER.csv`.
 - 37 outgoing hyperlink occurrences from nine source entries are preserved in `data/EFREMOV_101_110_LINK_REVIEW.csv`.
 - Selected external checks: ROC's own description of theosis by grace; Passover 15 Nisan versus Rosh Hashanah 1 Tishri; Genesis 2:4 contains “Господь Бог” before 2:15.
 
