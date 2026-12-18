@@ -60,6 +60,11 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - The dossier distinguishes the Matthew 24 text presentation (071), the Colossians translation/editorial presentation (072), and eight authorial essays (073–080).
 - Revelation is not used as an evidentiary source.
 
+## JULIA777 external technical checks
+
+- `docs/JULIA777_EXTERNAL_CHECKS_PILOT.md` records a limited independent check: CDC sources contradict the COVID-19 vaccine microchip claim for the products covered; official Kafka documentation describes software event streaming over TCP, not a physical neural channel; peer-reviewed reviews confirm neuromorphic spintronics as a research field without supporting hidden human-control claims.
+- Unverified nanothread, torsion, biological-terminal, and chemtrail claims remain “not established in reviewed evidence,” not universally disproven.
+
 ## JULIA777 research framework and claim-audit pilot
 
 - `docs/JULIA777_RESEARCH_FRAMEWORK.md` formalizes the two-status model: archival fact (what a file says) is separate from external truth status.
