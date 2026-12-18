@@ -143,7 +143,7 @@ These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsemen
 
 The full source reconstruction for EFREMOV-306-081 through EFREMOV-306-090 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_081_090.md`. This batch adds:
 - 57 mechanically extracted outgoing hyperlink occurrences across all ten items, targeting 47 distinct articles;
-- 55 atomic claims in `data/EFREMOV_081_090_CLAIM_REGISTER.csv`;
+- 57 atomic claims in `data/EFREMOV_081_090_CLAIM_REGISTER.csv`;
 - a G1-only link table in `data/EFREMOV_081_090_LINK_REVIEW.csv`.
 
 Important distinctions: item 087 is a Chuvash translation with explicit editorial additions; article 088's interpretation of “loved him” as sexual attraction is not established; article 089's “serpent and spider” reading is a conjectural emendation; article 090's levitation and energy-theft claims are not independently supported. No real person is to be classified as a supernatural entity based on these texts.
