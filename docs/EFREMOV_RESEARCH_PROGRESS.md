@@ -1,0 +1,51 @@
+# AURION — Efremov Corpus Research Progress
+
+**Document ID:** AURION-EFREMOV-PROGRESS-001  
+**Status date:** 2026-12-18
+
+## Current verified scope
+
+The Library EPUB was inspected as a ZIP-based EPUB package. It contains 306 XHTML entries named `article-001.xhtml` through `article-306.xhtml`. This is a verified structural fact about the inspected file, not a verification of authorship or content truth.
+
+The first 278 sequence entries are a mixed set, not 278 uniformly authored essays. The catalog and dossier register preserve this uncertainty. At least some entries are text reproductions, translations, or third-party-prepared textual material.
+
+## Deep source reconstruction progress
+
+- **9 of 278** first-sequence entries have source-faithful dossiers: 001–008 and 010.
+- **269 of 278** remain not yet deep-reviewed.
+- Entry 009 is still pending. Its subject is Revelation; the user's standing instruction excludes Revelation as an evidentiary source. The article itself may later be reconstructed as an author's publication, but Revelation will not be used by AURION to establish or refute its claims unless the user changes that boundary.
+- Independent verification of the claims in the nine completed dossiers remains pending. “Deep source reconstruction” means the source text was read and its argument mapped; it does not mean the claims were proven.
+
+## Published dossier files
+
+- `docs/EFREMOV_ARTICLE_DOSSIERS_001_003.md`
+- `docs/EFREMOV_ARTICLE_DOSSIERS_004_006.md`
+- `docs/EFREMOV_ARTICLE_DOSSIERS_007_008_010.md`
+
+## Machine-readable tracking
+
+- `data/EFREMOV_278_DOSSIER_REGISTER.csv` — exact titles, displayed dates, source URLs, EPUB paths, per-entry source hashes, approximate body sizes, internal-link counts, provisional content classes, and dossier status.
+- `data/EFREMOV_306_ARTICLE_CATALOG.csv` — 306-entry structural catalog.
+- `data/EFREMOV_306_INTERNAL_CROSSREFERENCES.csv` — 1,181 mechanically extracted internal link occurrences; semantic interpretation remains pending.
+
+## Integrity and publication boundaries
+
+- Source XHTML hashes identify the extracted EPUB entry bytes used for cataloging. Hashes do not prove authorship, publication authenticity, or truth.
+- The full EPUB and ZIP archive remain in the user's Library. Full article texts have not been copied into this public repository.
+- The repository contains research metadata, methodology, and analytical dossiers, not a complete republication of the copyrighted source corpus.
+- Original authorial formulations, derived summaries, independent evidence, and AURION verdicts must remain separate.
+- Any public excerpt or reproduction requires a rights review.
+
+## Next sequence
+
+Continue item-by-item through the register. For each article:
+1. inspect the complete source item;
+2. preserve title, date, URL, source hash, and exact passage locators;
+3. reconstruct the thesis and reasoning without rewriting the author's position;
+4. identify every material claim and source dependency;
+5. separate textual observations, linguistic hypotheses, historical assertions, theological interpretations, and polemical judgments;
+6. identify missing evidence and counterarguments;
+7. record unresolved questions and review status;
+8. update the register only after the dossier is published and read-back verified.
+
+No article is marked complete merely because its metadata or automated topic tags have been extracted.
