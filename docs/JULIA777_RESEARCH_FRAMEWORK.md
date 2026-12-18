@@ -19,6 +19,8 @@ Within the JULIA777 article series, the semantic index identifies 14 YouTube-ori
 
 The semantic index separately reports 134 indexed text files across the archive. This is an indexing count, not the total ZIP entry count or the number of JULIA777 article files. The full ZIP, catalogue, semantic index, and article register are different inventory objects and must not be merged into one denominator.
 
+The full 279-entry catalogue is preserved in `data/JULIA777_ARCHIVE_279_ENTRY_MANIFEST.csv`. Filenames containing visible mojibake are preserved exactly as catalogued and flagged for ZIP-central-directory reconciliation; they are not silently repaired.
+
 The 14 YouTube article summaries are now registered in `data/JULIA777_YOUTUBE_ARTICLE_REGISTER_001_014.csv`; the 42 files for positions 015–052 remain in `data/JULIA777_ARTICLE_REGISTER_015_052.csv`. The new triage document is summary-derived, not a substitute for reading the original article files. The original ZIP and full text files remain private source material.
 
 ## 3. Mandatory two-status model
