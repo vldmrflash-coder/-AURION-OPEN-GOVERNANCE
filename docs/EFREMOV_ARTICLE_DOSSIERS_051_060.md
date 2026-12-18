@@ -124,7 +124,7 @@ The user's source restrictions are respected: the article's own Hebrew-language 
 **Displayed date:** 7 Oct 2019  
 **Source:** OEBPS/article-054.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-poznaem-istinnoe-znachenie-slova-blazhenny-mtf-53-11-kak-pra  
-**SHA-256:** 1a?  
+**SHA-256:** 117b3e5aba92ddae9290a4a3a58f40fce357eeeee5bebd53176a994dcccc2fbe  
 
 ### Author's thesis and reasoning
 
