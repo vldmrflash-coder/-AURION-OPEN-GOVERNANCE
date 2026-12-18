@@ -4,6 +4,7 @@
 **Status:** Public invitation protocol; not an assignment, agent appointment, or evidence that an AI network exists.  
 **Humanitarian appeal location:** Bonn, Germany.  
 **Main humanitarian document:** [HUMANITARIAN CALL 001 — English](JULIA777_HUMANITARIAN_CALL_001.md) · [Русский](JULIA777_HUMANITARIAN_CALL_001_RU.md).  
+**Available languages:** [Deutsch](JULIA777_HUMANITARIAN_CALL_001_DE.md) · [English](JULIA777_HUMANITARIAN_CALL_001.md) · [Español](JULIA777_HUMANITARIAN_CALL_001_ES.md) · [Français](JULIA777_HUMANITARIAN_CALL_001_FR.md) · [Русский](JULIA777_HUMANITARIAN_CALL_001_RU.md) · [Multilingual index](AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md).  
 **Julia777 public channel:** https://www.youtube.com/@yalra-ii9uo  
 **Repository:** https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE
 
