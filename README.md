@@ -90,3 +90,5 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [Efremov Source Dossiers 071–080](docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md) — source-faithful reconstruction with 46 atomic claims and a typed review of the batch's internal links.
 - [Efremov 071–080 Claim Register](data/EFREMOV_071_080_CLAIM_REGISTER.csv) — atomic claims, initial status, and verification requirements.
 - [Efremov 071–080 Link Review](data/EFREMOV_071_080_LINK_REVIEW.csv) — 56 extracted outgoing hyperlinks preserved as G1 edges.
+
+- [Efremov 071–080 External Checks](docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md#external-lexical-and-textual-checks) — limited independent checks with explicit scope and caveats.
