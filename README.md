@@ -81,3 +81,6 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 
 ---
 **Project principle:** Human dignity, life, truth, accountability, and freedom come before technological ambition.
+
+- [GLYPH Cross-Corpus Relationship Network](docs/GLYPH_RELATIONSHIP_NETWORK_001.md) — typed graph architecture connecting Efremov and JULIA777 while separating explicit links, thematic parallels, analogies, and verified claims.
+- [GLYPH Efremov–JULIA777 Theme Crosswalk](data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv) — provisional theme-level bridges with explicit evidence requirements.
