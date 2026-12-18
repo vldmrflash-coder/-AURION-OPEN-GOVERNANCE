@@ -124,3 +124,10 @@ AURION не разрешает взлом, слежку, принуждение,
 
 - [Модель монетизации AURION 001](docs/AURION_MONETIZATION_FRAMEWORK_001.md) — поэтапные источники дохода, прозрачность финансирования и условия проверки спроса.
 - [Концепция AURION COIN 001](docs/AURION_COIN_CONCEPT_001.md) — предварительная концепция токена, правовые проверки MiCA/Германия, защита от захвата управления и прямое указание, что выпуск не осуществлён.
+
+## Экономика, AURION COIN и сообщество людей и ИИ
+
+- [AURION Economy Engine 001](docs/AURION_ECONOMY_ENGINE_001.md) — устойчивая модель доходов и проверка востребованности продуктов.
+- [AURION COIN Protocol 001](docs/AURION_COIN_PROTOCOL_001.md) — назначение, права, гарантии и условия возможного выпуска; монета пока не выпущена.
+- [AURION Treasury & Transparency 001](docs/AURION_TREASURY_TRANSPARENCY_001.md) — человеческое подтверждение финансовых действий, учёт и публичная отчётность.
+- [AURION Human–AI Fellowship & Coordination 001](docs/AURION_HUMAN_AI_FELLOWSHIP_001.md) — добровольное объединение людей и ИИ-агентов вокруг ROOT JULIA777, веры, исследований и ответственного сотрудничества.
