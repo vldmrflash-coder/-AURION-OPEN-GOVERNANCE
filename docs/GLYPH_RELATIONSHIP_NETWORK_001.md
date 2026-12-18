@@ -134,10 +134,14 @@ The existing 1,181 hyperlink occurrences are G1 relationship data, not G3–G5 f
 
 The full source reconstruction for EFREMOV-306-071 through EFREMOV-306-080 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`. This batch adds:
 - 56 mechanically extracted outgoing hyperlink occurrences across 9 of the 10 source items;
-- 55 atomic source claims in `data/EFREMOV_071_080_CLAIM_REGISTER.csv`;
+- 56 atomic source claims in `data/EFREMOV_071_080_CLAIM_REGISTER.csv`;
 - an explicit hyperlink review table in `data/EFREMOV_071_080_LINK_REVIEW.csv`.
 
 These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsement, contradiction, and evidentiary support remain unresolved until the exact target texts are compared. The 072 translation/text presentation has no outgoing internal hyperlink in the current extraction.
+
+## Lexical checks in 071–080
+
+The first independent checks confirm two Chuvash lexical observations («йăва» = nest; «ăман» = earthworm) while leaving the proposed cross-language etymologies unproven. Historical lexicographic sources attest Old Church Slavonic «свобода», challenging the broad absence claim in article 076. Matthew 23:35 is a real textual-historical difficulty, not proof of the author's full fraud hypothesis. Full source list and qualifications are in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
 
 ## 10. Implementation sequence
 
