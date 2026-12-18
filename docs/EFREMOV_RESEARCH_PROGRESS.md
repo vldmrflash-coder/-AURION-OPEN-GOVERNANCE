@@ -41,7 +41,7 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 ## GLYPH batch 091–100
 
 - Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_091_100.md`.
-- 60 atomic claims are registered in `data/EFREMOV_091_100_CLAIM_REGISTER.csv`.
+- 55 atomic claims are registered in `data/EFREMOV_091_100_CLAIM_REGISTER.csv`.
 - 14 outgoing hyperlink occurrences from seven entries are preserved in `data/EFREMOV_091_100_LINK_REVIEW.csv`.
 - Selected external checks: Orthodox distinction between worship and veneration; Greek `phronimos` = prudent/sensible/wise; `iskoni` = from the beginning; `anydros` = waterless/dry.
 
