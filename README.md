@@ -31,6 +31,15 @@ This repository is the public project record. It distinguishes:
 - [Independent review framework](docs/INDEPENDENT_REVIEW_FRAMEWORK.md)
 - [Decision and disagreement records](docs/DECISION_AND_DISAGREEMENT_RECORD.md)
 
+## Multi-agent architecture and verification
+
+- [Multi-agent governance architecture](docs/MULTI_AGENT_GOVERNANCE.md)
+- [Truth Verification Engine](docs/TRUTH_VERIFICATION_ENGINE.md)
+- [Human Sovereignty Protection](docs/HUMAN_SOVEREIGNTY_PROTECTION.md)
+- [Multi-agent message protocol MAMP-001](docs/MULTI_AGENT_MESSAGE_PROTOCOL.md)
+- [Multi-agent threat model](docs/MULTI_AGENT_THREAT_MODEL.md)
+- [Reference architecture and implementation phases](docs/REFERENCE_ARCHITECTURE.md)
+
 ## What AURION is — and is not
 
 AURION is a developing research and governance project. This repository does not claim that a general autonomous agent, quantum communication network, neural interface, or other advanced capability has been built or validated. Such topics appear as research directions and require independent evidence, safety review, and clear statements of limitations.
