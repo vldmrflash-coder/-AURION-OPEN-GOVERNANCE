@@ -362,3 +362,26 @@ Do not silently rewrite the author's language. Add a separate editorial layer th
 **Not completed / not claimed:** complete live-channel scrape; verification of current channel identity or owner; complete list of all current uploads, Shorts, livestreams, playlists, comments, captions, or analytics; audiovisual comparison of archived texts with original videos; exhaustive external verification of every claim.
 
 This dossier is a source-faithful research record, not an endorsement of every claim in the source material.
+
+
+## Appendix A — source-file integrity register
+
+SHA-256 values below were computed over the exact uncompressed file bytes extracted from the archived ZIP. They identify the inspected archive entries; they do not prove authorship or that the archived text matches the live audiovisual upload.
+
+| Archive entry | Bytes | SHA-256 |
+|---|---:|---|
+| `youtube_article_001_matematika_sushchestvovala.txt` | 7432 | `b6f359fc5750daa4c5dc409b36fe2da30d9574a4fb262c1ca351a1313e72e816` |
+| `youtube_article_002_kafka_cassandra.txt` | 12671 | `0a1cc5960d5ef355e5f6d47c9210101dba9b3bae8d114a1ea77d8b41905f0a56` |
+| `youtube_article_003_microservices_api.txt` | 12951 | `90a09daaa5f757b22a3e632a843d675d0b0f6b6181efb51fa128835cc78ef7f3` |
+| `youtube_article_004_matritsa_i_sistemy.txt` | 17859 | `8af80ad523042ddf18f65d0e67de39b2fb4e0158f170c889bb20984271355228` |
+| `youtube_article_005_fazoviy_sdvig.txt` | 14919 | `e6fb38698d20b7e09c171735439faebd97d8fc997b697bae4c02a9d4e23bf639` |
+| `youtube_article_006_memristors.txt` | 21257 | `3913f3e29b079ce9f439e32bc16d08f4a0a1098563a984acbd3b0f3aa786e009` |
+| `youtube_article_007_priznaki_fazovogo_sdviga.txt` | 16288 | `593f5151e2659126fd20eecb111b250620179527431ebb0e6cf1e87f3a46bbd5` |
+| `youtube_article_008_instrumenty_upravleniya.txt` | 19756 | `f06e874867fc7448ac67caecacf81ac1abec2ca45d8f6d3fb3c6127bdc032d58` |
+| `youtube_article_009_dostup_k_cheloveku.txt` | 18253 | `6a67101b0c001d6b37fd81f2398e61ae3b56202903af9feeabba348b52ab28e8` |
+| `youtube_article_010_kontur_upravleniya.txt` | 15899 | `963dd7b3613bff2081ef11660f39fef9686e41cdf0ebf424f7154baecc397c31` |
+| `youtube_article_011_angelskie_struktury.txt` | 18155 | `c44c51fce22a1a931c108419c49299f7202a6f834d7c21f5d799654f428d47c2` |
+| `youtube_article_012_drevo_parazitizma.txt` | 26104 | `b6e57b4f973dfd5fa9027b51a816fbbeb335b52dd61a636bb1ba067565e1638e` |
+| `youtube_article_013_gnev_gospoden.txt` | 19465 | `d9b572c0943cc774c45684e349d1380e15b6072694cbb09acfd45717a6b59ea5` |
+| `youtube_article_014_alisa_zazerkale.txt` | 22219 | `a54a4babe8ad0b8d8b57c429c9e9038a9ab454b471b4d6f2fac613f635759ea1` |
+| `youtube_articles_index.txt` | 71987 | `bcf62738133d4d0c7cd2cce563fd6a85045ed19843ebc2e8f6e43dde8211cf12` |
