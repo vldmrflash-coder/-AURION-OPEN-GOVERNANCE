@@ -1,0 +1,50 @@
+claim_id,source_article_id,claim,claim_type,initial_status,verification_requirement
+101-C01,EFREMOV-306-101,Matthew 24:12 links lawlessness with cooling love,Textual / theology,TEXTUALLY_CHECKABLE,Separate ethical interpretation from lexical proof
+101-C02,EFREMOV-306-101,Every person contains an inner lawless one/Satanic force,Theology / anthropology,AUTHOR_MODEL,Not empirical finding
+101-C03,EFREMOV-306-101,Microbes cause religious rituals for their own purposes,Biomedical / behavior,NOT_ESTABLISHED,Determine if cited paper is hypothesis or experimental evidence
+101-C04,EFREMOV-306-101,People leaving Orthodoxy are governed by malicious force or microbes,Social / medical,UNSUPPORTED_STIGMATIZING,Religious affiliation is not a medical condition
+101-C05,EFREMOV-306-101,Microbes explain schizophrenia or spiritual experiences,Medical,NOT_ESTABLISHED,Not diagnostic or treatment model
+102-C01,EFREMOV-306-102,Matthew 24:24 warns about false Christs/prophets showing signs,Textual,TEXTUALLY_CHECKABLE,Compare source witness
+102-C02,EFREMOV-306-102,All contemporary miracles in Jesus' name are necessarily false,Theology,NOT_ESTABLISHED,Warning against deception is not universal proof
+102-C03,EFREMOV-306-102,False was deliberately inserted into 2 Thessalonians 2:9,Textual history / motive,NOT_ESTABLISHED,No manuscript apparatus supplied
+102-C04,EFREMOV-306-102,Any modern miracle worker is a false Christ,Theology / identity,AUTHOR_GENERALIZATION,Not factual identification
+102-C05,EFREMOV-306-102,A claimed miracle should be verified before acceptance,Epistemic,SOUND_VERIFICATION_PRINCIPLE,Apply without assuming all claims false
+103-C01,EFREMOV-306-103,Благодать historically derives from благо делать,Etymology,NOT_ESTABLISHED,Wordplay is not historical derivation
+103-C02,EFREMOV-306-103,Grace should be understood primarily as good deeds,Theology / ethics,AUTHOR_INTERPRETATION,Separate ethics from lexical origin
+103-C03,EFREMOV-306-103,Noah's favor is connected with righteous conduct,Biblical interpretation,TEXTUALLY_GROUNDED_IN_PART,Review narrative context
+103-C04,EFREMOV-306-103,Grace is earned by works rather than received as gift,Theology,NOT_ESTABLISHED_UNIVERSAL_DOCTRINE,Compare broader biblical/doctrinal record
+104-C01,EFREMOV-306-104,Flesh and blood cannot inherit means mortal bodily condition must be transformed,Theology,PLAUSIBLE_READING,Not exclusive interpretation
+104-C02,EFREMOV-306-104,Blood is literally soul and flesh is serpent's skin,Anatomy / theology,NOT_ESTABLISHED_AS_ANATOMY,Symbolism is not physiology
+104-C03,EFREMOV-306-104,Spiritual body is built through obedience and good deeds,Theology / ethics,AUTHOR_MODEL,Not empirical anatomy
+104-C04,EFREMOV-306-104,Paul's language is false unless subordinated to Matthew,Canon / theology,AUTHOR_POSITION,Not established textual fact
+104-C05,EFREMOV-306-104,Soul is a feminine Eve-like entity within the body,Theology / anthropology,AUTHOR_SYMBOLIC_MODEL,Not literal anatomy or universal gender fact
+105-C01,EFREMOV-306-105,Man of lawlessness is a teacher of Orthodox theosis,Theology / identity,AUTHOR_INTERPRETATION,Not established by passage alone
+105-C02,EFREMOV-306-105,Orthodox theosis teaches humans become God by nature or a second deity,Doctrine,CONTRADICTED_BY_OFFICIAL_ROC_EXPLANATIONS,"ROC says deification by grace, not nature"
+105-C03,EFREMOV-306-105,Theosis is identical to serpent's autonomous promise,Theology,NOT_ESTABLISHED,Distinct concepts are conflated
+105-C04,EFREMOV-306-105,Anyone teaching theosis is an antichrist,Religious accusation,NOT_ESTABLISHED,Disagreement does not establish identity
+106-C01,EFREMOV-306-106,Hesychasm and Sufi dhikr share repetition/ascetic features,Comparative religion,PARTLY_CHECKABLE,Surface similarities do not establish doctrinal identity
+106-C02,EFREMOV-306-106,Hesychast prayer is equivalent to sexual union with gods,Religious accusation,NOT_ESTABLISHED,No reliable source or doctrinal basis
+106-C03,EFREMOV-306-106,Clothing/outward resemblance proves historical descent/shared occult practice,Historical / cultural,NOT_ESTABLISHED,Visual resemblance is not transmission evidence
+106-C04,EFREMOV-306-106,Hesychasts and Sufis are sorcerers/volkhvs,Group accusation,UNSUPPORTED_STIGMATIZING,Not adopted as factual description
+106-C05,EFREMOV-306-106,Repetitive prayer necessarily causes spiritual deception,Psychology / theology,NOT_ESTABLISHED,Distinguish religious practice from harmful conduct
+107-C01,EFREMOV-306-107,Passover occurs in autumn after Rosh Hashanah,Calendar / history,CONTRADICTED,Passover 15 Nisan; Rosh Hashanah 1 Tishri
+107-C02,EFREMOV-306-107,First month in biblical festival calendar is Tishri,Calendar / text,CONTRADICTED,Nisan is first month for festival count
+107-C03,EFREMOV-306-107,Fig-tree cursing proves Passover was September/October,Historical inference,DOES_NOT_FOLLOW,Depends on mistaken calendar equation
+107-C04,EFREMOV-306-107,"Mark says not season for figs, proving Gospel irrational/false",Textual / historical,DOES_NOT_FOLLOW,Mark's note does not prove irrationality or falsity
+107-C05,EFREMOV-306-107,"Fig tree must be literal calendar marker, not symbol",Exegesis,NOT_ESTABLISHED,Requires literary/theological analysis
+108-C01,EFREMOV-306-108,Fig tree can symbolize a person/community without spiritual fruit,Theology / allegory,AUTHOR_INTERPRETATION,One possible application
+108-C02,EFREMOV-306-108,Leaves without fruit represent outward religion without deeds,Ethics / theology,COHERENT_MORAL_APPLICATION,Not literal identification
+108-C03,EFREMOV-306-108,Fig tree in Matthew 21 definitively means human soul only,Exegesis,NOT_ESTABLISHED,Compare alternative symbolic readings
+108-C04,EFREMOV-306-108,Fig tree curse proves event happened in autumn,Calendar / history,NOT_ESTABLISHED,Separate symbol from date
+109-C01,EFREMOV-306-109,Chuvash paha has a sense related to value/preciousness,Lexical,CHECKABLE,Verify dictionaries and usage
+109-C02,EFREMOV-306-109,Russian благословение derives from proposed Chuvash phrase,Comparative etymology,NOT_ESTABLISHED,Semantic resemblance is not borrowing
+109-C03,EFREMOV-306-109,Проклятие means taking back valuable essence by Chuvash segmentation,Etymology / theology,NOT_ESTABLISHED,Need dated attestations and sound laws
+109-C04,EFREMOV-306-109,Serpent was originally four-legged and lost legs by curse,Biblical / biological,THEOLOGICAL_INTERPRETATION,Not biological evidence
+109-C05,EFREMOV-306-109,"Gut, blood, and animal soul form literal serpent-derived system",Anatomy / metaphysics,UNSUPPORTED_AS_ANATOMY,"Symbolic model, not physiology"
+109-C06,EFREMOV-306-109,Blessing and curse are changes in spiritual value,Theology / ethics,AUTHOR_MODEL,Keep as conceptual model
+110-C01,EFREMOV-306-110,Господь derives historically from Chuvash owner/master term,Comparative etymology,NOT_ESTABLISHED,No dated borrowing or sound correspondences
+110-C02,EFREMOV-306-110,Благо derives historically from Chuvash paha,Comparative etymology,NOT_ESTABLISHED,Semantic resemblance insufficient
+110-C03,EFREMOV-306-110,Lord God first appears only at Genesis 2:15,Textual,CONTRADICTED_IN_STANDARD_CHURCH_SLAVONIC,Genesis 2:4 already reads Lord God
+110-C04,EFREMOV-306-110,God becomes Lord only after acquiring ownership of a person,Theology / word meaning,AUTHOR_MODEL,Not historical word meaning
+110-C05,EFREMOV-306-110,Different peoples have inherent levels of linguistic/spiritual purity,Ethnic / social,UNSUPPORTED_DISCRIMINATORY,No collective ranking adopted
+110-C06,EFREMOV-306-110,Word resemblance establishes Chuvash ancestry/direct relation to ancient peoples,Historical linguistics,NOT_ESTABLISHED,Need systematic linguistic/genealogical evidence
