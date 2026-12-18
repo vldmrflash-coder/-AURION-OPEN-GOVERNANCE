@@ -68,6 +68,15 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - Matthew 23:35 is a genuine textual-historical difficulty, but this does not establish the author's accusation against Zechariah.
 - External-check sources and qualifications are documented in the 071–080 dossier.
 
+## GLYPH complete source graph
+
+- 306 Efremov article nodes registered.
+- 1,181 extracted hyperlink occurrences normalized as G1 `EXPLICIT_HYPERLINK` edges.
+- 279 archive-entry nodes registered for the combined EFREMOV/JULIA777 ZIP.
+- 38 provisional cross-corpus thematic bridges recorded; these are not verified dependencies.
+- 106 of 278 authorial-range Efremov items have deep dossiers; the remaining 169 are not yet deep-reviewed, with three source-edition items treated separately.
+- Full node and edge datasets are linked in the GLYPH network document.
+
 ## GLYPH batch 071–080
 
 - Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
