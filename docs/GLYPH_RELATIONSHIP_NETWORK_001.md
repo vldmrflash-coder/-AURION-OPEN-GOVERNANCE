@@ -143,7 +143,7 @@ These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsemen
 
 The full source reconstruction for EFREMOV-306-091 through EFREMOV-306-100 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_091_100.md`. This batch adds:
 - 14 extracted outgoing hyperlink occurrences from seven source items;
-- 60 atomic claims in `data/EFREMOV_091_100_CLAIM_REGISTER.csv`;
+- 55 atomic claims in `data/EFREMOV_091_100_CLAIM_REGISTER.csv`;
 - G1-only hyperlink records in `data/EFREMOV_091_100_LINK_REVIEW.csv`.
 
 Selected external checks distinguish Orthodox veneration from worship, confirm the lexical range of Greek `phronimos`, and correct the proposed readings of `iskoni` and `anydros`. Full references and limitations are in the dossier.
