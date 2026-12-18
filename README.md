@@ -57,6 +57,7 @@ This repository is the public project record. It distinguishes:
 - [Source-faithful dossiers for articles 007, 008 and 010](docs/EFREMOV_ARTICLE_DOSSIERS_007_008_010.md)
 - [Source-faithful dossiers for articles 011–020](docs/EFREMOV_ARTICLE_DOSSIERS_011_020.md)
 - [Source-faithful dossiers for articles 021–030](docs/EFREMOV_ARTICLE_DOSSIERS_021_030.md)
+- [Source-faithful dossiers for articles 031–040](docs/EFREMOV_ARTICLE_DOSSIERS_031_040.md)
 - [278-entry dossier progress register](data/EFREMOV_278_DOSSIER_REGISTER.csv)
 - [Internal article cross-reference network (1,181 extracted links)](docs/EFREMOV_INTERNAL_LINK_NETWORK.md)
 - [Structured internal cross-reference data](data/EFREMOV_306_INTERNAL_CROSSREFERENCES.csv)
