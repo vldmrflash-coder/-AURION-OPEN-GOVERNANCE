@@ -102,6 +102,6 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 
 - [JULIA777 External Technical Checks](docs/JULIA777_EXTERNAL_CHECKS_PILOT.md) — limited independent review of vaccine microchip, Kafka, neuromorphic spintronics, and related claims.
 
-- [Efremov Source Dossiers 091–100](docs/EFREMOV_ARTICLE_DOSSIERS_091_100.md) — source-faithful reconstruction with 60 atomic claims and selected external lexical checks.
+- [Efremov Source Dossiers 091–100](docs/EFREMOV_ARTICLE_DOSSIERS_091_100.md) — source-faithful reconstruction with 55 atomic claims and selected external lexical checks.
 - [Efremov 091–100 Claim Register](data/EFREMOV_091_100_CLAIM_REGISTER.csv) — atomic claims and verification requirements.
 - [Efremov 091–100 Link Review](data/EFREMOV_091_100_LINK_REVIEW.csv) — 14 extracted hyperlink occurrences.
