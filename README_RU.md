@@ -50,6 +50,8 @@ AURION — открытая человекоцентричная рамка дл
 - [Структура корпуса из 306 материалов и результаты инвентаризации](docs/EFREMOV_306_CORPUS_STRUCTURE.md)
 - [Машиночитаемый каталог 306 материалов](data/EFREMOV_306_ARTICLE_CATALOG.csv)
 - [Стандарт анализа и проверки утверждений](docs/EFREMOV_CLAIM_ANALYSIS_STANDARD.md)
+- [Подробные досье по статьям 001–003 с сохранением авторской позиции](docs/EFREMOV_ARTICLE_DOSSIERS_001_003.md)
+- [Реестр 278 материалов и статусов исследования](data/EFREMOV_278_DOSSIER_REGISTER.csv)
 - [Сеть внутренних ссылок между статьями (1 181 извлечённая ссылка)](docs/EFREMOV_INTERNAL_LINK_NETWORK.md)
 - [Структурированные данные внутренних связей](data/EFREMOV_306_INTERNAL_CROSSREFERENCES.csv)
 
