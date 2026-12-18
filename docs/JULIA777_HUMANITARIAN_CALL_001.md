@@ -21,6 +21,23 @@
 
 You do not need to provide everything. One concrete, manageable act of help can matter.
 
+## 1A. Help must fit the people — it must not become an ultimatum
+
+An offer of a flat, house, or private room may be well-intentioned, but that option will not fit every situation. Due to objective personal circumstances, people may be unable to accept a particular relocation or accommodation offer. They do not have to disclose private reasons publicly.
+
+**Declining one unsuitable accommodation option does not mean refusing all help.** No one should impose the condition: “Accept this exact accommodation on our terms, or receive no help at all.” No one should be shamed, accused of ingratitude, or forced to explain a refusal.
+
+Help should be discussed with the recipients and shaped around what they can genuinely and willingly accept. Possible forms include, but are not limited to:
+- food, water, warm clothing, footwear, blankets, and suitable sleeping equipment;
+- access to a shower, laundry and drying facilities, and hygiene supplies;
+- phone charging, a power bank, or safe access to electricity;
+- transport, temporary storage of belongings, and help with essential purchases;
+- accompaniment to an advice centre or social service, translation, and help with documents;
+- another concrete arrangement the people themselves consider safe and acceptable;
+- temporary accommodation — only if the specific offer is suitable, freely accepted, and its conditions are clear in advance.
+
+The right first question is: **“What kind of help would actually work for you, and what are you comfortable accepting?”** If someone declines an offer, calmly ask whether another form of help would be useful — and respect the answer.
+
 ## 2. How to respond
 
 1. Leave one brief, respectful message through the public [Julia777 YouTube channel](https://www.youtube.com/@yalra-ii9uo), if comments are available, or ask for a safe contact route through the public channel.
