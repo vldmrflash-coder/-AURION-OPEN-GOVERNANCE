@@ -118,3 +118,9 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [GLYPH Efremov 306-Node Register](data/GLYPH_EFREMOV_306_NODE_REGISTER.csv) — all 306 catalogue items as typed source nodes.
 - [GLYPH Efremov 1,181-Edge List](data/GLYPH_EFREMOV_306_EDGE_LIST.csv) — every extracted internal hyperlink, retained as G1 explicit-link evidence.
 - [GLYPH JULIA777 279-Entry Node Register](data/GLYPH_JULIA777_ARCHIVE_NODE_REGISTER.csv) — all archive entries, with corpus category and encoding flags.
+
+
+## Sustainability and AURION COIN
+
+- [AURION Monetization Framework 001](docs/AURION_MONETIZATION_FRAMEWORK_001.md) — proposed staged revenue model, transparency rules, and validation gates.
+- [AURION COIN Concept 001](docs/AURION_COIN_CONCEPT_001.md) — concept-only token design, MiCA/Germany review gates, anti-capture safeguards, and explicit no-launch status.
