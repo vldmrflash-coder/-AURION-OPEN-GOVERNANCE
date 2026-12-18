@@ -92,7 +92,7 @@ The article's criticism of religious institutions is part of its author's positi
 
 ### Content classification
 
-This entry is a long reproduction/presentation of the biblical text known as Lamentations, rather than a conventional argumentative essay. It must not be counted as 15,000 characters of original Efremov prose. The entry may include editorial spelling, punctuation, chapter/verse formatting, headings, or translation choices; those need to be identified by collation.
+This entry is a long Russian-language presentation of the biblical text known as Lamentations, rather than a conventional argumentative essay. It must not be counted as 15,000 characters of original Efremov prose. The visible text is arranged as five chapters with verse numbering and modern Russian wording. The EPUB entry does not, in the inspected heading and body, identify a manuscript witness, edition, or translator. Its precise textual base therefore remains unknown; do not assume it is a direct Old Slavic transcription.
 
 ### Required textual dossier
 
@@ -200,7 +200,7 @@ The story about the alleged apparition and the elder's sexual conduct is an anec
 
 ### Content classification
 
-This item presents a translation/textual rendering of Ezekiel 18 from Old Slavic manuscripts. It is not a standard argumentative essay. The title attributes the translation to the manuscript tradition, but the exact manuscripts, folios, editorial method, and translation policy must be identified before the text can be treated as a reproducible edition.
+This item explicitly states: “Рукописи № 89 и № 90”; it links to the Russian State Library manuscript portal and says: “Перевод и толкование мое.” It is therefore a mixed translation-and-commentary item, not merely a neutral transcription. The entry contains a verse-by-verse Russian rendering of Ezekiel 18, editorial explanations in parentheses, lexical glosses, cross-references, and a substantial theological commentary. The article does not provide repository-specific shelfmarks or folio numbers for manuscripts 89 and 90 in the visible citation. The source must be identified precisely before the translation can be reproduced or evaluated.
 
 ### Required textual dossier
 
@@ -263,11 +263,12 @@ The article also moves from linguistic speculation to ethnic identity and collec
 
 ### Content classification
 
-This item is presented as a complete Russian translation of 2 Peter from a named Old Slavic textual source, the “Кристанипольский апостол.” It should be treated as a translation/text edition, not as 20,000 characters of original authorial prose.
+This item presents a complete Russian translation of 2 Peter attributed to the “Кристанипольский апостол,” but it is not simply a translation. The text is interleaved with extensive authorial commentary, lexical explanations, theological conclusions, and polemics against Pauline letters. It should be classified as a mixed translation-plus-commentary edition, not as 20,000 characters of original prose and not as an unedited manuscript transcription. One commentary passage quotes Revelation 3:20; in accordance with the user's standing source boundary, AURION records that the author uses this passage but does not use Revelation as evidence.
 
 ### Required textual dossier
 
 - Establish the exact identity, repository, shelfmark, date, and catalog record of the “Кристанипольский апостол.”
+- Separate every verse of the translated epistle from the commentary that follows it; do not attribute commentary to the manuscript or to Peter.
 - Determine whether the cited source is a manuscript, printed edition, or modern facsimile/transcription.
 - Identify whether the translation is by Efremov, copied from another translator, or editorially adapted.
 - Compare all verses with the source witness; record additions, omissions, variant readings, and normalized spellings.
