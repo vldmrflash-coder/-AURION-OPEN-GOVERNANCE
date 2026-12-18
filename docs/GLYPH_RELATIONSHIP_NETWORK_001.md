@@ -170,6 +170,16 @@ Important distinctions: item 087 is a Chuvash translation with explicit editoria
 
 The first independent checks confirm two Chuvash lexical observations («йăва» = nest; «ăман» = earthworm) while leaving the proposed cross-language etymologies unproven. Historical lexicographic sources attest Old Church Slavonic «свобода», challenging the broad absence claim in article 076. Matthew 23:35 is a real textual-historical difficulty, not proof of the author's full fraud hypothesis. Full source list and qualifications are in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
 
+## YouTube series 001–014
+
+The 14 JULIA777 YouTube-origin texts now have a separate source register and summary-based triage. The initial GLYPH pattern is:
+- #001: spinors and Cartan mathematics ↔ mathematical-geometry research;
+- #002–#010: Kafka, Cassandra, microservices, memristors, digital twins, phase-shift, and alleged human-control channels ↔ themes of word, cognition, deception, and discernment;
+- #011–#013: angelic network, coherence, and spiritual parasitism ↔ theological/spiritual authority themes;
+- #014: mirror-world/digital-double metaphor ↔ textual substitution and identity themes.
+
+These are thematic bridges, not evidence that the claimed hidden mechanisms exist.
+
 ## JULIA777 external technical checks
 
 The pilot's CDC, Apache Kafka, and *Nature*/*npj Spintronics* checks are recorded in `docs/JULIA777_EXTERNAL_CHECKS_PILOT.md`. They confirm a narrow distinction: real vaccine composition, software event streaming, and neuromorphic spintronics research do not establish the archive's additional claims about hidden implants, torsion channels, or human control.
