@@ -88,6 +88,13 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - The pilot distinguishes real technologies (Kafka, WebSocket, neuromorphic research, memristors, spintronics) from unsupported claims that they form a hidden system controlling people.
 - The JULIA777 archive remains a source corpus, not an independently verified account of the alleged mechanisms.
 
+## JULIA777 YouTube articles 001–014
+
+- Archive catalogue and semantic index identify 14 YouTube-origin text articles #001–#014, separate from the 42 distinct article files #015–#052.
+- `data/JULIA777_YOUTUBE_ARTICLE_REGISTER_001_014.csv` records titles, upload times, file sizes, and index summaries.
+- `docs/JULIA777_YOUTUBE_ARTICLES_001_014_TRIAGE.md` classifies claims and separates real computing technologies from unverified human-control mechanisms.
+- Inventory counts use the 279-entry archive catalogue as the top-level count; 134 is the semantic index's text-file count, not the ZIP total.
+
 ## JULIA777 inventory progress
 
 - A first structured register has been generated from the archive semantic index for **42 distinct files** covering numbered positions 015–052.
