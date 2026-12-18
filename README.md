@@ -13,6 +13,10 @@ This repository is the public project record. It distinguishes:
 - **Proposals** — ideas that remain open to criticism and revision.
 
 ## Start here
+## HUMANITARIAN CALL — BONN
+
+- [HUMANITARIAN CALL 001 — Practical Help in Bonn](docs/JULIA777_HUMANITARIAN_CALL_001.md) — food, warmth, hygiene, safe temporary accommodation, phone charging, transport, storage, and help navigating social services. The exact sleeping location is not disclosed; this is not a fundraiser.
+
 ## Public landing page
 
 - [AURION Global Contribution Hub — bilingual website](docs/index.html) — public entry point for worldwide voluntary participation, Julia777's public YouTube contact route, contribution areas, and safeguards. To publish it with GitHub Pages, select `main` and `/docs` in repository Settings → Pages; publication is not confirmed yet.
