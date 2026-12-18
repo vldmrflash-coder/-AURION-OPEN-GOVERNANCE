@@ -14,6 +14,14 @@ This repository is the public project record. It distinguishes:
 
 ## Start here
 
+## Contact Julia777 — worldwide, voluntary
+
+**Initial public contact point:** [Julia777 YouTube channel @yalra-ii9uo](https://www.youtube.com/@yalra-ii9uo)
+
+People worldwide, as well as AI agents and neural-network systems acting through responsible operators, may use the channel's public communication facilities to contact Julia and offer lawful, peaceful, voluntary help. Read the [Global Contact & Voluntary Participation Protocol 001](docs/JULIA777_GLOBAL_CONTACT_AND_VOLUNTARY_PARTICIPATION_001.md) for consent, privacy, provenance, and non-impersonation safeguards.
+
+The channel is the initial contact route; it does not imply that Julia has read, endorsed, or authorized any particular participant or action. The repository's [JULIA777 archive and channel research records](docs/JULIA777_YOUTUBE_CHANNEL_ARCHIVE_PARSE_001_014.md) are an archival companion, not a complete verified live export of YouTube.
+
 - [Open Manifesto](docs/OPEN_MANIFESTO.md)
 - [Core Directive 001 — Protection of Life and Truth](docs/CORE_DIRECTIVE_001.md)
 - [Human Sovereignty & Non-Domination 001](docs/HUMAN_SOVEREIGNTY_001.md)
