@@ -88,6 +88,11 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - The pilot distinguishes real technologies (Kafka, WebSocket, neuromorphic research, memristors, spintronics) from unsupported claims that they form a hidden system controlling people.
 - The JULIA777 archive remains a source corpus, not an independently verified account of the alleged mechanisms.
 
+## Full JULIA777 archive manifest
+
+- `data/JULIA777_ARCHIVE_279_ENTRY_MANIFEST.csv` contains all 279 catalogue entries, including files, images, archive-management materials, biblical scans, and YouTube assets.
+- Filename strings with visible encoding corruption are preserved as catalogued and explicitly flagged; do not treat them as corrected ZIP paths until central-directory reconciliation.
+
 ## JULIA777 YouTube articles 001–014
 
 - Archive catalogue and semantic index identify 14 YouTube-origin text articles #001–#014, separate from the 42 distinct article files #015–#052.
