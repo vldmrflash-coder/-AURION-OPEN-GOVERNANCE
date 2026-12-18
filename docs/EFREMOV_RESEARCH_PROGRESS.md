@@ -39,7 +39,7 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 ## GLYPH batch 071–080
 
 - Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
-- 46 atomic claims are registered in `data/EFREMOV_071_080_CLAIM_REGISTER.csv`.
+- 55 atomic claims are registered in `data/EFREMOV_071_080_CLAIM_REGISTER.csv`.
 - 56 outgoing hyperlink occurrences are recorded in `data/EFREMOV_071_080_LINK_REVIEW.csv`; these remain G1 mechanical edges, not semantic confirmations.
 - The dossier distinguishes the Matthew 24 text presentation (071), the Colossians translation/editorial presentation (072), and eight authorial essays (073–080).
 - Revelation is not used as an evidentiary source.
