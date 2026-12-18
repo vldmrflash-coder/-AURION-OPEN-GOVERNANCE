@@ -17,10 +17,10 @@ Revelation is not used as an evidentiary source. Broad accusations against Jews,
 
 ## EFREMOV-306-101 — Lawlessness, inner resistance, and the microbe hypothesis
 
-**Title:** «О беззаконии и о беззаконнике, Мтф, 24:12»  
-**Date:** 24 Sep 2019 · **Source:** `OEBPS/article-101.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-o-bezzakonii-i-o-bezzakonnike-mtf-2412  
-**SHA-256:** `4a92ef01b04a5dfd98e5dfae44c0ed11415a55ecb9e8d7c66e8ad9bbd35a2c6e`
+**Title:** Что значат Евангельские слова: «И за умножения безъзакония изъсякнет любовь многих»? /Мтф, 24:12/
+**Date:** 2 Oct 2019 · **Source:** `OEBPS/article-101.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-chto-znachat-evangelskie-slova-i-za-umnozheniya-bezzakoniya
+**SHA-256:** `068a74b3ae204714d547c6697b66eb4b4f0fbf0e4e5c34c82bd23a8b00de2db7`
 
 ### Author's thesis
 
@@ -48,10 +48,10 @@ Separate the theological meaning of lawlessness from the biological hypothesis. 
 
 ## EFREMOV-306-102 — False signs, false Christs, and proposed textual deletion
 
-**Title:** «О чудесах и знамениях последних времен: почему не надо верить чудесам и знамениям, творимым именем Исуса Христоса?»  
-**Date:** 24 Sep 2019 · **Source:** `OEBPS/article-102.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-o-chudesah-i-znameniyah-poslednih-vremen-pochemu-ne-nado-verit  
-**SHA-256:** `2f0f8b8b68c9e24b8e4d7b3b0f3f17f7f10c56a7b3f6b8f1b3c2a0d4f7e9c6a1`
+**Title:** Являются ли нынешние чудеса и творение чудес признаком святости?
+**Date:** 19 Sep 2019 · **Source:** `OEBPS/article-102.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-yavlyautsya-li-nyneshnie-chudesa-i-tvorenie-chudes-priznakom
+**SHA-256:** `55e81a05e161536dec1b25ac8da6f668b5427963d740d90f62cb70ca112363ec`
 
 ### Author's thesis
 
@@ -77,10 +77,10 @@ Compare the exact Greek and Slavonic readings of 2 Thessalonians 2:9 across witn
 
 ## EFREMOV-306-103 — Grace as “good deeds”
 
-**Title:** «Что значит слово “благодать” и “благодатный”?»  
-**Date:** 24 Sep 2019 · **Source:** `OEBPS/article-103.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-chto-znachit-slovo-blagodat-i-blagodatnyi  
-**SHA-256:** `bda4a13b8a1f2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef01234567`
+**Title:** Значение слова благодать или благодеть согласно священному Писанию. Что говорит священное Писание о благодети?
+**Date:** 27 Sep 2019 · **Source:** `OEBPS/article-103.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-znachenie-slova-blagodat-ili-blagodet-soglasno-svyaschennomu
+**SHA-256:** `43b27abf3ecde6e3299c2880caa4c24c33a657bb0d6d03c12bc8f22f140d2b96`
 
 ### Author's thesis
 
@@ -105,10 +105,10 @@ Separate the lexical origin of «благодать» from a moral interpretatio
 
 ## EFREMOV-306-104 — Flesh, blood, soul, and the spiritual body
 
-**Title:** «Как понимать слова апостола Павла: “плоть и кровь не могут наследовать Царствия Божия”? (1 Кор, 15:50)»  
-**Date:** 24 Sep 2019 · **Source:** `OEBPS/article-104.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-kak-ponimat-slova-apostola-pavla-plot-i-krov-ne-mogut-nasl  
-**SHA-256:** `a2c13b4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f809`
+**Title:** Как понимать сказанное апостолом Павлом: плоть и кровь не могут наследовать Царствия Небесного (1 Корф. 15:50)?
+**Date:** 16 Sep 2019 · **Source:** `OEBPS/article-104.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-kak-ponimat-skazannoe-apostolom-pavlom-plot-i-krov-ne-mogut
+**SHA-256:** `75a3a24e54f517ba0a6bdcd7922c789c73c51f8f472cc5c7f6bece3e607f2dee`
 
 ### Author's thesis
 
@@ -136,10 +136,10 @@ Read 1 Corinthians 15 as a whole, especially the contrast between perishable/imp
 
 ## EFREMOV-306-105 — Theosis and the Antichrist
 
-**Title:** «Кто такой антихрист? (2 Фес, 2:4)»  
-**Date:** 24 Sep 2019 · **Source:** `OEBPS/article-105.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-kto-takoi-antihrist-2-fes-24  
-**SHA-256:** `c8d3e4f5a6b79800112233445566778899aabbccddeeff001122334455667788`
+**Title:** Правильно читаем послание апостола Павла об антихристе: как его распознать и в каком храме он сядет как(яко) бог (2 Солун. 2 или 2 Фесс. 2)
+**Date:** 16 Sep 2019 · **Source:** `OEBPS/article-105.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-pravilno-chitaem-poslanie-apostola-pavla-ob-antihriste-kak-e
+**SHA-256:** `b750965146a5dee6b33ce8d6ac826d3282b3ced9d9ea3e152f1f6946a6014ba7`
 
 ### Author's thesis
 
@@ -172,10 +172,10 @@ Compare the author's claim with official ROC doctrinal sources and patristic tex
 
 ## EFREMOV-306-106 — Hesychasm, Sufism, and accusations of sorcery
 
-**Title:** «Слово о молитве Иисусовой, об исихазме и о волхвах»  
-**Date:** 24 Sep 2019 · **Source:** `OEBPS/article-106.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-slovo-o-molitve-iisusovoi-ob-isihazme-i-o-volhvah  
-**SHA-256:** `d9e8f7a6b5c4d3e2f10987654321abcdedcba9876543210fedcba9876543210`
+**Title:** Совет желающим творить внутреннюю «умную» Исусову молитву и хотящим стать «богами по благодати»
+**Date:** 23 Sep 2019 · **Source:** `OEBPS/article-106.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-sovet-zhelauschim-tvorit-vnutrennuu-umnuu-isusovu-molitvu-i
+**SHA-256:** `b616e44fdd3e14ca6a748569639583ac6822d38fec9cd0d6437933f017e0556c`
 
 ### Author's thesis
 
@@ -201,10 +201,10 @@ Use primary descriptions of hesychasm and Sufi dhikr; compare their theology and
 
 ## EFREMOV-306-107 — The fig tree, Passover, and a mistaken calendar equation
 
-**Title:** «За что же Исус Христос проклял смоковницу? (Мтф, 21:18–22)»  
-**Date:** 23 Sep 2019 · **Source:** `OEBPS/article-107.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-za-chto-zhe-isus-hristos-proklyal-smokovnicu-mtf-2118-22  
-**SHA-256:** `e1f2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f70`
+**Title:** За что же Исус Христос проклял смоковницу и когда празднуется «еврейско-иудейская» пасха?
+**Date:** 28 Sep 2019 · **Source:** `OEBPS/article-107.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-za-chto-zhe-isus-hristos-proklyal-smokovnicu-i-kogda-prazdnu
+**SHA-256:** `92dfeb86384c36bdb3e7d588d11ed8ab17415b0bc2c49c4a82f3139758783543`
 
 ### Author's thesis
 
@@ -238,10 +238,10 @@ Separate the spring festival calendar from the autumn civil new year; compare Ex
 
 ## EFREMOV-306-108 — The fig tree as the human soul
 
-**Title:** «Что есть смоковница, которую проклял Исус Христос?»  
-**Date:** 23 Sep 2019 · **Source:** `OEBPS/article-108.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-chto-est-smokovnica-kotoruu-proklyal-isus-hristos  
-**SHA-256:** `f0e1d2c3b4a5968778695a4b3c2d1e0f1029384756aabbccddeeff0011223344`
+**Title:** Что означает смоковница, проклятая Исусом (Иисусом) Христосом (Мтф, 21:18-19)?
+**Date:** 27 Nov 2019 · **Source:** `OEBPS/article-108.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-chto-oznachaet-smokovnica-proklyataya-isusom-iisusom-hristos
+**SHA-256:** `dac383db49659bbaf190661ec2b75003ff3ff9bd6447583633699a1089df4b67`
 
 ### Author's thesis
 
@@ -268,10 +268,10 @@ Keep the moral allegory distinct from the historical event and from botanical se
 
 ## EFREMOV-306-109 — Blessing, curse, and Chuvash lexical interpretation
 
-**Title:** «Что значит слово “благословение” и “проклятие”?»  
-**Date:** 22 Sep 2019 · **Source:** `OEBPS/article-109.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-chto-znachit-slovo-blagoslovenie-i-proklyatie  
-**SHA-256:** `0a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef`
+**Title:** Познаем значение слов «благословение» и «проклятие» через Священное Писание и чувашский язык
+**Date:** 20 Oct 2019 · **Source:** `OEBPS/article-109.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-poznaem-znachenie-slov-blagoslovenie-i-proklyatie-cherez-svy
+**SHA-256:** `ef92848abeabcc026200c43c96cf1671d9cd6d834ac4e59429fd4f03667ea3ff`
 
 ### Author's thesis
 
@@ -298,10 +298,10 @@ Verify Chuvash words independently; keep the symbolic reading separate from hist
 
 ## EFREMOV-306-110 — “Lord,” “good,” and the proposed Chuvash roots
 
-**Title:** «Что значит слово “Господь” и “благо”?»  
-**Date:** 22 Sep 2019 · **Source:** `OEBPS/article-110.xhtml`  
-**URL:** https://m.vk.ru/@totalrecall2019-chto-znachit-slovo-gospod-i-blago  
-**SHA-256:** `1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef`
+**Title:** Познаем значение слов Господа «Никто же не благ, токмо един Бог» (Мтф, 19:17), а так же значение и этимологию слова «Господь»
+**Date:** 21 Oct 2019 · **Source:** `OEBPS/article-110.xhtml`
+**URL:** https://m.vk.ru/@totalrecall2019-poznaem-znachenie-slov-gospoda-nikto-zhe-ne-blag-tokmo-edin
+**SHA-256:** `af6b4aa764a6b2c12bcd76bdb0a382a06edf625b1445ac7fd2fa4d9bd4f0033d`
 
 ### Author's thesis
 
