@@ -44,6 +44,13 @@ This repository is the public project record. It distinguishes:
 
 - [JULIA777 archive and 306-article Efremov corpus — registration and ingestion specification](docs/RESEARCH_CORPUS_JULIA777_EFREMOV.md)
 
+## Pyotr Vladimirovich Efremov — dedicated research corpus
+
+- [Author-centered research framework](docs/EFREMOV_AUTHOR_RESEARCH_FRAMEWORK.md)
+- [306-item corpus structure and inspection findings](docs/EFREMOV_306_CORPUS_STRUCTURE.md)
+- [Machine-readable 306-item article catalog](data/EFREMOV_306_ARTICLE_CATALOG.csv)
+- [Claim analysis and verification standard](docs/EFREMOV_CLAIM_ANALYSIS_STANDARD.md)
+
 ## What AURION is — and is not
 
 AURION is a developing research and governance project. This repository does not claim that a general autonomous agent, quantum communication network, neural interface, or other advanced capability has been built or validated. Such topics appear as research directions and require independent evidence, safety review, and clear statements of limitations.
