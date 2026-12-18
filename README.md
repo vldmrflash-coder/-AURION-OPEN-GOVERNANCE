@@ -109,3 +109,6 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [Efremov Source Dossiers 101–110](docs/EFREMOV_ARTICLE_DOSSIERS_101_110.md) — source-faithful reconstruction with 49 atomic claims and selected external checks.
 - [Efremov 101–110 Claim Register](data/EFREMOV_101_110_CLAIM_REGISTER.csv) — atomic claims and verification requirements.
 - [Efremov 101–110 Link Review](data/EFREMOV_101_110_LINK_REVIEW.csv) — 37 extracted internal hyperlink occurrences.
+
+- [JULIA777 YouTube Article Register 001–014](data/JULIA777_YOUTUBE_ARTICLE_REGISTER_001_014.csv) — 14 source files with upload metadata and index summaries.
+- [JULIA777 YouTube Article Triage 001–014](docs/JULIA777_YOUTUBE_ARTICLES_001_014_TRIAGE.md) — source-summary triage and evidence boundaries.
