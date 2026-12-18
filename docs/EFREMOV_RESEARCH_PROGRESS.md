@@ -36,6 +36,13 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - The 1,181 extracted Efremov hyperlinks remain G1 mechanical evidence. The 56 outgoing links from entries 071–080 are separately tabulated in `data/EFREMOV_071_080_LINK_REVIEW.csv`; their semantics remain unreviewed. They are not yet semantic or independent-verification findings.
 - JULIA777's archive map and semantic index are used as navigation aids; a full per-file JULIA777 register and exact source-span crosswalk remain future work.
 
+## External checks added for 071–080
+
+- Chuvash «йăва» = “nest” and «ăман» = earthworm are lexically attested; proposed historical etymologies to Eve and mammon remain unproven.
+- Old Church Slavonic «свобода» is attested in historical lexicographic sources; this challenges the broad absence claim in article 076, while exact Gospel-witness coverage still needs collation.
+- Matthew 23:35 is a genuine textual-historical difficulty, but this does not establish the author's accusation against Zechariah.
+- External-check sources and qualifications are documented in the 071–080 dossier.
+
 ## GLYPH batch 071–080
 
 - Ten entries have source-faithful dossiers in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`.
