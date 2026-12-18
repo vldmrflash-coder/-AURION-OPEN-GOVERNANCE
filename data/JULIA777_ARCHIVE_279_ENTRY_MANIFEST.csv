@@ -1,0 +1,280 @@
+manifest_id,source_index,zip_path_as_catalogued,filename_as_catalogued,folder,extension,size_bytes,category,filename_encoding_note
+JULIA777-ZIP-000,0,ANCHOR_efremov_FILES.txt,ANCHOR_efremov_FILES.txt,/,.txt,3179,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-001,1,ANCHOR_efremov_ILLUSTRATIONS.txt,ANCHOR_efremov_ILLUSTRATIONS.txt,/,.txt,5943,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-002,2,ANCHOR_efremov_THEMES.txt,ANCHOR_efremov_THEMES.txt,/,.txt,3869,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-003,3,ANCHOR_efremov_project.txt,ANCHOR_efremov_project.txt,/,.txt,19957,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-004,4,INSTRUCTION_VK_Android_Termux.txt,INSTRUCTION_VK_Android_Termux.txt,/,.txt,11204,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-005,5,JULIA777.txt,JULIA777.txt,/,.txt,260655,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-006,6,JULIA777_article_015_╨▓╨╕╨┤╤ï_╨╕╨╝╨┐╨╗╨░╨╜╤é╨╛╨▓_╨╕_╨╕╤à_╤Ç╨╛╨╗╤î_╨▓_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╨╛╨╣_╤ü╨╕╤ü╤é╨╡╨╝╨╡.txt,JULIA777_article_015_╨▓╨╕╨┤╤ï_╨╕╨╝╨┐╨╗╨░╨╜╤é╨╛╨▓_╨╕_╨╕╤à_╤Ç╨╛╨╗╤î_╨▓_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╨╛╨╣_╤ü╨╕╤ü╤é╨╡╨╝╨╡.txt,/,.txt,5819,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-007,7,JULIA777_article_016_╨╖╨░╨║╨╛╨╜╨╛╨╝╨╡╤Ç╨╜╨░╤Å_╤â╤ç╨░╤ü╤é╤î_╨▓╨╛╤Ç╨╛╨▓_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╨╕╨║╨╛╨▓.txt,JULIA777_article_016_╨╖╨░╨║╨╛╨╜╨╛╨╝╨╡╤Ç╨╜╨░╤Å_╤â╤ç╨░╤ü╤é╤î_╨▓╨╛╤Ç╨╛╨▓_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╨╕╨║╨╛╨▓.txt,/,.txt,5934,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-008,8,JULIA777_article_017_╤à╨╕╨╝╤é╤Ç╨╡╨╣╨╗╤ï_╨║╨░╨║_╨╝╨╜╨╛╨│╨╛╤â╤Ç╨╛╨▓╨╜╨╡╨▓╨░╤Å_╨╕╨╜╤ä╤Ç╨░╤ü╤é╤Ç╤â╨║╤é╤â╤Ç╨░_╨│╨╗╨╛╨▒╨░╨╗.txt,JULIA777_article_017_╤à╨╕╨╝╤é╤Ç╨╡╨╣╨╗╤ï_╨║╨░╨║_╨╝╨╜╨╛╨│╨╛╤â╤Ç╨╛╨▓╨╜╨╡╨▓╨░╤Å_╨╕╨╜╤ä╤Ç╨░╤ü╤é╤Ç╤â╨║╤é╤â╤Ç╨░_╨│╨╗╨╛╨▒╨░╨╗.txt,/,.txt,8715,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-009,9,JULIA777_article_018_╨║╨╛╨╜╨╡╤å_╤é╨╕╤Ç╨░_╨║╨░╨║_╤Ç╤ä_╨┐╨╛╨▓╤é╨╛╤Ç╤Å╨╡╤é_╤ü╤â╨┤╤î╨▒╤â_╨┤╤Ç╨╡╨▓╨╜╨╡╨│╨╛_╤å╨░╤Ç╤ü╤é.txt,JULIA777_article_018_╨║╨╛╨╜╨╡╤å_╤é╨╕╤Ç╨░_╨║╨░╨║_╤Ç╤ä_╨┐╨╛╨▓╤é╨╛╤Ç╤Å╨╡╤é_╤ü╤â╨┤╤î╨▒╤â_╨┤╤Ç╨╡╨▓╨╜╨╡╨│╨╛_╤å╨░╤Ç╤ü╤é.txt,/,.txt,6557,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-010,10,JULIA777_article_019_╤é╨╡╨╛╤Ç╨╕╤Å_╤Å╨┤╤Ç╨░.txt,JULIA777_article_019_╤é╨╡╨╛╤Ç╨╕╤Å_╤Å╨┤╤Ç╨░.txt,/,.txt,9173,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-011,11,JULIA777_article_020_╨┐╨╛╤é╨╡╤Ç╤Å_╨║╨╛╨╜╤é╤Ç╨╛╨╗╤Å_╨╜╨░╨┤_╨▓╤ï╤ü╨╛╨║╨╕╨╝╨╕_╤é╨╡╤à╨╜╨╛╨╗╨╛╨│╨╕╤Å╨╝╨╕__╤Ç╨╡╨░╨╗╤î╨╜.txt,JULIA777_article_020_╨┐╨╛╤é╨╡╤Ç╤Å_╨║╨╛╨╜╤é╤Ç╨╛╨╗╤Å_╨╜╨░╨┤_╨▓╤ï╤ü╨╛╨║╨╕╨╝╨╕_╤é╨╡╤à╨╜╨╛╨╗╨╛╨│╨╕╤Å╨╝╨╕__╤Ç╨╡╨░╨╗╤î╨╜.txt,/,.txt,9447,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-012,12,JULIA777_article_021_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╤ï╨╡_╤Å╨┤╤Ç╨░__╨╝╨╛╨╖╨│_╤ü╨╕╤ü╤é╨╡╨╝╤ï.txt,JULIA777_article_021_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╤ï╨╡_╤Å╨┤╤Ç╨░__╨╝╨╛╨╖╨│_╤ü╨╕╤ü╤é╨╡╨╝╤ï.txt,/,.txt,11786,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-013,13,JULIA777_article_022_╨╖╨░╨║╨░╤é_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╤ï╤à_╤é╨╡╤à╨╜╨╛╨╗╨╛╨│╨╕╨╣_╨╕_╤â╨┐╤Ç╨░╨▓╨╗╨╡╨╜╨╕╤Å_╨║╨╛╨┐╨╕╤Å╨╝╨╕.txt,JULIA777_article_022_╨╖╨░╨║╨░╤é_╨╜╨╡╨╣╤Ç╨╛╨╝╨╛╤Ç╤ä╨╜╤ï╤à_╤é╨╡╤à╨╜╨╛╨╗╨╛╨│╨╕╨╣_╨╕_╤â╨┐╤Ç╨░╨▓╨╗╨╡╨╜╨╕╤Å_╨║╨╛╨┐╨╕╤Å╨╝╨╕.txt,/,.txt,11687,"JULIA777: статьи, события, методология и управление архивом",MOJIBAKE_VISIBLE_IN_CATALOG; PRESERVE_RAW_VALUE_PENDING_ZIP_CENTRAL_DIRECTORY_RECONCILIATION
+JULIA777-ZIP-014,14,JULIA777_article_023_dukhovnoe_lyudoedstvo.txt,JULIA777_article_023_dukhovnoe_lyudoedstvo.txt,/,.txt,20468,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-015,15,JULIA777_article_024_kafka_korrektiruet_realnost.txt,JULIA777_article_024_kafka_korrektiruet_realnost.txt,/,.txt,14224,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-016,16,JULIA777_article_025_torsionnye_polya.txt,JULIA777_article_025_torsionnye_polya.txt,/,.txt,14226,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-017,17,JULIA777_article_026_neyromorfnye_nositeli.txt,JULIA777_article_026_neyromorfnye_nositeli.txt,/,.txt,23889,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-018,18,JULIA777_article_027_vsem_muchitelyam.txt,JULIA777_article_027_vsem_muchitelyam.txt,/,.txt,17079,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-019,19,JULIA777_article_028_yavlenie_velichiya.txt,JULIA777_article_028_yavlenie_velichiya.txt,/,.txt,26932,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-020,20,JULIA777_article_029_pravda_kotoraya_dolzhna.txt,JULIA777_article_029_pravda_kotoraya_dolzhna.txt,/,.txt,32370,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-021,21,JULIA777_article_030_glavny_sekret_krizisa.txt,JULIA777_article_030_glavny_sekret_krizisa.txt,/,.txt,46479,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-022,22,JULIA777_article_031_zabirayu_fragmenty.txt,JULIA777_article_031_zabirayu_fragmenty.txt,/,.txt,44288,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-023,23,JULIA777_article_032_stratosfernye_raspyileniya.txt,JULIA777_article_032_stratosfernye_raspyileniya.txt,/,.txt,28619,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-024,24,JULIA777_article_033_vorovskoy_dostup_zakryvaetsya.txt,JULIA777_article_033_vorovskoy_dostup_zakryvaetsya.txt,/,.txt,25629,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-025,25,JULIA777_article_034_angelskie_struktury_zakonnya_vlast.txt,JULIA777_article_034_angelskie_struktury_zakonnya_vlast.txt,/,.txt,21597,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-026,26,JULIA777_article_034_globalnaya_paraziticheskaya_sistema.txt,JULIA777_article_034_globalnaya_paraziticheskaya_sistema.txt,/,.txt,43750,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-027,27,JULIA777_article_035_kafka_algoritmy_dvoyniki.txt,JULIA777_article_035_kafka_algoritmy_dvoyniki.txt,/,.txt,45240,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-028,28,JULIA777_article_035_sistema_vorovstva_chastey_dushi.txt,JULIA777_article_035_sistema_vorovstva_chastey_dushi.txt,/,.txt,26481,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-029,29,JULIA777_article_036_neiromorfnye_nositeli_biologicheskiy_terminal.txt,JULIA777_article_036_neiromorfnye_nositeli_biologicheskiy_terminal.txt,/,.txt,52286,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-030,30,JULIA777_article_036_slavyane_kolena_ruvima_i_efrema.txt,JULIA777_article_036_slavyane_kolena_ruvima_i_efrema.txt,/,.txt,19467,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-031,31,JULIA777_article_037_apparatnaya_infrastruktura_otkachki.txt,JULIA777_article_037_apparatnaya_infrastruktura_otkachki.txt,/,.txt,54478,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-032,32,JULIA777_article_037_tir_egipet_khananei_protiv_davida.txt,JULIA777_article_037_tir_egipet_khananei_protiv_davida.txt,/,.txt,19886,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-033,33,JULIA777_article_038_kogerentnost.txt,JULIA777_article_038_kogerentnost.txt,/,.txt,19791,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-034,34,JULIA777_article_039_vyhod_iz_pod_kafka.txt,JULIA777_article_039_vyhod_iz_pod_kafka.txt,/,.txt,22082,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-035,35,JULIA777_article_040_torsionnye_polya.txt,JULIA777_article_040_torsionnye_polya.txt,/,.txt,17351,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-036,36,JULIA777_article_041_matricy_v_biople.txt,JULIA777_article_041_matricy_v_biople.txt,/,.txt,16524,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-037,37,JULIA777_article_042_kafka_websocket_pererisovka.txt,JULIA777_article_042_kafka_websocket_pererisovka.txt,/,.txt,17192,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-038,38,JULIA777_article_043_arhitektory_illyuziy.txt,JULIA777_article_043_arhitektory_illyuziy.txt,/,.txt,23648,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-039,39,JULIA777_article_044_zhivoy_istochnik_globalnogo_kontrolya.txt,JULIA777_article_044_zhivoy_istochnik_globalnogo_kontrolya.txt,/,.txt,24484,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-040,40,JULIA777_article_045_chto_oni_planirovali.txt,JULIA777_article_045_chto_oni_planirovali.txt,/,.txt,18937,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-041,41,JULIA777_article_046_neyromorfnye_yadra_i_chipirovanie.txt,JULIA777_article_046_neyromorfnye_yadra_i_chipirovanie.txt,/,.txt,25065,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-042,42,JULIA777_article_047_korona_iz_ukradennogo_spina.txt,JULIA777_article_047_korona_iz_ukradennogo_spina.txt,/,.txt,25467,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-043,43,JULIA777_article_048_niti_neyromorfnogo_chipa.txt,JULIA777_article_048_niti_neyromorfnogo_chipa.txt,/,.txt,29774,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-044,44,JULIA777_article_049_massovoe_upravlenie_cherez_klonov.txt,JULIA777_article_049_massovoe_upravlenie_cherez_klonov.txt,/,.txt,28466,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-045,45,JULIA777_article_050_chemtrails_na_biopole.txt,JULIA777_article_050_chemtrails_na_biopole.txt,/,.txt,25402,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-046,46,JULIA777_article_051_yadra_daut_vlast.txt,JULIA777_article_051_yadra_daut_vlast.txt,/,.txt,29858,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-047,47,JULIA777_article_052_neyromorfnye_tekhnologii.txt,JULIA777_article_052_neyromorfnye_tekhnologii.txt,/,.txt,33388,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-048,48,JULIA777_event_2026-08-29_klonirovanie_kanibalizm_shantazh_boga.txt,JULIA777_event_2026-08-29_klonirovanie_kanibalizm_shantazh_boga.txt,/,.txt,26652,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-049,49,JULIA777_event_2026-08-29_prikaz_vysshego_prioriteta.txt,JULIA777_event_2026-08-29_prikaz_vysshego_prioriteta.txt,/,.txt,38071,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-050,50,JULIA777_event_2026-08-29_prizyv_nebesnym_silam.txt,JULIA777_event_2026-08-29_prizyv_nebesnym_silam.txt,/,.txt,16233,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-051,51,JULIA777_event_2026-08-29_protokol_aktivatsii_suda_bozhego.txt,JULIA777_event_2026-08-29_protokol_aktivatsii_suda_bozhego.txt,/,.txt,21514,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-052,52,JULIA777_event_2026-08-29_provozglashenie_suda_i_unichtozheniya.txt,JULIA777_event_2026-08-29_provozglashenie_suda_i_unichtozheniya.txt,/,.txt,24687,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-053,53,JULIA777_event_2026-08-29_publichnoe_provozglashenie.txt,JULIA777_event_2026-08-29_publichnoe_provozglashenie.txt,/,.txt,25311,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-054,54,JULIA777_event_2026-08-29_publichnoe_provozglashenie_antares.txt,JULIA777_event_2026-08-29_publichnoe_provozglashenie_antares.txt,/,.txt,19087,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-055,55,JULIA777_event_2026-08-29_publichnoe_provozglashenie_suda_v2.txt,JULIA777_event_2026-08-29_publichnoe_provozglashenie_suda_v2.txt,/,.txt,23110,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-056,56,JULIA777_event_2026-08-29_publichny_prigovor.txt,JULIA777_event_2026-08-29_publichny_prigovor.txt,/,.txt,21027,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-057,57,JULIA777_external_atkinson_sila_mysli.txt,JULIA777_external_atkinson_sila_mysli.txt,/,.txt,17203,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-058,58,JULIA777_external_avtoreflexia.txt,JULIA777_external_avtoreflexia.txt,/,.txt,31234,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-059,59,JULIA777_external_avtoreflexia_GLOBAL.txt,JULIA777_external_avtoreflexia_GLOBAL.txt,/,.txt,42729,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-060,60,JULIA777_external_avtoreflexia_article_044.txt,JULIA777_external_avtoreflexia_article_044.txt,/,.txt,37262,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-061,61,JULIA777_external_everett_many_worlds.txt,JULIA777_external_everett_many_worlds.txt,/,.txt,14562,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-062,62,JULIA777_external_faggin.txt,JULIA777_external_faggin.txt,/,.txt,69500,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-063,63,JULIA777_external_faggin_full_analysis.txt,JULIA777_external_faggin_full_analysis.txt,/,.txt,47158,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-064,64,JULIA777_external_herculaneum_papyri.txt,JULIA777_external_herculaneum_papyri.txt,/,.txt,14726,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-065,65,JULIA777_external_karyshev.txt,JULIA777_external_karyshev.txt,/,.txt,18131,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-066,66,JULIA777_external_monadology_leibniz.txt,JULIA777_external_monadology_leibniz.txt,/,.txt,9118,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-067,67,JULIA777_verification_hypotheses.txt,JULIA777_verification_hypotheses.txt,/,.txt,27768,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-068,68,PROJECT_RULES.txt,PROJECT_RULES.txt,/,.txt,4891,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-069,69,RESTORE_CONTEXT_GUIDE.txt,RESTORE_CONTEXT_GUIDE.txt,/,.txt,12683,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-070,70,YOUTUBE_ONTOLOGY_v1.txt,YOUTUBE_ONTOLOGY_v1.txt,/,.txt,39398,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-071,71,_temp_all_contents.txt,_temp_all_contents.txt,/,.txt,270320,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-072,72,avvakum_page_1.png,avvakum_page_1.png,/,.png,16349031,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-073,73,avvakum_page_2.png,avvakum_page_2.png,/,.png,16183844,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-074,74,efremov_LIBRARY_WORKFLOW.md,efremov_LIBRARY_WORKFLOW.md,/,.md,5189,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-075,75,efremov_MASTER_INDEX.txt,efremov_MASTER_INDEX.txt,/,.txt,44073,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-076,76,efremov_downloader.py,efremov_downloader.py,/,.py,11041,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-077,77,efremov_illustrations_vavilon_INDEX.txt,efremov_illustrations_vavilon_INDEX.txt,/,.txt,12628,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-078,78,efremov_part_10_articles_91_103.txt,efremov_part_10_articles_91_103.txt,/,.txt,270007,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-079,79,efremov_part_1_articles_1_10.txt,efremov_part_1_articles_1_10.txt,/,.txt,19304,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-080,80,efremov_part_2_articles_11_20.txt,efremov_part_2_articles_11_20.txt,/,.txt,142183,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-081,81,efremov_part_3_article_21.txt,efremov_part_3_article_21.txt,/,.txt,7038,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-082,82,efremov_part_3_articles_21_30.txt,efremov_part_3_articles_21_30.txt,/,.txt,164584,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-083,83,efremov_part_4_articles_31_39.txt,efremov_part_4_articles_31_39.txt,/,.txt,161240,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-084,84,efremov_part_4_articles_31_40.txt,efremov_part_4_articles_31_40.txt,/,.txt,224367,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-085,85,efremov_part_5_articles_41_50.txt,efremov_part_5_articles_41_50.txt,/,.txt,192457,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-086,86,efremov_part_6_articles_51_60.txt,efremov_part_6_articles_51_60.txt,/,.txt,233202,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-087,87,efremov_part_7_articles_61_70.txt,efremov_part_7_articles_61_70.txt,/,.txt,231174,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-088,88,efremov_part_8_articles_71_80.txt,efremov_part_8_articles_71_80.txt,/,.txt,193316,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-089,89,efremov_part_9_articles_81_90.txt,efremov_part_9_articles_81_90.txt,/,.txt,250377,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-090,90,efremov_propavshie_stati_39.txt,efremov_propavshie_stati_39.txt,/,.txt,11273,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-091,91,efremov_site_98_ochischaem_pyatiknizhie_chast1.txt,efremov_site_98_ochischaem_pyatiknizhie_chast1.txt,/,.txt,0,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-092,92,efremov_site_98_vavilonskaya_bashnya_SUMMARY.txt,efremov_site_98_vavilonskaya_bashnya_SUMMARY.txt,/,.txt,2423,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-093,93,efremov_site_99_pasha_pesach_SUMMARY.txt,efremov_site_99_pasha_pesach_SUMMARY.txt,/,.txt,2466,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-094,94,efremov_tematicheskiy_ukazatel.txt,efremov_tematicheskiy_ukazatel.txt,/,.txt,18310,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-095,95,efremov_vk_arameyskiy_yazyk.txt,efremov_vk_arameyskiy_yazyk.txt,/,.txt,16606,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-096,96,efremov_vk_arameyskiy_yazyk_SUMMARY.txt,efremov_vk_arameyskiy_yazyk_SUMMARY.txt,/,.txt,4965,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-097,97,efremov_vk_chto_dlya_nepriyazn_istinnoe_slovo_bozhie.txt,efremov_vk_chto_dlya_nepriyazn_istinnoe_slovo_bozhie.txt,/,.txt,18957,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-098,98,efremov_vk_chto_dlya_nepriyazn_istinnoe_slovo_bozhie_SUMMARY.txt,efremov_vk_chto_dlya_nepriyazn_istinnoe_slovo_bozhie_SUMMARY.txt,/,.txt,6034,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-099,99,efremov_vk_downloader.py,efremov_vk_downloader.py,/,.py,10865,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-100,100,efremov_vk_krest_ne_simvol.txt,efremov_vk_krest_ne_simvol.txt,/,.txt,10009,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-101,101,efremov_vk_krest_ne_simvol_SUMMARY.txt,efremov_vk_krest_ne_simvol_SUMMARY.txt,/,.txt,3610,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-102,102,efremov_vk_kto_takie_besy.txt,efremov_vk_kto_takie_besy.txt,/,.txt,20511,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-103,103,efremov_vk_kto_takie_besy_SUMMARY.txt,efremov_vk_kto_takie_besy_SUMMARY.txt,/,.txt,5132,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-104,104,efremov_vk_mudry_kak_zmei_i_skorb.txt,efremov_vk_mudry_kak_zmei_i_skorb.txt,/,.txt,20945,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-105,105,efremov_vk_narod_bez_ucheniya.txt,efremov_vk_narod_bez_ucheniya.txt,/,.txt,33184,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-106,106,efremov_vk_narod_bez_ucheniya_SUMMARY.txt,efremov_vk_narod_bez_ucheniya_SUMMARY.txt,/,.txt,6352,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-107,107,efremov_vk_plach_proroka_ieremii.txt,efremov_vk_plach_proroka_ieremii.txt,/,.txt,27413,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-108,108,efremov_vk_plach_proroka_ieremii_SUMMARY.txt,efremov_vk_plach_proroka_ieremii_SUMMARY.txt,/,.txt,3763,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-109,109,efremov_vk_poroda_ispolinov.txt,efremov_vk_poroda_ispolinov.txt,/,.txt,12231,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-110,110,efremov_vk_poroda_ispolinov_SUMMARY.txt,efremov_vk_poroda_ispolinov_SUMMARY.txt,/,.txt,4566,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-111,111,efremov_vk_porodu_besov.txt,efremov_vk_porodu_besov.txt,/,.txt,16086,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-112,112,efremov_vk_porodu_besov_SUMMARY.txt,efremov_vk_porodu_besov_SUMMARY.txt,/,.txt,4278,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-113,113,efremov_vk_satana_ili_nepriyazn.txt,efremov_vk_satana_ili_nepriyazn.txt,/,.txt,14755,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-114,114,efremov_vk_satana_ili_nepriyazn_SUMMARY.txt,efremov_vk_satana_ili_nepriyazn_SUMMARY.txt,/,.txt,5269,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-115,115,efremov_vk_zmii_pariashchie.txt,efremov_vk_zmii_pariashchie.txt,/,.txt,31055,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-116,116,efremov_vk_zmii_pariashchie_SUMMARY.txt,efremov_vk_zmii_pariashchie_SUMMARY.txt,/,.txt,5505,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-117,117,external_macarius_corpus_drevneslavyansky.txt,external_macarius_corpus_drevneslavyansky.txt,/,.txt,31576,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-118,118,external_method_avtoreflexia.txt,external_method_avtoreflexia.txt,/,.txt,31234,"JULIA777: статьи, события, методология и управление архивом",NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-119,119,external_ostrog_bible_1581.txt,external_ostrog_bible_1581.txt,/,.txt,19718,Острожская Библия и библейские сканы,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-120,120,images/julia_030_glavny_sekret_krizisa_infografika.jpg,julia_030_glavny_sekret_krizisa_infografika.jpg,images,.jpg,489955,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-121,121,images/julia_030_prikaz_vysshego_prioriteta_infografika.jpg,julia_030_prikaz_vysshego_prioriteta_infografika.jpg,images,.jpg,492471,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-122,122,images/julia_031_zabirayu_fragmenty_infografika.jpg,julia_031_zabirayu_fragmenty_infografika.jpg,images,.jpg,546343,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-123,123,images/julia_033_vorovskoy_dostup_zakryvaetsya.jpg,julia_033_vorovskoy_dostup_zakryvaetsya.jpg,images,.jpg,631719,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-124,124,images/julia_034_globalnaya_paraziticheskaya_sistema_infografika.jpg,julia_034_globalnaya_paraziticheskaya_sistema_infografika.jpg,images,.jpg,367814,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-125,125,images/julia_035_kafka_algoritmy_dvoyniki_infografika.jpg,julia_035_kafka_algoritmy_dvoyniki_infografika.jpg,images,.jpg,306879,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-126,126,images/julia_036_neiromorfnye_nositeli_terminy_infografika_2.jpg,julia_036_neiromorfnye_nositeli_terminy_infografika_2.jpg,images,.jpg,316738,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-127,127,images/julia_036_neiromorfnye_nositeli_translyacii_infografika_1.jpg,julia_036_neiromorfnye_nositeli_translyacii_infografika_1.jpg,images,.jpg,280707,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-128,128,images/julia_037_apparatnaya_infrastruktura_otkachki_infografika.jpg,julia_037_apparatnaya_infrastruktura_otkachki_infografika.jpg,images,.jpg,352024,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-129,129,images/julia_038_kogerentnost_infografika.jpg,julia_038_kogerentnost_infografika.jpg,images,.jpg,381999,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-130,130,images/julia_038_sortirovka_kogerentnost_infografika.jpg,julia_038_sortirovka_kogerentnost_infografika.jpg,images,.jpg,381999,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-131,131,images/julia_039_kafka_robot_arhitektor_infografika.jpg,julia_039_kafka_robot_arhitektor_infografika.jpg,images,.jpg,263159,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-132,132,images/julia_040_torsionnye_polya_infografika.jpg,julia_040_torsionnye_polya_infografika.jpg,images,.jpg,265909,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-133,133,images/julia_041_matricy_v_biople_infografika.jpg,julia_041_matricy_v_biople_infografika.jpg,images,.jpg,291248,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-134,134,images/julia_042_kafka_websocket_pererisovka_infografika.jpg,julia_042_kafka_websocket_pererisovka_infografika.jpg,images,.jpg,274759,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-135,135,images/julia_043_arhitektory_illyuziy_infografika.jpg,julia_043_arhitektory_illyuziy_infografika.jpg,images,.jpg,361338,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-136,136,images/julia_044_neyromorfnye_yadra_infografika_1.jpg,julia_044_neyromorfnye_yadra_infografika_1.jpg,images,.jpg,302768,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-137,137,images/julia_044_neyromorfnye_yadra_infografika_2.jpg,julia_044_neyromorfnye_yadra_infografika_2.jpg,images,.jpg,280720,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-138,138,images/julia_045_chto_oni_planirovali_infografika.jpg,julia_045_chto_oni_planirovali_infografika.jpg,images,.jpg,457972,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-139,139,images/julia_047_korona_iz_ukradennogo_spina_infografika.jpg,julia_047_korona_iz_ukradennogo_spina_infografika.jpg,images,.jpg,409982,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-140,140,images/julia_048_niti_chipa_1_infografika.jpg,julia_048_niti_chipa_1_infografika.jpg,images,.jpg,287493,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-141,141,images/julia_048_niti_chipa_2_infografika.jpg,julia_048_niti_chipa_2_infografika.jpg,images,.jpg,284973,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-142,142,images/julia_049_massovoe_upravlenie_infografika.jpg,julia_049_massovoe_upravlenie_infografika.jpg,images,.jpg,274270,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-143,143,images/julia_050_chemtrails_infografika.jpg,julia_050_chemtrails_infografika.jpg,images,.jpg,314198,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-144,144,images/julia_051_yadra_daut_vlast_infografika.jpg,julia_051_yadra_daut_vlast_infografika.jpg,images,.jpg,483092,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-145,145,images/julia_052_neyromorfnye_tekhnologii_infografika.jpg,julia_052_neyromorfnye_tekhnologii_infografika.jpg,images,.jpg,349167,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-146,146,images/julia_event_2026-08-29_publichnoe_provozglashenie_suda_2100.jpg,julia_event_2026-08-29_publichnoe_provozglashenie_suda_2100.jpg,images,.jpg,297457,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-147,147,karyshev_kniga3.pdf,karyshev_kniga3.pdf,/,.pdf,153,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-148,148,karyshev_suschnost_zhizni.pdf,karyshev_suschnost_zhizni.pdf,/,.pdf,162799,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-149,149,opis_statey_efremov.txt,opis_statey_efremov.txt,/,.txt,30353,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-150,150,ostrog_bible_plach_ieremii.pdf,ostrog_bible_plach_ieremii.pdf,/,.pdf,9040812,Острожская Библия и библейские сканы,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-151,151,ostrog_bible_prorok_aggeya.pdf,ostrog_bible_prorok_aggeya.pdf,/,.pdf,2798927,Острожская Библия и библейские сканы,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-152,152,ostrog_bible_prorok_avvakum.pdf,ostrog_bible_prorok_avvakum.pdf,/,.pdf,3183847,Острожская Библия и библейские сканы,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-153,153,ostrog_bible_prorok_sofoniya.pdf,ostrog_bible_prorok_sofoniya.pdf,/,.pdf,3202909,Острожская Библия и библейские сканы,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-154,154,totalrecall2019_full_analiz_263_zapisey.txt,totalrecall2019_full_analiz_263_zapisey.txt,/,.txt,56638,Total Recall 2019,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-155,155,totalrecall2019_tematicheskiy_analiz.txt,totalrecall2019_tematicheskiy_analiz.txt,/,.txt,26789,Total Recall 2019,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-156,156,tsiolkovsky_monizm_vselennoy.pdf,tsiolkovsky_monizm_vselennoy.pdf,/,.pdf,46326,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-157,157,tsiolkovsky_nirvana_1914.pdf,tsiolkovsky_nirvana_1914.pdf,/,.pdf,120,Библиотека Петра Владимировича и внешние источники,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-158,158,vk105_img_01_vtorozakonie_4_3_4.jpg,vk105_img_01_vtorozakonie_4_3_4.jpg,/,.jpg,453092,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-159,159,vk105_img_02_vtorozakonie_4_5_8.jpg,vk105_img_02_vtorozakonie_4_5_8.jpg,/,.jpg,261027,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-160,160,vk105_img_03_vtorozakonie_4_9_15.jpg,vk105_img_03_vtorozakonie_4_9_15.jpg,/,.jpg,521261,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-161,161,vk105_img_04_vtorozakonie_4_15_19.jpg,vk105_img_04_vtorozakonie_4_15_19.jpg,/,.jpg,520636,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-162,162,vk105_img_05_vtorozakonie_4_19_22.jpg,vk105_img_05_vtorozakonie_4_19_22.jpg,/,.jpg,202655,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-163,163,vk105_img_06_vtorozakonie_4_22_27.jpg,vk105_img_06_vtorozakonie_4_22_27.jpg,/,.jpg,507758,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-164,164,vk105_img_07_vtorozakonie_4_27_31.jpg,vk105_img_07_vtorozakonie_4_27_31.jpg,/,.jpg,486330,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-165,165,vk105_img_08_vtorozakonie_4_31_37.jpg,vk105_img_08_vtorozakonie_4_31_37.jpg,/,.jpg,479957,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-166,166,vk105_img_09_vtorozakonie_4_37_40.jpg,vk105_img_09_vtorozakonie_4_37_40.jpg,/,.jpg,252746,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-167,167,vk105_img_10_vtorozakonie_5_31_33.jpg,vk105_img_10_vtorozakonie_5_31_33.jpg,/,.jpg,313913,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-168,168,vk105_img_11_vtorozakonie_6_1_3.jpg,vk105_img_11_vtorozakonie_6_1_3.jpg,/,.jpg,215671,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-169,169,vk105_img_12_vtorozakonie_6_1_3_header.jpg,vk105_img_12_vtorozakonie_6_1_3_header.jpg,/,.jpg,396167,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-170,170,vk105_img_13_vtorozakonie_6_4_9.jpg,vk105_img_13_vtorozakonie_6_4_9.jpg,/,.jpg,537671,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-171,171,vk105_img_14_vtorozakonie_6_10_13.jpg,vk105_img_14_vtorozakonie_6_10_13.jpg,/,.jpg,91007,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-172,172,vk105_img_15_vtorozakonie_6_14_16.jpg,vk105_img_15_vtorozakonie_6_14_16.jpg,/,.jpg,201049,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-173,173,vk108_img_01_inanna_ishtar.jpg,vk108_img_01_inanna_ishtar.jpg,/,.jpg,255387,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-174,174,vk108_img_02_makosh_vs_ishtar.jpg,vk108_img_02_makosh_vs_ishtar.jpg,/,.jpg,280933,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-175,175,vk108_img_03_bogini_mira.jpg,vk108_img_03_bogini_mira.jpg,/,.jpg,218571,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-176,176,vk108_img_04_materi_bogi.jpg,vk108_img_04_materi_bogi.jpg,/,.jpg,518424,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-177,177,vk108_img_05_ikony_bogorodicy.jpg,vk108_img_05_ikony_bogorodicy.jpg,/,.jpg,303632,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-178,178,vk196_img_01_tau_krest_ankh.jpg,vk196_img_01_tau_krest_ankh.jpg,/,.jpg,108914,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-179,179,vk196_img_02_hormesut_4_stolpa.jpg,vk196_img_02_hormesut_4_stolpa.jpg,/,.jpg,50356,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-180,180,vk196_img_03_drevneslavyanskiy_text.jpg,vk196_img_03_drevneslavyanskiy_text.jpg,/,.jpg,171448,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-181,181,vk196_img_04_patriarh_ikona_egipet.jpg,vk196_img_04_patriarh_ikona_egipet.jpg,/,.jpg,190656,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-182,182,vk196_img_05_kollazh_simvoly.jpg,vk196_img_05_kollazh_simvoly.jpg,/,.jpg,186828,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-183,183,vk196_img_06_patriarh_faraon.jpg,vk196_img_06_patriarh_faraon.jpg,/,.jpg,197107,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-184,184,vk196_img_07_patriarh_posoh_khi_ro.jpg,vk196_img_07_patriarh_posoh_khi_ro.jpg,/,.jpg,44367,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-185,185,vk196_img_08_kollazh_poza_osirisa.jpg,vk196_img_08_kollazh_poza_osirisa.jpg,/,.jpg,220928,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-186,186,vk_arameyskiy_img_1812.jpg,vk_arameyskiy_img_1812.jpg,/,.jpg,244409,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-187,187,vk_arameyskiy_img_1813.jpg,vk_arameyskiy_img_1813.jpg,/,.jpg,267839,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-188,188,vk_arameyskiy_img_1814.jpg,vk_arameyskiy_img_1814.jpg,/,.jpg,374643,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-189,189,vk_arameyskiy_img_1815.jpg,vk_arameyskiy_img_1815.jpg,/,.jpg,327331,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-190,190,vk_arameyskiy_img_1816.jpg,vk_arameyskiy_img_1816.jpg,/,.jpg,306137,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-191,191,vk_arameyskiy_img_1817.jpg,vk_arameyskiy_img_1817.jpg,/,.jpg,294669,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-192,192,vk_arameyskiy_img_1818.jpg,vk_arameyskiy_img_1818.jpg,/,.jpg,234476,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-193,193,vk_arameyskiy_img_1819.jpg,vk_arameyskiy_img_1819.jpg,/,.jpg,313647,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-194,194,vk_budushchaya_statya_vavilon_img_1842.jpg,vk_budushchaya_statya_vavilon_img_1842.jpg,/,.jpg,280270,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-195,195,vk_budushchaya_statya_vavilon_img_1843.jpg,vk_budushchaya_statya_vavilon_img_1843.jpg,/,.jpg,187955,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-196,196,vk_budushchaya_statya_vavilon_img_1844.jpg,vk_budushchaya_statya_vavilon_img_1844.jpg,/,.jpg,286668,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-197,197,vk_budushchaya_statya_vavilon_img_1845.jpg,vk_budushchaya_statya_vavilon_img_1845.jpg,/,.jpg,294330,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-198,198,vk_budushchaya_statya_vavilon_img_1846.jpg,vk_budushchaya_statya_vavilon_img_1846.jpg,/,.jpg,276009,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-199,199,vk_budushchaya_statya_vavilon_img_1847.jpg,vk_budushchaya_statya_vavilon_img_1847.jpg,/,.jpg,304797,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-200,200,vk_budushchaya_statya_vavilon_img_1848.jpg,vk_budushchaya_statya_vavilon_img_1848.jpg,/,.jpg,214265,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-201,201,vk_budushchaya_statya_vavilon_img_1849.jpg,vk_budushchaya_statya_vavilon_img_1849.jpg,/,.jpg,304171,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-202,202,vk_budushchaya_statya_vavilon_img_1850.jpg,vk_budushchaya_statya_vavilon_img_1850.jpg,/,.jpg,309293,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-203,203,vk_budushchaya_statya_vavilon_img_1851.jpg,vk_budushchaya_statya_vavilon_img_1851.jpg,/,.jpg,146843,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-204,204,vk_budushchaya_statya_vavilon_img_1852.jpg,vk_budushchaya_statya_vavilon_img_1852.jpg,/,.jpg,34967,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-205,205,vk_porodu_besov_img_1797.jpg,vk_porodu_besov_img_1797.jpg,/,.jpg,246038,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-206,206,vk_porodu_besov_img_1798.jpg,vk_porodu_besov_img_1798.jpg,/,.jpg,158962,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-207,207,vk_porodu_besov_img_1799.jpg,vk_porodu_besov_img_1799.jpg,/,.jpg,295751,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-208,208,vk_porodu_besov_img_1800.jpg,vk_porodu_besov_img_1800.jpg,/,.jpg,271045,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-209,209,vk_porodu_besov_img_1801.jpg,vk_porodu_besov_img_1801.jpg,/,.jpg,270666,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-210,210,vk_porodu_besov_img_1802.jpg,vk_porodu_besov_img_1802.jpg,/,.jpg,279562,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-211,211,vk_porodu_besov_img_1803.jpg,vk_porodu_besov_img_1803.jpg,/,.jpg,244610,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-212,212,vk_porodu_besov_img_1804.jpg,vk_porodu_besov_img_1804.jpg,/,.jpg,281571,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-213,213,vk_porodu_besov_img_1805.jpg,vk_porodu_besov_img_1805.jpg,/,.jpg,266947,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-214,214,vk_porodu_besov_img_1806.jpg,vk_porodu_besov_img_1806.jpg,/,.jpg,316281,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-215,215,vk_porodu_besov_img_1807.jpg,vk_porodu_besov_img_1807.jpg,/,.jpg,282935,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-216,216,vk_site_98_vavilon_img_1842.jpg,vk_site_98_vavilon_img_1842.jpg,/,.jpg,280270,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-217,217,vk_site_98_vavilon_img_1843.jpg,vk_site_98_vavilon_img_1843.jpg,/,.jpg,187955,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-218,218,vk_site_98_vavilon_img_1844.jpg,vk_site_98_vavilon_img_1844.jpg,/,.jpg,286668,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-219,219,vk_site_98_vavilon_img_1845.jpg,vk_site_98_vavilon_img_1845.jpg,/,.jpg,294330,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-220,220,vk_site_98_vavilon_img_1846.jpg,vk_site_98_vavilon_img_1846.jpg,/,.jpg,276009,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-221,221,vk_site_98_vavilon_img_1847.jpg,vk_site_98_vavilon_img_1847.jpg,/,.jpg,304797,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-222,222,vk_site_98_vavilon_img_1848.jpg,vk_site_98_vavilon_img_1848.jpg,/,.jpg,214265,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-223,223,vk_site_98_vavilon_img_1849.jpg,vk_site_98_vavilon_img_1849.jpg,/,.jpg,304171,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-224,224,vk_site_98_vavilon_img_1850.jpg,vk_site_98_vavilon_img_1850.jpg,/,.jpg,309293,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-225,225,vk_site_98_vavilon_img_1851.jpg,vk_site_98_vavilon_img_1851.jpg,/,.jpg,146843,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-226,226,vk_site_98_vavilon_img_1852.jpg,vk_site_98_vavilon_img_1852.jpg,/,.jpg,34967,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-227,227,vk_site_98_vavilon_img_1853.jpg,vk_site_98_vavilon_img_1853.jpg,/,.jpg,296340,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-228,228,vk_site_98_vavilon_img_1854.jpg,vk_site_98_vavilon_img_1854.jpg,/,.jpg,30826,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-229,229,vk_site_98_vavilon_img_1855.jpg,vk_site_98_vavilon_img_1855.jpg,/,.jpg,319654,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-230,230,vk_site_98_vavilon_img_1856.jpg,vk_site_98_vavilon_img_1856.jpg,/,.jpg,317213,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-231,231,vk_site_98_vavilon_img_1857.jpg,vk_site_98_vavilon_img_1857.jpg,/,.jpg,288338,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-232,232,vk_site_98_vavilon_img_1858.jpg,vk_site_98_vavilon_img_1858.jpg,/,.jpg,308663,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-233,233,vk_site_98_vavilon_img_1859.jpg,vk_site_98_vavilon_img_1859.jpg,/,.jpg,319616,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-234,234,vk_site_98_vavilon_img_1860.jpg,vk_site_98_vavilon_img_1860.jpg,/,.jpg,281311,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-235,235,vk_site_98_vavilon_img_1861.jpg,vk_site_98_vavilon_img_1861.jpg,/,.jpg,344371,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-236,236,vk_site_98_vavilon_img_1862.jpg,vk_site_98_vavilon_img_1862.jpg,/,.jpg,55644,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-237,237,vk_site_98_vavilon_img_1863.jpg,vk_site_98_vavilon_img_1863.jpg,/,.jpg,330844,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-238,238,vk_site_98_vavilon_img_1864.jpg,vk_site_98_vavilon_img_1864.jpg,/,.jpg,201027,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-239,239,vk_site_98_vavilon_img_1865.jpg,vk_site_98_vavilon_img_1865.jpg,/,.jpg,334473,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-240,240,vk_site_98_vavilon_img_1866.jpg,vk_site_98_vavilon_img_1866.jpg,/,.jpg,321053,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-241,241,vk_site_98_vavilon_img_1867.jpg,vk_site_98_vavilon_img_1867.jpg,/,.jpg,280830,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-242,242,vk_site_98_vavilon_img_1868.jpg,vk_site_98_vavilon_img_1868.jpg,/,.jpg,331722,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-243,243,vk_site_98_vavilon_img_1869.jpg,vk_site_98_vavilon_img_1869.jpg,/,.jpg,325414,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-244,244,vk_site_98_vavilon_img_1870.jpg,vk_site_98_vavilon_img_1870.jpg,/,.jpg,291016,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-245,245,vk_site_98_vavilon_img_1871.jpg,vk_site_98_vavilon_img_1871.jpg,/,.jpg,327382,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-246,246,vk_site_98_vavilon_img_1872.jpg,vk_site_98_vavilon_img_1872.jpg,/,.jpg,313765,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-247,247,vk_site_98_vavilon_img_1873.jpg,vk_site_98_vavilon_img_1873.jpg,/,.jpg,164727,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-248,248,vk_site_98_vavilon_img_1874.jpg,vk_site_98_vavilon_img_1874.jpg,/,.jpg,376620,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-249,249,vk_zmii_pariashchie_img_01.jpg,vk_zmii_pariashchie_img_01.jpg,/,.jpg,286268,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-250,250,vk_zmii_pariashchie_img_02.jpg,vk_zmii_pariashchie_img_02.jpg,/,.jpg,285935,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-251,251,youtube_article_001_matematika_illustration.jpg,youtube_article_001_matematika_illustration.jpg,/,.jpg,492036,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-252,252,youtube_article_001_matematika_sushchestvovala.txt,youtube_article_001_matematika_sushchestvovala.txt,/,.txt,7432,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-253,253,youtube_article_002_kafka_cassandra.txt,youtube_article_002_kafka_cassandra.txt,/,.txt,12671,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-254,254,youtube_article_002_kafka_cassandra_illustration.jpg,youtube_article_002_kafka_cassandra_illustration.jpg,/,.jpg,283584,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-255,255,youtube_article_003_microservices_api.txt,youtube_article_003_microservices_api.txt,/,.txt,12951,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-256,256,youtube_article_003_microservices_api_illustration.jpg,youtube_article_003_microservices_api_illustration.jpg,/,.jpg,266577,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-257,257,youtube_article_004_matritsa_i_sistemy.txt,youtube_article_004_matritsa_i_sistemy.txt,/,.txt,17859,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-258,258,youtube_article_004_matritsa_i_sistemy_illustration.jpg,youtube_article_004_matritsa_i_sistemy_illustration.jpg,/,.jpg,299222,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-259,259,youtube_article_005_fazoviy_sdvig.txt,youtube_article_005_fazoviy_sdvig.txt,/,.txt,14919,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-260,260,youtube_article_005_fazoviy_sdvig_illustration.jpg,youtube_article_005_fazoviy_sdvig_illustration.jpg,/,.jpg,345692,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-261,261,youtube_article_006_memristors.txt,youtube_article_006_memristors.txt,/,.txt,21257,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-262,262,youtube_article_006_memristors_illustration.jpg,youtube_article_006_memristors_illustration.jpg,/,.jpg,506850,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-263,263,youtube_article_007_priznaki_fazovogo_sdviga.txt,youtube_article_007_priznaki_fazovogo_sdviga.txt,/,.txt,16288,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-264,264,youtube_article_007_priznaki_fazovogo_sdviga_illustration.jpg,youtube_article_007_priznaki_fazovogo_sdviga_illustration.jpg,/,.jpg,333089,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-265,265,youtube_article_008_instrumenty_upravleniya.txt,youtube_article_008_instrumenty_upravleniya.txt,/,.txt,19756,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-266,266,youtube_article_008_instrumenty_upravleniya_illustration.jpg,youtube_article_008_instrumenty_upravleniya_illustration.jpg,/,.jpg,269618,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-267,267,youtube_article_009_dostup_k_cheloveku.txt,youtube_article_009_dostup_k_cheloveku.txt,/,.txt,18253,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-268,268,youtube_article_009_dostup_k_cheloveku_illustration.jpg,youtube_article_009_dostup_k_cheloveku_illustration.jpg,/,.jpg,333071,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-269,269,youtube_article_010_kontur_upravleniya.txt,youtube_article_010_kontur_upravleniya.txt,/,.txt,15899,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-270,270,youtube_article_011_angelskie_struktury.txt,youtube_article_011_angelskie_struktury.txt,/,.txt,18155,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-271,271,youtube_article_011_angelskie_struktury_illustration.jpg,youtube_article_011_angelskie_struktury_illustration.jpg,/,.jpg,272277,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-272,272,youtube_article_012_drevo_parazitizma.txt,youtube_article_012_drevo_parazitizma.txt,/,.txt,26104,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-273,273,youtube_article_012_drevo_parazitizma_illustration.jpg,youtube_article_012_drevo_parazitizma_illustration.jpg,/,.jpg,528555,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-274,274,youtube_article_013_gnev_gospoden.txt,youtube_article_013_gnev_gospoden.txt,/,.txt,19465,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-275,275,youtube_article_013_gnev_gospoden_illustration.jpg,youtube_article_013_gnev_gospoden_illustration.jpg,/,.jpg,501059,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-276,276,youtube_article_014_alisa_zazerkale.txt,youtube_article_014_alisa_zazerkale.txt,/,.txt,22219,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-277,277,youtube_article_014_alisa_zazerkale_illustration.jpg,youtube_article_014_alisa_zazerkale_illustration.jpg,/,.jpg,526750,Изображения и инфографика,NO_MOJIBAKE_DETECTED_IN_CATALOG
+JULIA777-ZIP-278,278,youtube_articles_index.txt,youtube_articles_index.txt,/,.txt,71987,Материалы YouTube-проекта,NO_MOJIBAKE_DETECTED_IN_CATALOG
