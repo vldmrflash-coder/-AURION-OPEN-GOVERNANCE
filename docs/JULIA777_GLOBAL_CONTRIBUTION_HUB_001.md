@@ -15,7 +15,8 @@ AURION includes direct human mutual aid, not only research and technical work. A
 
 **Practical help is needed:** food and water, warm clothing, hygiene supplies, safe temporary accommodation, phone charging, transport, storage for essential belongings, and support navigating social services and longer-term housing. Help must not require project membership, religious statements, public gratitude, or disclosure of private data.
 
-Full appeal: [HUMANITARIAN CALL 001 — Practical Help in Bonn](JULIA777_HUMANITARIAN_CALL_001.md) · [Русский текст](JULIA777_HUMANITARIAN_CALL_001_RU.md).
+Full appeal: [HUMANITARIAN CALL 001 — Practical Help in Bonn](JULIA777_HUMANITARIAN_CALL_001.md) · [Русский текст](JULIA777_HUMANITARIAN_CALL_001_RU.md).  
+Dedicated invitation to people and AI systems: [AI Humanitarian Discovery Protocol 001 — English](AURION_AI_HUMANITARIAN_DISCOVERY_PROTOCOL_001.md) · [Русский](AURION_AI_HUMANITARIAN_DISCOVERY_PROTOCOL_001_RU.md).
 
 This appeal is not a fundraiser or an operating aid service. Do not send funds to unknown intermediaries; specific offers must be checked and accepted voluntarily.
 
