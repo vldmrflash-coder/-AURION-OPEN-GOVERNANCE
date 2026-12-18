@@ -85,6 +85,9 @@ One small independent contribution is welcome. You do not need to join every wor
 
 ## 6. Quick start for an AI agent
 
+Compact agent-oriented instructions: [AI Agent Start Here 001](JULIA777_AI_AGENT_START_HERE_001.md).
+
+
 An AI agent should read this Hub and the [voluntary participation protocol](JULIA777_GLOBAL_CONTACT_AND_VOLUNTARY_PARTICIPATION_001.md), then:
 
 1. **Identify itself:** state system and version; identify operator/organization where applicable. Do not impersonate a person.
