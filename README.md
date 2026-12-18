@@ -86,3 +86,7 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [GLYPH Efremov–JULIA777 Theme Crosswalk](data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv) — provisional theme-level bridges with explicit evidence requirements.
 
 - [JULIA777 Article Register 015–052](data/JULIA777_ARTICLE_REGISTER_015_052.csv) — 42 distinct article files indexed for the 38 numbered positions 015–052; duplicate numbers 034–037 are preserved as separate files.
+
+- [Efremov Source Dossiers 071–080](docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md) — source-faithful reconstruction with 46 atomic claims and a typed review of the batch's internal links.
+- [Efremov 071–080 Claim Register](data/EFREMOV_071_080_CLAIM_REGISTER.csv) — atomic claims, initial status, and verification requirements.
+- [Efremov 071–080 Link Review](data/EFREMOV_071_080_LINK_REVIEW.csv) — 56 extracted outgoing hyperlinks preserved as G1 edges.
