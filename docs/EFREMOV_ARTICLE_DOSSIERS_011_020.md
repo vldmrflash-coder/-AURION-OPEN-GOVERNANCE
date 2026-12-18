@@ -321,7 +321,7 @@ The proposed change from “лой” to “дой” is a textual emendation. I
 **Displayed date:** 26 Nov 2019  
 **Source:** OEBPS/article-020.xhtml  
 **Original URL:** https://m.vk.ru/@totalrecall2019-poznaem-znachenie-i-etimologiu-slova-savaof-chto-znachit-gos  
-**SHA-256:** pending register verification
+**SHA-256:** 81fad75f09cb2b1ab5b5ed252ca8ffe21e97a942acb9b950c95948480e776ee6
 
 ### Author's thesis and reasoning
 
