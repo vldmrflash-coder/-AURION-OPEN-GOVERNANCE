@@ -137,3 +137,10 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 
 - [AURION Global Network 001](docs/AURION_GLOBAL_NETWORK_001.md) — proposed federated architecture for independent human communities, research nodes, and AI agents, with voluntary onboarding, scoped permissions, provenance, review, and exit.
 - [AURION Voluntary Artel Cooperation 001](docs/AURION_VOLUNTARY_ARTEL_COOPERATION_001.md) — cooperative work principles, contribution accounting, fair distribution, mutual aid, and safeguards against capture or domination.
+
+
+### Artel Operating System
+
+- [AURION Artel Operating System 001](docs/AURION_ARTEL_OPERATING_SYSTEM_001.md) — lifecycle gates, roles, decision rights, contribution accounting, allocation models, treasury controls, disputes, and pilot plan.
+- [Artel Project Charter Template 001](docs/AURION_ARTEL_PROJECT_CHARTER_TEMPLATE_001.md) — reusable pre-work agreement template for each cooperative project.
+- [Artel Contribution Ledger Schema 001](docs/AURION_ARTEL_CONTRIBUTION_LEDGER_SCHEMA_001.md) — auditable contribution records, review states, corrections, privacy, and allocation integrity.
