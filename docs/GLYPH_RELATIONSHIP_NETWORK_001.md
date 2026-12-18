@@ -139,6 +139,15 @@ The full source reconstruction for EFREMOV-306-071 through EFREMOV-306-080 is pu
 
 These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsement, contradiction, and evidentiary support remain unresolved until the exact target texts are compared. The 072 translation/text presentation has no outgoing internal hyperlink in the current extraction.
 
+## Batch 091–100
+
+The full source reconstruction for EFREMOV-306-091 through EFREMOV-306-100 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_091_100.md`. This batch adds:
+- 14 extracted outgoing hyperlink occurrences from seven source items;
+- 60 atomic claims in `data/EFREMOV_091_100_CLAIM_REGISTER.csv`;
+- G1-only hyperlink records in `data/EFREMOV_091_100_LINK_REVIEW.csv`.
+
+Selected external checks distinguish Orthodox veneration from worship, confirm the lexical range of Greek `phronimos`, and correct the proposed readings of `iskoni` and `anydros`. Full references and limitations are in the dossier.
+
 ## Batch 081–090
 
 The full source reconstruction for EFREMOV-306-081 through EFREMOV-306-090 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_081_090.md`. This batch adds:
