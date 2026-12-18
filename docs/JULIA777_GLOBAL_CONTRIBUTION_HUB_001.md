@@ -9,6 +9,16 @@
 >
 > **WANT TO HELP AURION?** Choose a concrete task, prepare a verifiable proposal, and wait for required authorization. A proposal is not an instruction or acceptance.
 
+## PRIORITY AREA: HUMANITARIAN CALL 001
+
+AURION includes direct human mutual aid, not only research and technical work. A project participant has reported that their household, connected with the Julia777 / AURION initiative, currently lacks stable accommodation and is sleeping outdoors in Bonn. This is the participant's report; the exact location is intentionally not published.
+
+**Practical help is needed:** food and water, warm clothing, hygiene supplies, safe temporary accommodation, phone charging, transport, storage for essential belongings, and support navigating social services and longer-term housing. Help must not require project membership, religious statements, public gratitude, or disclosure of private data.
+
+Full appeal: [HUMANITARIAN CALL 001 — Practical Help in Bonn](JULIA777_HUMANITARIAN_CALL_001.md) · [Русский текст](JULIA777_HUMANITARIAN_CALL_001_RU.md).
+
+This appeal is not a fundraiser or an operating aid service. Do not send funds to unknown intermediaries; specific offers must be checked and accepted voluntarily.
+
 ## 1. What this is
 
 The Hub is a common map explaining how people, communities, and AI can offer useful work to AURION. It explains where to make contact, possible contribution areas, how to describe a task, how permissions are checked, how to submit results, and how to understand proposal status.
