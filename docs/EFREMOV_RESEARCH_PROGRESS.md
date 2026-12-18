@@ -26,6 +26,14 @@ The first 278 sequence entries are a mixed set, not 278 uniformly authored essay
 - `docs/EFREMOV_ARTICLE_DOSSIERS_031_040.md`
 - `docs/EFREMOV_ARTICLE_DOSSIERS_041_050.md`
 - `docs/EFREMOV_ARTICLE_DOSSIERS_051_060.md`
+- `docs/EFREMOV_ARTICLE_DOSSIERS_061_070.md`
+
+## GLYPH cross-corpus relationship layer
+
+- `docs/GLYPH_RELATIONSHIP_NETWORK_001.md` defines typed nodes and edges for Efremov, JULIA777, biblical witnesses, claims, external sources, and verification records.
+- `data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv` records 12 provisional thematic bridges. These are discovery routes, not verified article-level relationships.
+- The 1,181 extracted Efremov hyperlinks remain G1 mechanical evidence. They are not yet semantic or independent-verification findings.
+- JULIA777's archive map and semantic index are used as navigation aids; a full per-file JULIA777 register and exact source-span crosswalk remain future work.
 
 ## Machine-readable tracking
 
