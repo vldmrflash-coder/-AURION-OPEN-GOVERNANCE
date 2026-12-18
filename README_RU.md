@@ -55,6 +55,7 @@ AURION — открытая человекоцентричная рамка дл
 - [Подробные досье по статьям 001–003 с сохранением авторской позиции](docs/EFREMOV_ARTICLE_DOSSIERS_001_003.md)
 - [Подробные досье по статьям 004–006](docs/EFREMOV_ARTICLE_DOSSIERS_004_006.md)
 - [Подробные досье по статьям 007, 008 и 010](docs/EFREMOV_ARTICLE_DOSSIERS_007_008_010.md)
+- [Подробные досье по материалам 011–020](docs/EFREMOV_ARTICLE_DOSSIERS_011_020.md)
 - [Реестр 278 материалов и статусов исследования](data/EFREMOV_278_DOSSIER_REGISTER.csv)
 - [Сеть внутренних ссылок между статьями (1 181 извлечённая ссылка)](docs/EFREMOV_INTERNAL_LINK_NETWORK.md)
 - [Структурированные данные внутренних связей](data/EFREMOV_306_INTERNAL_CROSSREFERENCES.csv)
