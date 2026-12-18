@@ -10,6 +10,8 @@
 
 The archive contains 42 text files associated with numbered positions 015–052: 38 numbered positions, with two distinct files each at numbers 034, 035, 036, and 037. These collisions are preserved as separate records; they must not be silently merged.
 
+The 42 text records total **1,003,935 bytes**, approximately **568,341 characters** and **68,556 whitespace-delimited words** (mechanical counts). They cover 38 numbered positions, 015–052, with four duplicated numbers (034–037). These counts include headers, editorial notes, and summaries; they are not counts of original spoken words.
+
 The archive's own metadata describes several different record types:
 - **015–022:** summaries reconstructed from the chronology, not complete original article texts.
 - **023–037:** a mixture of full text, source summaries, and text-plus-infographic records. Individual files must be checked before being described as verbatim originals.
