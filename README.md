@@ -40,6 +40,10 @@ This repository is the public project record. It distinguishes:
 - [Multi-agent threat model](docs/MULTI_AGENT_THREAT_MODEL.md)
 - [Reference architecture and implementation phases](docs/REFERENCE_ARCHITECTURE.md)
 
+## Research corpus
+
+- [JULIA777 archive and 306-article Efremov corpus — registration and ingestion specification](docs/RESEARCH_CORPUS_JULIA777_EFREMOV.md)
+
 ## What AURION is — and is not
 
 AURION is a developing research and governance project. This repository does not claim that a general autonomous agent, quantum communication network, neural interface, or other advanced capability has been built or validated. Such topics appear as research directions and require independent evidence, safety review, and clear statements of limitations.
