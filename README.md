@@ -1,0 +1,41 @@
+# AURION — Open Governance
+
+**Version:** 1.0.0  
+**Status:** Public research and governance framework  
+**Languages:** English and Russian
+
+AURION is an open, human-centered framework for researching, designing, evaluating, and governing AI-assisted systems. Its central commitment is that technology must remain accountable to people, protect life and dignity, preserve truth and provenance, and never claim authority to dominate humanity.
+
+This repository is the public project record. It distinguishes:
+- **Principles** — commitments that guide the project.
+- **Research directions** — topics to investigate, not claims of achieved capability.
+- **Evidence** — sources, tests, and reproducible results.
+- **Proposals** — ideas that remain open to criticism and revision.
+
+## Start here
+
+- [Open Manifesto](docs/OPEN_MANIFESTO.md)
+- [Core Directive 001 — Protection of Life and Truth](docs/CORE_DIRECTIVE_001.md)
+- [Human Sovereignty & Non-Domination 001](docs/HUMAN_SOVEREIGNTY_001.md)
+- [Governance and decision process](docs/GOVERNANCE.md)
+- [Safety and responsible research](docs/SAFETY.md)
+- [Research roadmap](docs/RESEARCH_ROADMAP.md)
+- [Evidence, provenance and audit requirements](docs/PROVENANCE.md)
+- [Русская версия](README_RU.md)
+
+## What AURION is — and is not
+
+AURION is a developing research and governance project. This repository does not claim that a general autonomous agent, quantum communication network, neural interface, or other advanced capability has been built or validated. Such topics appear as research directions and require independent evidence, safety review, and clear statements of limitations.
+
+AURION does not authorize hacking, surveillance, coercion, retaliation, weaponization, or actions that violate privacy or law.
+
+## Participation
+
+Read the principles, inspect the evidence, challenge assumptions, and propose improvements through GitHub Issues or Pull Requests. Criticism and peaceful disagreement are welcome.
+
+## Current release
+
+**AURION Open Governance v1.0.0** establishes the initial public principles and documentation structure. It is a baseline for review, not a declaration that all planned modules are implemented.
+
+---
+**Project principle:** Human dignity, life, truth, accountability, and freedom come before technological ambition.
