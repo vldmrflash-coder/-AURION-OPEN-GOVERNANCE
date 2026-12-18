@@ -84,3 +84,5 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 
 - [GLYPH Cross-Corpus Relationship Network](docs/GLYPH_RELATIONSHIP_NETWORK_001.md) — typed graph architecture connecting Efremov and JULIA777 while separating explicit links, thematic parallels, analogies, and verified claims.
 - [GLYPH Efremov–JULIA777 Theme Crosswalk](data/GLYPH_EFREMOV_JULIA777_THEME_CROSSWALK.csv) — provisional theme-level bridges with explicit evidence requirements.
+
+- [JULIA777 Article Register 015–052](data/JULIA777_ARTICLE_REGISTER_015_052.csv) — 42 distinct article files indexed for the 38 numbered positions 015–052; duplicate numbers 034–037 are preserved as separate files.
