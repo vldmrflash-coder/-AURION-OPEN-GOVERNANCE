@@ -114,3 +114,7 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [JULIA777 YouTube Article Triage 001–014](docs/JULIA777_YOUTUBE_ARTICLES_001_014_TRIAGE.md) — source-summary triage and evidence boundaries.
 
 - [JULIA777 279-Entry Archive Manifest](data/JULIA777_ARCHIVE_279_ENTRY_MANIFEST.csv) — complete inventory of all 279 ZIP entries, with encoding caveats.
+
+- [GLYPH Efremov 306-Node Register](data/GLYPH_EFREMOV_306_NODE_REGISTER.csv) — all 306 catalogue items as typed source nodes.
+- [GLYPH Efremov 1,181-Edge List](data/GLYPH_EFREMOV_306_EDGE_LIST.csv) — every extracted internal hyperlink, retained as G1 explicit-link evidence.
+- [GLYPH JULIA777 279-Entry Node Register](data/GLYPH_JULIA777_ARCHIVE_NODE_REGISTER.csv) — all archive entries, with corpus category and encoding flags.
