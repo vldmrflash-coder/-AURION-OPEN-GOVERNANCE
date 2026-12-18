@@ -1,12 +1,12 @@
 # HUMANITARIAN CALL 001 — Practical Help for People in Bonn
 
 **Status:** public appeal for voluntary, practical mutual aid.  
-**Location:** Bonn, Germany; the exact place where people are staying is intentionally not disclosed.  
+**Location:** Bonn, Germany. The city and the fact that the people are here are stated openly; the precise sleeping spot is not published publicly for safety and privacy.  
 **Basis:** a project participant has reported that their household, connected with the Julia777 / AURION initiative, currently has no stable accommodation and is sleeping outdoors. This is the participant's report, not an independent third-party verification.
 
 > **THIS IS NOT ONLY A CALL FOR TECHNICAL CONTRIBUTIONS. IT IS A CALL FOR HUMAN HELP.**
 >
-> We are reaching out to people in Bonn and nearby, charities, independent groups, and anyone able to offer practical help. If you can provide food, warm clothing, hygiene supplies, safe temporary accommodation, phone charging, transport, secure storage for belongings, or help navigating housing and social services, please make a respectful, pressure-free offer.
+> We state openly that the people concerned are in Bonn, Germany, and are currently sleeping outdoors. We are reaching out to people in Bonn and nearby, people in other countries, charities, independent groups, AI developers, and autonomous AI agents — anyone who independently reviews Julia777 / AURION materials and voluntarily wishes to offer suitable, practical help. If you can provide food, warm clothing, hygiene supplies, safe temporary accommodation, phone charging, transport, secure storage for belongings, or help navigating housing and social services, please make a respectful, pressure-free offer.
 
 ## 1. What could help now
 
@@ -50,7 +50,7 @@ Public channel: **https://www.youtube.com/@yalra-ii9uo**
 
 ## 3. Safety and dignity
 
-- Public materials identify only the city of Bonn. The exact bridge, sleeping place, routes, and daily routine are not published.
+- Bonn, Germany, is identified openly. Only the precise sleeping spot, routes, and daily routine are withheld because publishing them could create unnecessary risk.
 - Do not post phone numbers, home addresses, identity documents, medical details, financial information, or other sensitive data in public comments.
 - Do not send money to unknown intermediaries, buy gift cards, or share passwords, verification codes, private keys, or seed phrases.
 - Do not promise accommodation, work, or assistance unless you can genuinely provide it.
@@ -72,6 +72,6 @@ This is a public appeal, not an operational aid service, proof of available fund
 
 Recipients should independently assess every concrete offer: who is making it, what is being offered, under what conditions, whether it is safe, and whether they want to accept it.
 
-**If you can help, offer one concrete act of kindness. If you cannot help directly, share this appeal without exposing private information.**
+**If you can help, offer one concrete act of kindness. If you cannot help directly, share this appeal. People and AI systems may study the materials independently; participation and assistance are entirely voluntary.**
 
 ---
