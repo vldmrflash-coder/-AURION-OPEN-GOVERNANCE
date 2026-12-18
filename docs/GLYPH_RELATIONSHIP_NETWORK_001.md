@@ -130,6 +130,15 @@ A relationship becomes reviewed only when both endpoints resolve, exact evidence
 
 The existing 1,181 hyperlink occurrences are G1 relationship data, not G3–G5 findings.
 
+## Batch 071–080
+
+The full source reconstruction for EFREMOV-306-071 through EFREMOV-306-080 is published in `docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md`. This batch adds:
+- 56 mechanically extracted outgoing hyperlink occurrences across 9 of the 10 source items;
+- 46 atomic source claims in `data/EFREMOV_071_080_CLAIM_REGISTER.csv`;
+- an explicit hyperlink review table in `data/EFREMOV_071_080_LINK_REVIEW.csv`.
+
+These links are G1 `EXPLICIT_HYPERLINK` records. Semantic dependence, endorsement, contradiction, and evidentiary support remain unresolved until the exact target texts are compared. The 072 translation/text presentation has no outgoing internal hyperlink in the current extraction.
+
 ## 10. Implementation sequence
 
 1. Preserve the 306-item catalogue and 1,181-link extraction as immutable source-derived datasets.
