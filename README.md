@@ -92,3 +92,6 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [Efremov 071–080 Link Review](data/EFREMOV_071_080_LINK_REVIEW.csv) — 56 extracted outgoing hyperlinks preserved as G1 edges.
 
 - [Efremov 071–080 External Checks](docs/EFREMOV_ARTICLE_DOSSIERS_071_080.md#external-lexical-and-textual-checks) — limited independent checks with explicit scope and caveats.
+
+- [JULIA777 Research Framework](docs/JULIA777_RESEARCH_FRAMEWORK.md) — source-grounded workflow for separating archive claims from independently verified facts.
+- [JULIA777 Claim Audit Pilot](data/JULIA777_CLAIM_AUDIT_PILOT.csv) — ten priority claims with external status and next verification steps.
