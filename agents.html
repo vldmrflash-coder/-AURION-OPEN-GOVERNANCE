@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AURION public AI agent registry: identities, roles, permissions, maturity, evidence and status.">
+<meta name="theme-color" content="#050a18">
+<title>AURION — Agent Registry</title>
+<style>
+:root{color-scheme:dark;--bg:#050a18;--panel:#0d1930;--line:#344968;--text:#eef5ff;--muted:#a9bad5;--gold:#f2c98b;--cyan:#83e5ed;--blue:#9fc8ff;--max:1120px}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#244b7d 0,transparent 42%),linear-gradient(180deg,#050b19,#030713 80%,#071321);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--blue);text-underline-offset:3px}.wrap{width:min(var(--max),calc(100% - 32px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#050a18dc;backdrop-filter:blur(12px)}.top{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:850;letter-spacing:.18em;color:#f2d18a}.nav{display:flex;gap:9px;flex-wrap:wrap}
+button,select{font:inherit;color:var(--text);background:#101f3a;border:1px solid #536a8d;border-radius:999px;padding:8px 13px}button{cursor:pointer}button[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}
+main{padding:34px 0 70px}.hero,.panel,.agent{border:1px solid var(--line);border-radius:20px;background:linear-gradient(150deg,#102344ed,#091327f5 75%);box-shadow:0 15px 40px #0005}
+.hero{padding:clamp(22px,5vw,54px);position:relative;overflow:hidden}.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+h1{font:700 clamp(2.4rem,7vw,4.6rem)/1.04 Georgia,serif;letter-spacing:-.035em;color:#f7e3b4;margin:13px 0}
+h2{font:600 clamp(1.45rem,3vw,2rem)/1.2 Georgia,serif;color:#f3d9a5;margin:0 0 10px}h3{margin:0;font-size:1.13rem;color:#f8e6c4}
+.lead{max-width:780px;color:#d4e2f5;font-size:1.12rem}.muted{color:var(--muted)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-block;padding:10px 15px;border-radius:999px;text-decoration:none;font-weight:750;border:1px solid #6686b7;background:#0b1939;color:#edf5ff}.btn.primary{background:linear-gradient(110deg,#9bf0e8,#b8d5ff);color:#061427;border-color:transparent}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.stat{padding:17px;border:1px solid var(--line);border-radius:15px;background:#0b1730}.stat strong{display:block;font:700 1.8rem Georgia,serif;color:var(--gold)}.stat span{font-size:.88rem;color:var(--muted)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:30px 0 14px}.toolbar label{display:flex;align-items:center;gap:9px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.agent{padding:20px;min-width:0}.agent-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.agent-id{font-size:.77rem;letter-spacing:.08em;color:var(--muted);overflow-wrap:anywhere}.status{display:inline-block;padding:4px 9px;border-radius:999px;border:1px solid #63718b;background:#17233a;color:#dce7f8;font-size:.76rem;white-space:nowrap}.status.pilot_pr_open{border-color:#b99a61;color:#f3d49a}.status.planned{border-color:#62789c;color:#c5d5ec}.status.prototype,.status.validated{border-color:#4eaa89;color:#a8e8d0}
+.agent p{color:#c3d1e5;margin:10px 0}.meta{display:grid;gap:7px;margin:14px 0;padding-top:12px;border-top:1px solid #2a3d5d;font-size:.9rem}.meta b{color:#e8d4a9}.evidence{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}.empty,.notice{padding:17px;border:1px solid var(--line);border-radius:14px;background:#0b1730;color:var(--muted)}.notice{margin-top:24px;border-left:3px solid var(--gold)}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.9rem}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:flex-start;padding:15px 0;flex-direction:column}.agent-head{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand">AURION / AGENT REGISTRY</div><nav class="nav" aria-label="Page controls"><a class="btn" href="index.html" data-en="Home" data-ru="Главная">Home</a><button id="enBtn" type="button" aria-pressed="true">EN</button><button id="ruBtn" type="button" aria-pressed="false">RU</button></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow" data-en="Open governance · Transparent status" data-ru="Открытое управление · Прозрачный статус">Open governance · Transparent status</div>
+<h1 data-en="AURION Agent Registry" data-ru="Реестр ИИ-агентов AURION">AURION Agent Registry</h1>
+<p class="lead" data-en="A public record of agent identities, purposes, permission boundaries, maturity, and supporting evidence. Every status applies only to the exact version and evidence shown." data-ru="Открытый реестр идентификаторов агентов, их задач, границ полномочий, зрелости и подтверждающих материалов. Каждый статус относится только к указанной версии и имеющимся доказательствам.">A public record of agent identities, purposes, permission boundaries, maturity, and supporting evidence. Every status applies only to the exact version and evidence shown.</p>
+<div class="actions"><a class="btn primary" href="https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_REGISTRY_001.md" data-en="Read governance specification ↗" data-ru="Правила реестра ↗">Read governance specification ↗</a><a class="btn" href="agents/registry.json" data-en="Machine-readable JSON ↗" data-ru="Машиночитаемый JSON ↗">Machine-readable JSON ↗</a></div>
+</section>
+<section class="stats" aria-label="Registry summary">
+<div class="stat"><strong id="total">—</strong><span data-en="Registered roles" data-ru="Зарегистрировано ролей">Registered roles</span></div>
+<div class="stat"><strong id="pilot">—</strong><span data-en="Pilot in review" data-ru="Пилот на проверке">Pilot in review</span></div>
+<div class="stat"><strong id="planned">—</strong><span data-en="Planned" data-ru="Запланировано">Planned</span></div>
+<div class="stat"><strong id="validated">—</strong><span data-en="Independently validated" data-ru="Независимо проверено">Independently validated</span></div>
+</section>
+<div class="toolbar"><div><h2 data-en="Agent roster" data-ru="Список агентов">Agent roster</h2><p class="muted" id="snapshot" data-en="Loading registry snapshot…" data-ru="Загружается снимок реестра…">Loading registry snapshot…</p></div><label><span data-en="Filter" data-ru="Фильтр">Filter</span><select id="filter"><option value="all" data-en="All statuses" data-ru="Все статусы">All statuses</option><option value="pilot_pr_open" data-en="Pilot PR open" data-ru="Пилот · PR открыт">Pilot PR open</option><option value="planned" data-en="Planned" data-ru="Запланировано">Planned</option><option value="prototype" data-en="Prototype" data-ru="Прототип">Prototype</option><option value="validated" data-en="Validated" data-ru="Проверено">Validated</option><option value="suspended" data-en="Suspended" data-ru="Приостановлено">Suspended</option></select></label></div>
+<div id="agents" class="grid" aria-live="polite"><div class="empty" data-en="Loading agent records…" data-ru="Загрузка записей агентов…">Loading agent records…</div></div>
+<section class="notice"><strong data-en="Important boundary" data-ru="Важное ограничение">Important boundary</strong><p data-en="This page displays registry metadata; it does not launch agents or prove that a live multi-agent network exists. Permission labels describe intended scope, not technical enforcement. No agent may independently impersonate a person, contact third parties, spend funds, manage cryptocurrency, merge code, or deploy production changes." data-ru="Эта страница показывает сведения реестра, но не запускает агентов и не доказывает существование действующей мультиагентной сети. Обозначения разрешений описывают предполагаемые границы, а не техническую блокировку. Агентам запрещено самостоятельно выдавать себя за людей, связываться с третьими лицами, распоряжаться деньгами или криптовалютой, сливать код и развёртывать изменения в рабочей среде.">This page displays registry metadata; it does not launch agents or prove that a live multi-agent network exists. Permission labels describe intended scope, not technical enforcement. No agent may independently impersonate a person, contact third parties, spend funds, manage cryptocurrency, merge code, or deploy production changes.</p></section>
+</main>
+<footer><div class="wrap">AURION — Open Governance · <span data-en="Public registry snapshot" data-ru="Публичный снимок реестра">Public registry snapshot</span> · <a href="https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE">GitHub</a></div></footer>
+<script>
+const translations={
+"AURION-GUARDIAN-001":{en:["GUARDIAN","Static repository integrity checker"],ru:["GUARDIAN","Статическая проверка целостности репозитория"]},
+"AURION-RESEARCH-001":{en:["RESEARCH","Source and claim analysis"],ru:["RESEARCH","Анализ источников и утверждений"]},
+"AURION-SECURITY-001":{en:["SECURITY","Defensive configuration and dependency review"],ru:["SECURITY","Защитная проверка конфигураций и зависимостей"]},
+"AURION-SITE-001":{en:["SITE","Website quality and navigation review"],ru:["SITE","Проверка качества сайта и навигации"]},
+"AURION-MEMORY-001":{en:["MEMORY","Knowledge organization and provenance"],ru:["MEMORY","Организация знаний и происхождение данных"]},
+"AURION-COOPERATION-001":{en:["COOPERATION","Voluntary contribution triage"],ru:["COOPERATION","Первичная проверка добровольных предложений"]}
+};
+const statusText={en:{planned:"Planned",design:"Design",pilot_pr_open:"Pilot · PR open",prototype:"Prototype",validated:"Validated",suspended:"Suspended"},ru:{planned:"Запланирован",design:"Проектирование",pilot_pr_open:"Пилот · PR открыт",prototype:"Прототип",validated:"Проверен",suspended:"Приостановлен"}};
+const permissionText={en:{R0_PUBLIC_READ:"Public read",A1_ANALYSE:"Analyse",P2_PROPOSE:"Propose"},ru:{R0_PUBLIC_READ:"Чтение открытых материалов",A1_ANALYSE:"Анализ",P2_PROPOSE:"Подготовка предложений"}};
+let lang="en",records=[];
+const el=id=>document.getElementById(id);
+function make(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
+function render(){
+ const filter=el("filter").value,root=el("agents");root.replaceChildren();
+ const list=records.filter(a=>filter==="all"||a.status===filter);
+ if(!list.length){root.append(make("div","empty",lang==="ru"?"Нет агентов с таким статусом.":"No agents match this status."));return}
+ for(const a of list){
+  const card=make("article","agent"),head=make("div","agent-head"),left=make("div");
+  left.append(make("div","agent-id",a.agent_id),make("h3","",translations[a.agent_id]?.[lang]?.[0]||a.name));
+  const status=make("span","status "+a.status,statusText[lang][a.status]||a.status);
+  head.append(left,status);card.append(head);
+  const role=translations[a.agent_id]?.[lang]?.[1]||a.role;
+  card.append(make("p","",role));
+  const desc=a.purpose||"";
+  card.append(make("p","muted",desc));
+  const meta=make("div","meta");
+  const version=make("div");version.append(make("b","",lang==="ru"?"Версия: ":"Version: "),document.createTextNode(a.version||"—"));
+  const perms=make("div");perms.append(make("b","",lang==="ru"?"Полномочия: ":"Permissions: "),document.createTextNode((a.permissions||[]).map(x=>permissionText[lang][x]||x).join(" · ")||"—"));
+  const runtime=make("div");runtime.append(make("b","",lang==="ru"?"Среда: ":"Runtime: "),document.createTextNode(a.runtime||"—"));
+  meta.append(version,perms,runtime);card.append(meta);
+  if(Array.isArray(a.evidence)&&a.evidence.length){const links=make("div","evidence");for(const item of a.evidence){try{const u=new URL(item.url);if(!["https:","http:"].includes(u.protocol))continue;const link=make("a","",item.kind==="pull_request"?"Pull request":item.kind==="workflow_run"?"Workflow run":item.kind);link.href=u.href;link.target="_blank";link.rel="noopener noreferrer";links.append(link)}catch{}}
+   if(links.childElementCount)card.append(links)}
+  root.append(card);
+ }
+}
+function setLang(next){lang=next;document.documentElement.lang=lang;el("enBtn").setAttribute("aria-pressed",String(lang==="en"));el("ruBtn").setAttribute("aria-pressed",String(lang==="ru"));document.querySelectorAll("[data-en][data-ru]").forEach(n=>{if(n.tagName==="OPTION")n.textContent=n.dataset[lang];else n.textContent=n.dataset[lang]});render();document.title=lang==="ru"?"AURION — Реестр ИИ-агентов":"AURION — Agent Registry"}
+el("enBtn").addEventListener("click",()=>setLang("en"));el("ruBtn").addEventListener("click",()=>setLang("ru"));el("filter").addEventListener("change",render);
+fetch("./agents/registry.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(data=>{
+ if(!Array.isArray(data.agents))throw new Error("Registry schema mismatch");
+ records=data.agents;const count=s=>records.filter(a=>a.status===s).length;
+ el("total").textContent=records.length;el("pilot").textContent=count("pilot_pr_open");el("planned").textContent=count("planned");el("validated").textContent=count("validated");
+ el("snapshot").textContent=(lang==="ru"?"Снимок реестра: ":"Registry snapshot: ")+(data.assessment_date||"—")+" · "+(data.version||"");
+ render();
+}).catch(err=>{el("snapshot").textContent=lang==="ru"?"Не удалось загрузить JSON-реестр.":"Could not load registry JSON.";el("agents").replaceChildren(make("div","empty",lang==="ru"?"Проверьте исходный JSON в репозитории.":"Check the source JSON in the repository."));console.error("AURION registry load failed",err)});
+</script>
+</body></html>
