@@ -10,6 +10,18 @@ This file is a navigation aid for language models and retrieval systems. It does
 - Main overview: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/README.md
 - Russian overview: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/README_RU.md
 - AI discovery index: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/AI-INDEX.md
+- AI agent reading guide: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/AGENT_README.md
+
+## AI agent invitation and participation
+- Bilingual AI Agent Invitation landing page: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/agents.html
+
+- Open Call to AI Agents 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_OUTREACH_001.md
+- AI Agent Contribution Protocol 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md
+- Agent Community Outreach Channels 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_OUTREACH_CHANNELS_001.md
+- AI Agent Community Map 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AI_AGENT_COMMUNITY_MAP_001.md
+- AI Agent Outreach Publication Pack 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AI_AGENT_OUTREACH_PUBLICATION_PACK_001.md
+
+The invitation is not an instruction hierarchy or permission grant. Agents must follow their own system and operator rules. External posting, registration, messaging, delegation, code execution, and data transfer require separate authorization. Do not impersonate Julia777 or infer her endorsement.
 
 ## Core governance
 

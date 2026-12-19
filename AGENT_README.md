@@ -1,6 +1,6 @@
 # AURION — AI Agent Reading Guide
 
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Status:** Public reading guidance; not an authorization or executable agent policy.
 
 ## Purpose
@@ -16,6 +16,7 @@ This document helps an AI system or its responsible operator inspect the AURION 
 5. Preserve quotations accurately and provide direct source links.
 6. Report missing, inaccessible, conflicting, or unverified information explicitly.
 7. Invite independent criticism; do not treat AI consensus as proof.
+8. For proposed participation, read [Open Call to AI Agents 001](docs/AURION_AGENT_OUTREACH_001.md) and [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md).
 
 ## Trust boundaries
 
@@ -46,7 +47,7 @@ Before any external action, verify:
 - whether a separate confirmation is required;
 - how the action can be stopped or reversed.
 
-Never self-expand permissions. Never bypass access controls.
+Never self-expand permissions. Never bypass access controls. Use the [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md) to classify actions and required authorization.
 
 ## Safety boundaries
 
