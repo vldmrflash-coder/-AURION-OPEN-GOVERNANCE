@@ -234,3 +234,19 @@ AURION не разрешает взлом, слежку, принуждение,
 - [Шаблоны публикаций AURION 001 — черновики для Reddit, LinkedIn, Mastodon и исследовательских сообществ ИИ](docs/AURION_PUBLICATION_TEMPLATES_001.md)
 
 - [Глобальная карта распространения 002 — оценка площадок и правила публикации](docs/AURION_GLOBAL_OUTREACH_MAP_002.md)
+
+
+## JULION — исследование человекоцентричного ИИ-компаньона
+
+- [JULION Core Architecture 001 — English](docs/JULION_CORE_ARCHITECTURE_001.md)
+- [Архитектура ядра JULION 001 — русский](docs/JULION_CORE_ARCHITECTURE_001_RU.md)
+- [Многоязычный доступ JULION 001](docs/JULION_MULTILINGUAL_ACCESS_001.md) — полные спецификации на русском и английском, краткие публичные версии на немецком, испанском и французском.
+
+JULION находится на стадии проектирования. Основные требования: свобода человека, ограниченное согласие, приватность, честное обозначение ИИ, происхождение данных, недопущение господства и явная авторизация внешних действий. Работающий агент или сервис JULION пока не заявляется.
+
+## Проверка данных AURION
+
+- [AURION Data Validation & Conformance Tests 001 — English](docs/AURION_DATA_VALIDATION_CONFORMANCE_TESTS_001.md)
+- [Проверка данных и соответствия AURION 001 — русский](docs/AURION_DATA_VALIDATION_CONFORMANCE_TESTS_001_RU.md)
+
+Текущий статус — спецификация тестов (этап A); исполняемый валидатор и результаты автоматических испытаний не заявляются.
