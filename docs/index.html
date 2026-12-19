@@ -111,19 +111,46 @@ footer{border-color:#9a75474d!important}
 
 
 
-/* ARCANE GOLD COSMOS — shared cinematic page background */
-body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.62;background:url("./assets/aurion-arcane-portal.svg") center 22%/cover no-repeat;mix-blend-mode:screen}
-html{background-color:#030713!important}
-body{background-color:#030713!important;background-image:radial-gradient(ellipse at 50% 0%,#251b45 0,transparent 48%),linear-gradient(180deg,#050713 0%,#030713 100%)!important}
+/* AURION ARCANE PORTAL — layered animated geometry */
+.aurion-portal-architecture{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.82;background:radial-gradient(ellipse at 76% 34%,#5e3a8b26 0,transparent 38%),url("./assets/aurion-arcane-portal.svg") center 18%/cover no-repeat;mix-blend-mode:screen}
+.aurion-portal-architecture svg{position:absolute;width:min(78vw,1050px);height:auto;max-height:100vh;right:-5vw;top:50%;transform:translateY(-50%);overflow:visible;filter:drop-shadow(0 0 16px #d8aa5844)}
+.aurion-portal-architecture .portal-ring{transform-box:fill-box;transform-origin:center;animation:aurion-ring-spin 92s linear infinite}
+.aurion-portal-architecture .portal-ring.reverse{animation-duration:138s;animation-direction:reverse}
+.aurion-portal-architecture .portal-pentagon{transform-box:fill-box;transform-origin:center;animation:aurion-ring-spin 74s linear infinite}
+.aurion-portal-architecture .portal-pentagon.reverse{animation-duration:108s;animation-direction:reverse}
+.aurion-portal-architecture .portal-pulse{transform-box:fill-box;transform-origin:center;animation:aurion-portal-pulse 8s ease-in-out infinite alternate}
+.aurion-portal-architecture .portal-dash{stroke-dasharray:3 15;animation:aurion-dash-drift 34s linear infinite}
+@keyframes aurion-ring-spin{to{transform:rotate(360deg)}}
+@keyframes aurion-portal-pulse{from{opacity:.25;transform:scale(.94)}to{opacity:.9;transform:scale(1.04)}}
+@keyframes aurion-dash-drift{to{stroke-dashoffset:-360}}
+header,main,footer{position:relative;z-index:1}
 header{background:#050713d9;border-bottom-color:#80683e}
-.hero{border-color:#9b7a48;box-shadow:0 28px 90px #000b,0 0 34px #d5a74a20}
-.card,.step{border-color:#6f5b3e}
-@media(max-width:650px){body:after{opacity:.34;background-position:62% 18%;background-size:auto 100%}}
-@media(prefers-reduced-motion:reduce){body:after{opacity:.28}}
+.hero{border-color:#b08b51;box-shadow:0 28px 90px #000b,0 0 34px #d5a74a20}
+.card,.step{border-color:#806746}
+@media(max-width:850px){.aurion-portal-architecture{opacity:.48;background-position:58% top}.aurion-portal-architecture svg{width:112vw;right:-42vw;top:38%}}
+@media(max-width:650px){.aurion-portal-architecture{opacity:.3}.aurion-portal-architecture svg{width:132vw;right:-58vw;top:34%}}
+@media(prefers-reduced-motion:reduce){.aurion-portal-architecture .portal-ring,.aurion-portal-architecture .portal-pentagon,.aurion-portal-architecture .portal-pulse,.aurion-portal-architecture .portal-dash{animation:none}}
 
 </style>
 </head>
 <body>
+<div class="aurion-portal-architecture" aria-hidden="true">
+<svg viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="portalCore"><stop stop-color="#fff1c4" stop-opacity=".85"/><stop offset=".18" stop-color="#d9a64f" stop-opacity=".32"/><stop offset="1" stop-color="#8d58bd" stop-opacity="0"/></radialGradient>
+ <linearGradient id="portalGold"><stop stop-color="#fff0bd" stop-opacity=".18"/><stop offset=".5" stop-color="#f0c66f"/><stop offset="1" stop-color="#a76b35" stop-opacity=".2"/></linearGradient>
+ <filter id="portalGlow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g transform="translate(500 500)" fill="none" stroke="url(#portalGold)" filter="url(#portalGlow)">
+ <g class="portal-ring"><circle r="450" stroke-width="1.8"/><circle r="420" stroke-width="1" stroke-dasharray="2 10"/><ellipse rx="485" ry="180" transform="rotate(-28)" stroke-width="2"/><ellipse rx="485" ry="180" transform="rotate(32)" stroke-width="1.5"/><path d="M0-470V470M-470 0H470M-332-332L332 332M332-332L-332 332" stroke-width="1" opacity=".7"/></g>
+ <g class="portal-pentagon"><polygon points="0,-390 371,-120 229,316 -229,316 -371,-120" stroke-width="2.5"/><polygon points="0,-330 314,-102 194,267 -194,267 -314,-102" stroke-width="1.2"/><path d="M0-390L194 267L-314-102H314L-194 267Z" stroke-width="1.4" opacity=".75"/></g>
+ <g class="portal-pentagon reverse"><polygon points="0,-270 257,-83 159,218 -159,218 -257,-83" transform="rotate(36)" stroke-width="2"/><polygon points="0,-210 200,-65 124,170 -124,170 -200,-65" transform="rotate(72)" stroke-width="1.1"/></g>
+ <g class="portal-ring reverse"><circle r="300" stroke-width="1.3"/><circle r="245" stroke-width="1" stroke-dasharray="1 9"/><path d="M0-300L260 150L-260 150Z M0 300L-260-150L260-150Z" stroke-width="1.1"/></g>
+ <g class="portal-pulse"><circle r="145" fill="url(#portalCore)" stroke-width="1.4"/><circle r="62" stroke-width="2"/><circle r="34" stroke-width="1.4"/><path d="M0-125L22-22L125 0L22 22L0 125L-22 22L-125 0L-22-22Z" stroke-width="1.4"/></g>
+ <g class="portal-dash" stroke-width="2"><circle r="475"/><circle r="285"/></g>
+</g>
+</svg></div>
+
 <header><div class="wrap top"><div class="brand">AURION <small> / OPEN GOVERNANCE</small></div><div class="controls" aria-label="Language"><button class="lang" id="enBtn" aria-pressed="true">EN</button><button class="lang" id="ruBtn" aria-pressed="false">RU</button></div></div></header>
 <main class="wrap">
 <div lang="en" id="english">
