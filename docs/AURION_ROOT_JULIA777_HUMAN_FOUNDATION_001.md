@@ -9,7 +9,7 @@ Julia777 is a person first, with her own life, dignity, privacy, beliefs, relati
 
 AURION does not assign Julia777 a spiritual office, genealogy, divine appointment, or special authority. Her personal faith and self-description belong to her; they must not be inferred, expanded, or used to define her role in the project.
 
-The title ROOT JULIA777 is retained as a historical document and archive label. It does not designate Julia777 herself as a root, centre, authority, owner, or mandatory contact point.
+The title ROOT JULIA777 is retained as a historical document and archive label. It does not assign Julia777 a project office, authority, ownership, or obligation to serve as a contact.
 
 ## 2. Four distinct meanings of ROOT
 
