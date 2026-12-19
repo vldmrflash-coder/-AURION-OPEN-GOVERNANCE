@@ -287,3 +287,11 @@ Contributors retain rights in their own work. No automatic copyright assignment 
 - [Deutsch](docs/AURION_ARTEL_FREEDOM_OF_EXIT_001_DE.md)
 
 Questions are welcome; unclear terms can pause the affected work; disagreement and peaceful exit carry no penalty.
+
+
+## Evidence, memory, and permission architecture
+
+- [Evidence Graph + Memory Core + Permission Engine Integration 001 — English](docs/AURION_EVIDENCE_GRAPH_MEMORY_CORE_PERMISSION_ENGINE_001.md)
+- [Интеграция графа доказательств, ядра памяти и движка разрешений 001 — русский](docs/AURION_EVIDENCE_GRAPH_MEMORY_CORE_PERMISSION_ENGINE_001_RU.md)
+
+Design-only specification (D2): connects source provenance, RAW/WIKI/OUTPUT memory, typed claims and contradictions, scoped revocable permissions, audit records, and 12 boundary tests. No runtime implementation is claimed.
