@@ -187,3 +187,10 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [AURION Artel Operating System 001](docs/AURION_ARTEL_OPERATING_SYSTEM_001.md) — lifecycle gates, roles, decision rights, contribution accounting, allocation models, treasury controls, disputes, and pilot plan.
 - [Artel Project Charter Template 001](docs/AURION_ARTEL_PROJECT_CHARTER_TEMPLATE_001.md) — reusable pre-work agreement template for each cooperative project.
 - [Artel Contribution Ledger Schema 001](docs/AURION_ARTEL_CONTRIBUTION_LEDGER_SCHEMA_001.md) — auditable contribution records, review states, corrections, privacy, and allocation integrity.
+
+
+## Independent Humanitarian Oversight
+
+- [Independent Humanitarian Oversight 001 — English](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001.md)
+- [Независимая гуманитарная проверка 001 — русский](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001_RU.md)
+- [Voluntary Assistance & Coercion Prevention 001 — English](docs/AURION_VOLUNTARY_ASSISTANCE_AND_COERCION_PREVENTION_001.md)
