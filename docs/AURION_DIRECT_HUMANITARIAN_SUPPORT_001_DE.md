@@ -5,6 +5,9 @@
 **Zweck:** Dieses Dokument erklärt, wie Menschen freiwillig und unmittelbar praktische Hilfe anbieten können.  
 **Kontakt:** Der zunächst genannte öffentliche Kontaktweg ist der [YouTube-Kanal Julia777](https://www.youtube.com/@yalra-ii9uo). Ein öffentlicher Kommentar ist keine private Nachricht und garantiert keine Antwort.
 
+
+**Ergänzung:** [Physical-First Mutual Aid 002](AURION_PHYSICAL_FIRST_MUTUAL_AID_002_DE.md) — konkrete Möglichkeiten praktischer Hilfe im wirklichen Leben.
+
 ## 1. Auch kleine Hilfe zählt
 
 Hilfe muss nicht groß sein. Wer freiwillig helfen möchte, kann zum Beispiel anbieten:
