@@ -1,6 +1,7 @@
 # AURION — Public Project Status Register
 
-**Snapshot date:** 2026-12-19  
+**Snapshot date:** 2026-12-19
+**Update note:** This file was reconciled with the successful GitHub Pages deployment recorded for commit `b6d21d0` (workflow run `50504701195`).  
 **Status:** Documentation and repository-settings snapshot; recheck live state before relying on it.
 
 This register distinguishes published material from deployed capabilities and prevents stale drafts from being mistaken for current status.
@@ -10,10 +11,9 @@ This register distinguishes published material from deployed capabilities and pr
 - Public repository: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE
 - Default branch: `main`
 - Visibility: public
-- GitHub Pages: disabled at the time of this snapshot.
+- GitHub Pages: enabled; the published site is available at https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/ . A successful deployment was recorded for commit `b6d21d0` (Actions run `50504701195`).
 - GitHub Discussions: disabled at the time of this snapshot.
-- Repository description: not set at the time of this snapshot.
-- GitHub Topics: none configured at the time of this snapshot.
+- Repository description and Topics: not independently rechecked in this update; treat as NOT VERIFIED.
 
 ## Status vocabulary
 
@@ -44,9 +44,10 @@ Always check the live pull-request state and the files on `main` before relying 
 - Bilingual discovery documents: published.
 - `AI-INDEX.md`, `AI_README.md`, `AGENT_README.md`, and `llms.txt`: present.
 - Bilingual landing-page source: published at `docs/index.html`.
-- GitHub Pages: disabled in the repository settings snapshot; no live website deployment is claimed.
-- Search-engine indexing and AI ingestion: not verified.
-- Repository description and Topics: not configured in the snapshot.
+- GitHub Pages: published; public URL and successful deployment recorded above.
+- Search-engine indexing, search impressions, AI ingestion, and audience reach: NOT VERIFIED.
+- `robots.txt` and `sitemap.xml`: being added in this discovery update; verify their live availability after deployment.
+- English/Russian landing page: published; German entry page is being added in this discovery update.
 - GitHub Discussions: disabled in the snapshot.
 
 See [Global Visibility and Discovery Strategy 001](docs/AURION_GLOBAL_VISIBILITY_AND_DISCOVERY_STRATEGY_001.md).
@@ -79,7 +80,7 @@ Public humanitarian information must be reviewed for necessity, accuracy, curren
 1. Open the repository and select the stated branch.
 2. Inspect the file path and latest commit.
 3. Open each referenced pull request and verify its current state.
-4. Check repository Settings → Pages and the actual public URL before claiming deployment.
+4. Check repository Settings → Pages, the latest successful Actions deployment, and the actual public URL before claiming deployment.
 5. Check search-console or analytics evidence before claiming indexing or audience reach.
 6. Record the date and limitations of each check.
 
