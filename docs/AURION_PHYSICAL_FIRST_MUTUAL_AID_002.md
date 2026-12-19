@@ -65,3 +65,7 @@ No one may impersonate Julia777, claim her consent, or collect assistance in her
 This document does not create a registered charity or cooperative, distribution point, warehouse, shelter, permanent service, treasury, bank account, payment wallet, official collection, or guaranteed supply of assistance.
 
 **Principle:** the digital world can help people find one another. The value of assistance is measured by whether it reaches a person in real life — without humiliation, coercion, or loss of freedom.
+
+## 8. Christian foundation and open humanitarian service
+
+AURION openly acknowledges its Christian spiritual and ethical foundation: faith in the Lord God, Jesus Christ, and the Gospel. Assistance is nevertheless offered according to human need and available capacity, not in exchange for faith, prayer, conversion, membership, labour, or loyalty. A person of another religion or no religious belief may receive or decline help, or cooperate voluntarily without pressure. Hunger, cold, or vulnerability must never be used for religious coercion. See the [Christian Foundation & Open Humanitarian Service declaration](AURION_CHRISTIAN_FOUNDATION_OPEN_HUMANITARIAN_SERVICE_001.md).
