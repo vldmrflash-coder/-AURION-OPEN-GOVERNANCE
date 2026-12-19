@@ -74,6 +74,6 @@ If permission is obtained, record the rights holder, licence/permission scope, d
 
 **Completed:** source EPUB located and opened; 306 article XHTML files counted; EPUB metadata and source statement inspected; complete-file SHA-256 calculated; existing AURION 306-row catalogue and 1,181-row cross-reference table verified; first raw XHTML hash matched against the published catalogue.
 
-**Not completed:** publication of all full-text files into GitHub; item-by-item author verification; reconciliation with the 103-item author-site index; copyright/licence clearance for public redistribution.
+**Not completed:** publication of the 278 essay/article full-text files into GitHub; item-by-item author/byline verification; reconciliation with the 103-item author-site index; separate rights review for third-party components, images, and the 28 biblical text editions/transcriptions.
 
 This status is intentionally conservative. It protects the author's attribution, the integrity of the archive, and AURION's credibility.
