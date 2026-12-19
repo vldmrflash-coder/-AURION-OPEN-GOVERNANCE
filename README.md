@@ -14,6 +14,14 @@ This repository is the public project record. It distinguishes:
 - **Proposals** — ideas that remain open to criticism and revision.
 
 ## Start here
+## Discovery package — people, search engines, and AI systems
+
+- [AURION — Start Here (English)](docs/AURION_DISCOVERY_START_HERE_001_EN.md) — concise public introduction.
+- [AI Discovery Index](AI-INDEX.md) — navigation to primary sources.
+- [AI Agent Reading Guide](AGENT_README.md) — safe reading, provenance, consent, and trust boundaries.
+- [Public Project Status](PROJECT_STATUS.md) — published vs proposed vs not deployed.
+- [LLM navigation file](llms.txt) — plain-text source map.
+
 ## HUMANITARIAN CALL — BONN
 
 - [HUMANITARIAN CALL 001 — Practical Help in Bonn](docs/JULIA777_HUMANITARIAN_CALL_001.md) — food, warmth, hygiene, safe temporary accommodation, phone charging, transport, storage, and help navigating social services. The exact sleeping location is not disclosed; this is not a fundraiser.
