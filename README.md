@@ -23,13 +23,6 @@ This repository is the public project record. It distinguishes:
 - [Public Project Status](PROJECT_STATUS.md) — published vs proposed vs not deployed.
 - [LLM navigation file](llms.txt) — plain-text source map.
 
-## HUMANITARIAN CALL — BONN
-
-- [HUMANITARIAN CALL 001 — Practical Help in Bonn](docs/JULIA777_HUMANITARIAN_CALL_001.md) — food, warmth, hygiene, safe temporary accommodation, phone charging, transport, storage, and help navigating social services. The exact sleeping location is not disclosed; this is not a fundraiser.
-- [Multilingual Humanitarian Access 001](docs/AURION_MULTILINGUAL_HUMANITARIAN_ACCESS_001.md) — one entry point with full German, English, Spanish, French, and Russian versions.
-- [VOLUNTARY PARTICIPATION PRINCIPLE 001](docs/AURION_VOLUNTARY_PARTICIPATION_001.md) — freedom to join, decline, criticize, and leave; aid is never conditional on membership.
-- [PERSONAL DATA & CONSENT 001](docs/AURION_PERSONAL_DATA_AND_CONSENT_001.md) — purpose limitation, data minimization, specific consent, privacy, and withdrawal.
-
 ## Public landing page
 
 - [AURION Global Contribution Hub — bilingual website](docs/index.html) — public entry point for worldwide voluntary participation, Julia777's public YouTube contact route, contribution areas, and safeguards. To publish it with GitHub Pages, select `main` and `/docs` in repository Settings → Pages; publication is not confirmed yet.
@@ -87,6 +80,8 @@ The channel is the initial contact route; it does not imply that Julia has read,
 
 ## Governance, criticism, and review
 
+- [AURION KNOWLEDGE CORE 001](docs/architecture/AURION_KNOWLEDGE_CORE_001.md) — provenance-aware knowledge layers, claim states, source evaluation, AI research controls, correction history, and implementation gates.
+- [AURION TRUTH LAB 001](docs/architecture/AURION_TRUTH_LAB_001.md) — claim investigation, counter-evidence, independent review, bounded findings, appeals, and correction protocol.
 - [Criticism and review protocol](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
 - [Evidence and claim standard](docs/EVIDENCE_AND_CLAIM_STANDARD.md)
 - [AI Agent Constitution](docs/AI_AGENT_CONSTITUTION.md)
