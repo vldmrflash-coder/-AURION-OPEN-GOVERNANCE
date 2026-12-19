@@ -215,3 +215,5 @@ AURION не разрешает взлом, слежку, принуждение,
 - [AI_README — справка для ИИ-систем и проверяющих](AI_README.md)
 
 - [Шаблоны публикаций AURION 001 — черновики для Reddit, LinkedIn, Mastodon и исследовательских сообществ ИИ](docs/AURION_PUBLICATION_TEMPLATES_001.md)
+
+- [Глобальная карта распространения 002 — оценка площадок и правила публикации](docs/AURION_GLOBAL_OUTREACH_MAP_002.md)
