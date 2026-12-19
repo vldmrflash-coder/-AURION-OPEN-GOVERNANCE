@@ -45,7 +45,7 @@ Permission labels in the registry describe the maximum intended scope, not proof
 - **Status:** `pilot_pr_open`; PR #59 is a draft and has not been merged.
 - **Intended permission:** R0 only.
 - **Runtime:** proposed GitHub Actions workflow; no always-on process.
-- **Evidence:** [PR #59](https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/pull/59); [workflow run](https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/actions/runs/50451646849) was queued at the recorded snapshot.
+- **Evidence:** [PR #59](https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/pull/59); [workflow run](https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/actions/runs/50451646849) completed successfully in GitHub Actions for the PR commit. This validates only the implemented static checks, not overall repository security.
 - **Acceptance gates:** successful workflow completion; controlled good/bad fixtures; false-positive review; separate human merge approval.
 
 GUARDIAN does not edit, delete, commit, push, merge, deploy, access secrets, call external APIs, or contact people.
