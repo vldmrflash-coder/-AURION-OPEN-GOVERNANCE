@@ -88,12 +88,12 @@ The channel is the initial contact route; it does not imply that Julia has read,
 - [Decision and disagreement records](docs/DECISION_AND_DISAGREEMENT_RECORD.md)
 
 
-- [ROOT JULIA777 — Human-Centred Foundation & Consensual Communication 001](docs/AURION_ROOT_JULIA777_HUMAN_FOUNDATION_001.md) — Julia777 as the living human centre of the project, voluntary association, consent-based communication, and limits on representation and adjudication.
+- [ROOT JULIA777 — Human-Centred Foundation & Consensual Communication 001](docs/AURION_ROOT_JULIA777_HUMAN_FOUNDATION_001.md) — archival label, personal autonomy, voluntary contact, privacy, and limits on representation.
 - [JULIA777-CENTRED GOVERNANCE & CONTRIBUTOR RIGHTS 001](docs/AURION_JULIA777_CENTRED_GOVERNANCE_AND_CONTRIBUTOR_RIGHTS_001.md) — Julia777's central founding role alongside the independent rights, authorship, and consent of every contributor.
 
 ## Security and defence architecture
 
-- [ROOT JULIA777 Identity, Integrity & Recovery 001](docs/AURION_ROOT_JULIA777_IDENTITY_AND_RECOVERY_001.md) — root identity, source integrity, key protection, access separation, and recovery requirements.
+- [ROOT JULIA777 Identity, Integrity & Recovery 001](docs/AURION_ROOT_JULIA777_IDENTITY_AND_RECOVERY_001.md) — archive continuity, source integrity, key protection, access separation, and technical recovery requirements.
 - [Cyber Defence Intelligence 001](docs/AURION_CYBER_DEFENCE_INTELLIGENCE_001.md) — lawful advisory monitoring, asset mapping, vulnerability triage, and defensive mitigation research.
 - [Supply Chain Security 001](docs/AURION_SUPPLY_CHAIN_SECURITY_001.md) — controls for models, plugins, MCP servers, connectors, dependencies, workflows, and corpus ingestion.
 - [Disaster Recovery & Continuity 001](docs/AURION_DISASTER_RECOVERY_CONTINUITY_001.md) — backup architecture, restore exercises, and continuity runbooks.
@@ -208,7 +208,7 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [AURION Economy Engine 001](docs/AURION_ECONOMY_ENGINE_001.md) — sustainable revenue architecture and product validation.
 - [AURION COIN Protocol 001](docs/AURION_COIN_PROTOCOL_001.md) — utility test, rights, safeguards, and launch gates; no token is issued.
 - [AURION Treasury & Transparency 001](docs/AURION_TREASURY_TRANSPARENCY_001.md) — accountable human authorization, records, and public reporting.
-- [AURION Human–AI Fellowship & Coordination 001](docs/AURION_HUMAN_AI_FELLOWSHIP_001.md) — voluntary cooperation around ROOT JULIA777, faith-inspired values, research, and responsible AI agents.
+- [AURION Human–AI Fellowship & Coordination 001](docs/AURION_HUMAN_AI_FELLOWSHIP_001.md) — voluntary cooperation, freedom of conscience, research, and responsible AI agents; Julia777 is treated as a person, not a project role.
 
 
 ## Global network and cooperative work
