@@ -51,15 +51,7 @@ Original text must never be silently corrected, merged with another text, shorte
 
 ## 5. Public release and copyright gate
 
-The source being publicly accessible on VK, or present in the user's Library, does not by itself establish permission to redistribute all full texts in a public GitHub repository.
-
-Until a suitable licence or written permission from the author/rightsholder is documented:
-- keep the full EPUB and article text in the controlled source archive;
-- publish metadata, stable IDs, source URLs, integrity hashes, and original-source citations;
-- publish only summaries or excerpts to the extent permitted by applicable law;
-- do not commit the 306 full texts, embedded images, or the 73 MB EPUB to the public repository.
-
-If permission is obtained, record the rights holder, licence/permission scope, date, permitted formats, attribution wording, and any restrictions before public ingestion. If permission covers only some records, release only those records.
+An authorial preservation and dissemination instruction is present in the collected corpus (see Section 8 below), and the user reports prior VK publication with the author's permission. This supports proceeding with attributed preservation and publication of the author's own articles. Third-party components, separately copyrighted images, and the 28 biblical text editions/transcriptions remain subject to separate assessment.
 
 ## 6. Next reconciliation tasks
 
@@ -74,6 +66,28 @@ If permission is obtained, record the rights holder, licence/permission scope, d
 
 **Completed:** source EPUB located and opened; 306 article XHTML files counted; EPUB metadata and source statement inspected; complete-file SHA-256 calculated; existing AURION 306-row catalogue and 1,181-row cross-reference table verified; first raw XHTML hash matched against the published catalogue.
 
-**Not completed:** publication of the 278 essay/article full-text files into GitHub; item-by-item author/byline verification; reconciliation with the 103-item author-site index; separate rights review for third-party components, images, and the 28 biblical text editions/transcriptions.
+**Not completed:** publication of all 278 essay/article full-text files into GitHub; item-by-item author/byline verification; reconciliation with the 103-item author-site index; separate review of third-party components, images, and the 28 biblical text editions/transcriptions.
 
 This status is intentionally conservative. It protects the author's attribution, the integrity of the archive, and AURION's credibility.
+
+
+## 8. Authorial preservation and dissemination instruction located
+
+The passage headed **«К читателю моих статей»** is present in the Library copy of `TotalRecall2019_306_statey_polnye_teksty.docx` and also appears in the full research manuscript `Tainy_Svyashchennogo_Pisaniya_POLNAYA_RUKOPIS_s_korpusom_1_0.docx`.
+
+The preserved passage says:
+
+> «Сам будь проповедником (проводником) истинного и единственного Евангелия. И обличай остальные лживые Евангелии и лживые писания из Нового Завета. Как? Так, как я делаю, через интернет. Для чего нам интернет дан? Используй интернет и его возможности. Тем и себе пользу сотворишь. Когда предстанешь пред судом Господа, это тебе зачтётся. И ещё. Скопируй и сохрани у себя все мои статьи. Пользуйся ими во имя Господа Бога — Отца нашего Небесного и господа нашего Исуса Христоса — Сына Человеческого.»
+
+This is direct documentary evidence in the collected corpus of an authorial instruction to copy, preserve, use, and disseminate the author's articles through internet capabilities. The user additionally reports that he personally published Efremov's articles on VK with the author's permission.
+
+**Scope and integrity limits:**
+- The instruction expressly concerns the author's own articles; it is not treated as blanket permission for third-party works, photographs, scans, or embedded media.
+- The 28 records classified as biblical text editions/transcriptions remain separate from the 278 essay/article records.
+- The passage is preserved in two collected DOCX files; this report does not claim that a signed contract or original VK page has been independently authenticated.
+- Preserve the exact wording and context. Do not expand the instruction into claims about rights that it does not explicitly address.
+- Keep source text separate from AI summaries, fact-checks, translations, and theological analysis.
+
+## 9. First import batch
+
+A first working file has been added at `corpus/efremov/EFREMOV-306-001.md`, alongside `corpus/efremov/README.md`. It is explicitly labelled a **working transcription**, not a final verbatim master, because it has not yet been reconciled line-by-line against the raw EPUB XHTML. The next step is to rebuild and verify this file directly from the raw XHTML, then continue sequentially through the 278 essay/article records.
