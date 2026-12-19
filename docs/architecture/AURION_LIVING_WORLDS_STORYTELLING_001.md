@@ -68,3 +68,15 @@ Acceptance checks proposed (NOT RUN unless explicitly recorded):
 6. No external scripts, tracking, or data collection are introduced.
 7. Project status remains explicitly described as conceptual/proposal where appropriate.
 8. No wording implies AI authority over people or consent by silence.
+## Three reusable journey patterns
+
+### Path 01 — Seek truth
+Preserve the source in ORIGIN; decompose the question into atomic claims; review supporting and opposing evidence in TRUTH; check affected-person permissions in HUMAN; publish a bounded finding with uncertainty and a correction route.
+
+### Path 02 — Build together
+Define a concrete task in ARTEL; review offer, risks, and boundaries; obtain specific consent in HUMAN; use bounded tools from INTELLIGENCE only within scope; create an execution receipt and outcome review in TRUTH.
+
+### Path 03 — Explore the future
+Frame a research question in HORIZON; preserve assumptions and source material in ORIGIN; use INTELLIGENCE for a limited, documented experiment; require human review; record benefits, harms, uncertainty, reversibility, and stop conditions before considering scale.
+
+These routes are explanatory patterns, not automatic workflows or deployed services. A transition never grants permission by itself. Each real action requires a valid actor, explicit authority, a bounded scope, and an auditable record.
