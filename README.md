@@ -194,3 +194,10 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [Independent Humanitarian Oversight 001 — English](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001.md)
 - [Независимая гуманитарная проверка 001 — русский](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001_RU.md)
 - [Voluntary Assistance & Coercion Prevention 001 — English](docs/AURION_VOLUNTARY_ASSISTANCE_AND_COERCION_PREVENTION_001.md)
+
+
+## Global discovery and AI review
+
+- [AURION Global Discovery Package 001 — English](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001.md)
+- [AURION Global Discovery Package 001 — Русский](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001_RU.md)
+- [AI_README — orientation for AI systems and reviewers](AI_README.md)
