@@ -170,4 +170,4 @@ Diese Spezifikation begründet selbst weder eine juristische Organisation noch k
 **KI darf Glauben erklären, aber nicht Gottes Autorität beanspruchen. Sie darf Menschen unterstützen, aber keine Abhängigkeit schaffen. Sie darf bei Entscheidungen helfen, aber das Gewissen nicht ersetzen. Sie darf einer Sache dienen, aber keinen Menschen beherrschen.**
 
 ---
-Verwandte Dokumente: [Christian Ethical Charter 001 — DE](AURION_CHRISTIAN_ETHICAL_CHARTER_001_DE.md) · [AI Agent Constitution](AI_AGENT_CONSTITUTION.md) · [Human Sovereignty 001](HUMAN_SOVEREIGNTY_001.md) · [NCC-001: Neural Communication Control](AURION_NCC_001.md)
+Verwandte Dokumente: [Christian Ethical Charter 001 — DE](AURION_CHRISTIAN_ETHICAL_CHARTER_001_DE.md) · [AI Agent Constitution](AI_AGENT_CONSTITUTION.md) · [Human Sovereignty 001](HUMAN_SOVEREIGNTY_001.md)
