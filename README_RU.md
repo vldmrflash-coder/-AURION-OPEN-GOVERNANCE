@@ -52,7 +52,9 @@ AURION — открытая человекоцентричная рамка дл
 
 - [Открытый манифест](docs/OPEN_MANIFESTO.md)
 - [Основная директива 001 — Защита жизни и истины](docs/CORE_DIRECTIVE_001.md)
-- [Человеческий суверенитет и недопущение господства ИИ 001](docs/HUMAN_SOVEREIGNTY_001.md)
+- [Христианская этическая хартия AURION 001 — русский](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001_RU.md) — христианская идентичность, достоинство человека, безусловная помощь, свобода совести, истина, ограничение власти, согласие Julia777, свобода Артели и пределы ИИ.
+- [AURION Christian Ethical Charter 001 — English](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001.md)
+- [AURION Christian Ethical Charter 001 — Deutsch](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001_DE.md)
 - [Управление и принятие решений](docs/GOVERNANCE.md)
 - [Безопасность и ответственное исследование](docs/SAFETY.md)
 - [Исследовательская дорожная карта](docs/RESEARCH_ROADMAP.md)
