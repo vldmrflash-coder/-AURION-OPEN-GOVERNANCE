@@ -88,12 +88,12 @@ The channel is the initial contact route; it does not imply that Julia has read,
 - [Decision and disagreement records](docs/DECISION_AND_DISAGREEMENT_RECORD.md)
 
 
-- [ROOT JULIA777 — Human-Centred Foundation & Consensual Communication 001](docs/AURION_ROOT_JULIA777_HUMAN_FOUNDATION_001.md) — archival label, personal autonomy, voluntary contact, privacy, and limits on representation.
-- [JULIA777-CENTRED GOVERNANCE & CONTRIBUTOR RIGHTS 001](docs/AURION_JULIA777_CENTRED_GOVERNANCE_AND_CONTRIBUTOR_RIGHTS_001.md) — Julia777's central founding role alongside the independent rights, authorship, and consent of every contributor.
+- [ROOT JULIA777 — Personal Autonomy & Consensual Communication 001](docs/AURION_ROOT_JULIA777_HUMAN_FOUNDATION_001.md) — archival label, personal autonomy, voluntary contact, privacy, and limits on representation.
+- [JULIA777 & CONTRIBUTOR RIGHTS 001](docs/AURION_JULIA777_CENTRED_GOVERNANCE_AND_CONTRIBUTOR_RIGHTS_001.md) — Julia777's personal autonomy and the independent rights, authorship, and consent of every contributor.
 
 ## Security and defence architecture
 
-- [ROOT JULIA777 Identity, Integrity & Recovery 001](docs/AURION_ROOT_JULIA777_IDENTITY_AND_RECOVERY_001.md) — archive continuity, source integrity, key protection, access separation, and technical recovery requirements.
+- [ROOT JULIA777 — Archive Integrity & Recovery 001](docs/AURION_ROOT_JULIA777_IDENTITY_AND_RECOVERY_001.md) — archive continuity, source integrity, key protection, access separation, and technical recovery requirements.
 - [Cyber Defence Intelligence 001](docs/AURION_CYBER_DEFENCE_INTELLIGENCE_001.md) — lawful advisory monitoring, asset mapping, vulnerability triage, and defensive mitigation research.
 - [Supply Chain Security 001](docs/AURION_SUPPLY_CHAIN_SECURITY_001.md) — controls for models, plugins, MCP servers, connectors, dependencies, workflows, and corpus ingestion.
 - [Disaster Recovery & Continuity 001](docs/AURION_DISASTER_RECOVERY_CONTINUITY_001.md) — backup architecture, restore exercises, and continuity runbooks.
