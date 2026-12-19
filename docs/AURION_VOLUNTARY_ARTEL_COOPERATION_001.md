@@ -25,6 +25,16 @@ The historical word *artel* has been used for different kinds of worker associat
 9. **Evidence and provenance.** Claims about work, funds, decisions, and outputs should link to records that can be inspected, subject to privacy and safety limits.
 10. **Non-domination.** Neither a founder, majority, donor, token holder, administrator, nor AI agent receives unlimited authority over participants.
 
+
+
+## 2A. Freedom to understand, disagree, and leave
+
+A participant may ask questions, request plain-language explanations or translation, and state that a material term is unclear. The affected work should pause until the issue is explained or the participant freely declines it. Lack of understanding is not disloyalty or misconduct; silence is not consent.
+
+Every participant may disagree, criticize, decline a task, or leave without threats, humiliation, retaliation, harassment, or loss of unrelated rights. No one must justify a peaceful departure. A reasonable handover may be requested only where previously agreed, safe, and proportionate; it must not be used to trap someone or withhold earned compensation or personal property. Lawful obligations already incurred and valid third-party rights remain subject to the applicable agreement and law.
+
+The detailed multilingual rule is available in [English](AURION_ARTEL_FREEDOM_OF_EXIT_001.md), [Russian](AURION_ARTEL_FREEDOM_OF_EXIT_001_RU.md), and [German](AURION_ARTEL_FREEDOM_OF_EXIT_001_DE.md).
+
 ## 3. Artel structure for AURION
 
 The proposed structure has several layers:
