@@ -47,6 +47,11 @@ The channel is the initial contact route; it does not imply that Julia has read,
 - [Evidence, provenance and audit requirements](docs/PROVENANCE.md)
 - [Русская версия](README_RU.md)
 
+## Module registry and implementation plan
+
+- [AURION Module Registry & Implementation Specification 001 — English](docs/AURION_MODULE_REGISTRY_AND_IMPLEMENTATION_SPEC_001.md) — 20 modules, dependencies, maturity, cross-module contracts, acceptance gates, and the first read-only pilot.
+- [Реестр модулей и спецификация реализации AURION 001 — русский](docs/AURION_MODULE_REGISTRY_AND_IMPLEMENTATION_SPEC_001_RU.md) — русская версия.
+
 ## Technical architecture map
 
 - [AURION Technical Architecture Map 001 — English](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001.md) — seven-layer reference architecture, RAW/WIKI/OUTPUT data model, module maturity register, trust boundaries, implementation phases, and acceptance tests.
