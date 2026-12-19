@@ -3,7 +3,7 @@
 **Status:** Proposed governance and security architecture; no root service, identity authority, or recovery infrastructure is represented as deployed.
 
 ## 1. Purpose and meaning of ROOT
-ROOT JULIA777 is retained as the name of a project archive and continuity document set. Here, “root” refers to repository records, source catalogues, provenance, version history, and technical recovery procedures. It does not describe Julia777 as a root person, centre, authority, owner, or administrator.
+ROOT JULIA777 is retained as the name of a project archive and continuity document set. Here, “root” refers to repository records, source catalogues, provenance, version history, and technical recovery procedures. It is not a personal designation and gives Julia777 no assigned project office, administrative duty, or authority over participants.
 
 This designation does not create ownership over people, their beliefs, independent work, accounts, or lawful speech. It does not confer spiritual authority on software, agents, or a technical account. Participation remains voluntary; criticism, disagreement, and exit remain protected.
 
