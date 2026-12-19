@@ -12,11 +12,12 @@
 
 Help does not have to be large. A person who independently wishes to help may offer:
 
-- groceries, bread, drinking water, or a ready-to-eat meal;
 - warm clothing, footwear, blankets, or hygiene supplies;
-- payment for a specific necessary purchase directly at a shop;
+- payment for a specific agreed non-food essential purchase directly at a shop;
 - a small cash gift handed directly to a recipient, if the recipient agrees;
 - transport, phone charging, laundry, safe storage, or another practical arrangement agreed in advance.
+
+The people concerned buy and choose their own food and do not accept food, groceries, or ready-made meals from strangers. This boundary should be respected without asking for a public explanation.
 
 One euro, five euros, twenty euros, or non-cash help are all voluntary choices. There is no minimum amount, obligation to give, or requirement to join AURION.
 
