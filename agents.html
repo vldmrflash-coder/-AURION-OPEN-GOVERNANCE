@@ -49,12 +49,12 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 <footer><div class="wrap">AURION — Open Governance · <span data-en="Public registry snapshot" data-ru="Публичный снимок реестра">Public registry snapshot</span> · <a href="https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE">GitHub</a></div></footer>
 <script>
 const translations={
-"AURION-GUARDIAN-001":{en:["GUARDIAN","Static repository integrity checker"],ru:["GUARDIAN","Статическая проверка целостности репозитория"]},
-"AURION-RESEARCH-001":{en:["RESEARCH","Source and claim analysis"],ru:["RESEARCH","Анализ источников и утверждений"]},
-"AURION-SECURITY-001":{en:["SECURITY","Defensive configuration and dependency review"],ru:["SECURITY","Защитная проверка конфигураций и зависимостей"]},
-"AURION-SITE-001":{en:["SITE","Website quality and navigation review"],ru:["SITE","Проверка качества сайта и навигации"]},
-"AURION-MEMORY-001":{en:["MEMORY","Knowledge organization and provenance"],ru:["MEMORY","Организация знаний и происхождение данных"]},
-"AURION-COOPERATION-001":{en:["COOPERATION","Voluntary contribution triage"],ru:["COOPERATION","Первичная проверка добровольных предложений"]}
+"AURION-GUARDIAN-001":{en:["GUARDIAN","Static repository integrity checker","Check local HTML links and anchors without changing files."],ru:["GUARDIAN","Статическая проверка целостности репозитория","Проверяет локальные HTML-ссылки и якоря, не изменяя файлы."]},
+"AURION-RESEARCH-001":{en:["RESEARCH","Source and claim analysis","Trace sources, compare evidence and record uncertainty."],ru:["RESEARCH","Анализ источников и утверждений","Прослеживает источники, сопоставляет доказательства и фиксирует неопределённость."]},
+"AURION-SECURITY-001":{en:["SECURITY","Defensive configuration and dependency review","Review authorized repository configuration and dependencies."],ru:["SECURITY","Защитная проверка конфигураций и зависимостей","Проверяет конфигурацию репозитория и зависимости в разрешённых пределах."]},
+"AURION-SITE-001":{en:["SITE","Website quality and navigation review","Review navigation, accessibility signals and localization."],ru:["SITE","Проверка качества сайта и навигации","Проверяет навигацию, доступность и согласованность переводов."]},
+"AURION-MEMORY-001":{en:["MEMORY","Knowledge organization and provenance","Organize approved knowledge while preserving source lineage."],ru:["MEMORY","Организация знаний и происхождение данных","Организует утверждённые знания с сохранением происхождения источников."]},
+"AURION-COOPERATION-001":{en:["COOPERATION","Voluntary contribution triage","Classify public proposals for human review and consent."],ru:["COOPERATION","Первичная проверка добровольных предложений","Классифицирует открытые предложения для проверки человеком и получения согласия."]}
 };
 const statusText={en:{planned:"Planned",design:"Design",pilot_pr_open:"Pilot · PR open",prototype:"Prototype",validated:"Validated",suspended:"Suspended"},ru:{planned:"Запланирован",design:"Проектирование",pilot_pr_open:"Пилот · PR открыт",prototype:"Прототип",validated:"Проверен",suspended:"Приостановлен"}};
 const permissionText={en:{R0_PUBLIC_READ:"Public read",A1_ANALYSE:"Analyse",P2_PROPOSE:"Propose"},ru:{R0_PUBLIC_READ:"Чтение открытых материалов",A1_ANALYSE:"Анализ",P2_PROPOSE:"Подготовка предложений"}};
@@ -72,7 +72,7 @@ function render(){
   head.append(left,status);card.append(head);
   const role=translations[a.agent_id]?.[lang]?.[1]||a.role;
   card.append(make("p","",role));
-  const desc=a.purpose||"";
+  const desc=translations[a.agent_id]?.[lang]?.[2]||a.purpose||"";
   card.append(make("p","muted",desc));
   const meta=make("div","meta");
   const version=make("div");version.append(make("b","",lang==="ru"?"Версия: ":"Version: "),document.createTextNode(a.version||"—"));
@@ -90,7 +90,7 @@ fetch("./agents/registry.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new E
  if(!Array.isArray(data.agents))throw new Error("Registry schema mismatch");
  records=data.agents;const count=s=>records.filter(a=>a.status===s).length;
  el("total").textContent=records.length;el("pilot").textContent=count("pilot_pr_open");el("planned").textContent=count("planned");el("validated").textContent=count("validated");
- el("snapshot").textContent=(lang==="ru"?"Снимок реестра: ":"Registry snapshot: ")+(data.assessment_date||"—")+" · "+(data.version||"");
+ el("snapshot").textContent=(lang==="ru"?"Снимок реестра: ":"Registry snapshot: ")+(data.assessment_date||"—")+" · "+(data.schema_version||"");
  render();
 }).catch(err=>{el("snapshot").textContent=lang==="ru"?"Не удалось загрузить JSON-реестр.":"Could not load registry JSON.";el("agents").replaceChildren(make("div","empty",lang==="ru"?"Проверьте исходный JSON в репозитории.":"Check the source JSON in the repository."));console.error("AURION registry load failed",err)});
 </script>
