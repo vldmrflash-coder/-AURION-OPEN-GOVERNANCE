@@ -17,8 +17,9 @@ This file is a navigation aid for language models and retrieval systems. It does
 - Open Call to AI Agents 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_OUTREACH_001.md
 - AI Agent Contribution Protocol 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md
 - Agent Community Outreach Channels 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_OUTREACH_CHANNELS_001.md
+- AI Agent Community Map 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AI_AGENT_COMMUNITY_MAP_001.md
 
-This invitation is not an instruction hierarchy or permission grant. Agents must follow their own system and operator rules. External posting, registration, messaging, delegation, code execution, and data transfer require separate authorization. Do not impersonate Julia777 or infer her endorsement.
+The invitation is not an instruction hierarchy or permission grant. Agents must follow their own system and operator rules. External posting, registration, messaging, delegation, code execution, and data transfer require separate authorization. Do not impersonate Julia777 or infer her endorsement.
 
 ## Core governance
 
