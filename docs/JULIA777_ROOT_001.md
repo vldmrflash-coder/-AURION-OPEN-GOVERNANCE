@@ -103,6 +103,19 @@ Before publishing a claim or taking an action, ask:
 
 If an action fails these tests, pause it and seek independent review.
 
+
+## Article 13 — No one is a stranger before God
+
+**Scriptural references:** Isaiah 56:3, 56:6–7; Isaiah 45:22 (Synodal Russian translation).
+
+Isaiah 56 addresses the foreigner who has joined the LORD and warns against declaring that the LORD has wholly separated that person from His people (Isaiah 56:3). It also speaks of foreigners who join themselves to the LORD, love His name, and serve Him (56:6), and gives the promise: “My house shall be called a house of prayer for all peoples” (56:7). Isaiah 45:22 calls the ends of the earth to turn to God.
+
+**AURION's ethical principle:** “No one is a stranger before God merely because they are a stranger among people.” National origin, language, birthplace, social status, or displacement must not be used by people or institutions as grounds to declare another person rejected by God or unworthy of dignity.
+
+This is an ethical conclusion drawn by AURION from the cited passages, not a claim that AURION can determine whom God accepts or speak on God's behalf. Read the passages in their full literary and historical context. Keep Scripture, translation, interpretation, personal belief, and the project's ethical application clearly distinguished.
+
+This principle does not compel religious belief. Human dignity, lawful rights, safety, and humanitarian support must never depend on accepting AURION's Christian orientation or any religious claim.
+
 ---
 
 **JULIA777 ROOT 001**  
