@@ -203,3 +203,5 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [AI_README — orientation for AI systems and reviewers](AI_README.md)
 
 - [Publication Templates 001 — draft posts for Reddit, LinkedIn, Mastodon, and AI research communities](docs/AURION_PUBLICATION_TEMPLATES_001.md)
+
+- [Global Outreach Map 002 — researched channel suitability and publication safeguards](docs/AURION_GLOBAL_OUTREACH_MAP_002.md)
