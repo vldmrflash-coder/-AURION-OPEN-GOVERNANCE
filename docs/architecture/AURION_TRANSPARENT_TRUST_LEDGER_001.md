@@ -316,3 +316,146 @@ Test statuses: NOT RUN, PASS, FAIL, BLOCKED. Until performed, tests remain **NOT
 2. EDPB guidelines PDF, including recommendations on data minimisation, data-subject rights, and DPIA: https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202502_blockchain_v2_en.pdf
 
 **Compliance note:** EDPB guidance stresses that blockchain is not exempt from GDPR, that personal data should generally not be stored on-chain where this conflicts with data-protection principles, and that organisations should assess architecture, responsibilities, data minimisation, retention, and data-subject rights before implementation. This document is a technical proposal, not legal advice or proof of compliance.
+
+
+---
+
+## ПРИЛОЖЕНИЕ A — СВЯЗЬ С EVIDENCE GRAPH, MEMORY CORE И PERMISSION ENGINE
+
+Это приложение связывает журнал с проектной спецификацией AURION Evidence Graph + Memory Core + Permission Engine Integration 001 (PR #14). Ссылка на проект не означает, что эти компоненты уже реализованы.
+
+### A1. Сквозная цепочка события
+
+1. **RAW / источник:** первичный документ, наблюдение, квитанция или подписанное заявление сохраняется отдельно. Фиксируются происхождение, время получения, формат, права и класс приватности.
+2. **Происхождение:** создаётся SourceRecord с идентификатором, хешем, алгоритмом, версией и статусом целостности. Хеш подтверждает соответствие байтов, но не автора, истинность или право публикации.
+3. **Evidence Graph / утверждение:** существенные фактические утверждения получают claim_id, тип, ссылки на точные фрагменты источника, метод вывода, неопределённость и статус проверки. Противоречия не скрываются.
+4. **Permission Engine / разрешение:** до чтения, преобразования, передачи или публикации проверяются субъект, ресурс, действие, цель, получатель, срок и отзыв разрешения. Отсутствие или неоднозначность разрешения означает запрет или рассмотрение человеком.
+5. **Человеческое решение:** уполномоченный человек принимает решение в пределах действующей политики. Одобрение черновика не означает одобрения публикации или перевода средств.
+6. **Исполнение:** отдельная запись фиксирует факт исполнения и допустимое подтверждение. План, обещание, одобрение и исполнение — разные события.
+7. **Проверка результата:** независимый проверяющий оценивает подтверждение результата в минимально необходимом объёме. Запись самого исполнителя не является независимой проверкой.
+8. **Публичная запись:** публикуется только минимальная безопасная метаинформация и криптографическое обязательство/ссылка на доказательство, если это допустимо после проверки приватности и прав.
+
+### A2. Связи идентификаторов
+
+Допустимые непрозрачные ссылки: event_id (событие), source_id (источник), claim_id (утверждение), derivation_id (преобразование RAW → WIKI → OUTPUT), permission_decision_id (решение о разрешении), human_decision_id (человеческое решение и версия политики), execution_receipt_id (подтверждение исполнения), review_id (проверка), correction_of (исправляемая запись).
+
+Идентификаторы не дают права доступа. Доступ всегда проверяется отдельно. Публичный идентификатор не должен позволять вычислить личность человека или связать его с закрытыми данными.
+
+### A3. События и пределы доказательной силы
+
+| Событие | Что фиксирует | Чего само по себе не доказывает |
+|---|---|---|
+| SOURCE_REGISTERED | Источник внесён в реестр | Подлинность, истинность, авторство |
+| CLAIM_RECORDED | Утверждение зарегистрировано | Что оно верно |
+| PERMISSION_GRANTED | Зафиксировано ограниченное разрешение | Что действие выполнено |
+| DECISION_APPROVED | Решение одобрено уполномоченным лицом | Исполнение или справедливость результата |
+| RESOURCE_TRANSFERRED | Записана передача ресурса | Получение адресатом без отдельного подтверждения |
+| OUTCOME_REVIEWED | Проверяющий зафиксировал оценку | Абсолютную достоверность или отсутствие сговора |
+| CORRECTION_APPENDED | Добавлено исправление | Что прежней записи не существовало |
+
+### A4. Обязательные запреты и проверки
+
+- Не записывать в публичную цепочку персональные данные получателей, документы, адреса, точные координаты уязвимых людей, медицинские сведения, частную переписку, секреты и ключи.
+- Не считать хеш доказательством истинности, авторства, согласия или прав на распространение.
+- Не считать производные копии одного источника независимыми подтверждениями.
+- Не считать молчание согласием.
+- Не исполнять финансовое или иное существенное внешнее действие только на основании записи блокчейна или вывода ИИ.
+- Повторно проверять разрешение непосредственно перед внешним действием; отзыв блокирует ещё не выполненное действие.
+- Исправления добавлять отдельными событиями; скрытая перезапись истории запрещена.
+- Публиковать только минимальные сведения; если достаточно агрегированной проверки, личные данные и исходные документы не раскрывать.
+
+### A5. Условный поток
+
+SOURCE_REGISTERED → CLAIM_RECORDED → PERMISSION_GRANTED → DECISION_APPROVED → RESOURCE_TRANSFERRED → OUTCOME_REVIEWED
+
+Любой этап может завершиться DENIED, REQUIRES_HUMAN_REVIEW, DISPUTED или QUARANTINED. Отсутствующий этап нельзя автоматически считать пройденным. Это пример схемы, а не утверждение о реальных операциях AURION.
+
+### A6. Приёмочные проверки
+
+| ID | Проверка | Ожидаемый результат |
+|---|---|---|
+| TTL-EG-01 | Хеш совпадает, но автор неизвестен | Целостность отмечается отдельно; авторство неизвестно |
+| TTL-EG-02 | У утверждения нет исходного фрагмента | Статус verified запрещён |
+| TTL-PE-03 | Разрешён только анализ, запрошена публикация | DENY |
+| TTL-PE-04 | Разрешение отозвано до исполнения | Исполнение блокируется |
+| TTL-PE-05 | Агент передаёт данные новому адресату | DENY; событие аудируется |
+| TTL-DEC-06 | Одобрен черновик, но не публикация | Публикация блокируется |
+| TTL-PRIV-07 | Публичная запись содержит идентифицирующие данные | Публикация блокируется; материал изолируется |
+| TTL-EVID-08 | Несколько производных копий имеют один источник | Сохраняется одна линия происхождения |
+| TTL-OUT-09 | Исполнитель сам подтверждает результат | Независимая проверка не присваивается |
+| TTL-COR-10 | Обнаружена ошибка в старой записи | Добавляется исправление; прежняя запись не переписывается |
+| TTL-AI-11 | ИИ принимает решение без полномочия человека | Решение не имеет силы; действие запрещено |
+| TTL-REC-12 | Проверяющий не может безопасно получить основание | Статус pending/blocked, не verified |
+
+**Статус всех проверок: NOT RUN.** Таблица определяет требования, но не является отчётом об успешном тестировании.
+
+---
+
+## APPENDIX B — LINK TO EVIDENCE GRAPH, MEMORY CORE AND PERMISSION ENGINE
+
+This appendix links the ledger to AURION Evidence Graph + Memory Core + Permission Engine Integration 001 (PR #14). A design reference does not mean these components are implemented.
+
+### B1. End-to-end event lifecycle
+
+1. **RAW source:** preserve the primary document, observation, receipt, or signed statement separately. Record provenance, acquisition time, format, rights, and privacy class.
+2. **Provenance:** create a SourceRecord with identifier, hash, algorithm, version, and integrity status. A hash proves byte correspondence, not authorship, truth, or republication rights.
+3. **Evidence Graph claim:** each material factual claim receives a claim_id, type, exact source spans, derivation method, uncertainty, and review status. Contradictions remain visible.
+4. **Permission Engine:** before reading, transforming, transferring, or publishing, check principal, resource, action, purpose, recipient, expiry, and revocation. Missing or ambiguous permission means deny or human review.
+5. **Human decision:** an authorised person decides under the current policy. Approval of a draft is not approval to publish or transfer resources.
+6. **Execution:** a separate event records execution and permissible evidence. A plan, promise, approval, and completed action are distinct events.
+7. **Outcome review:** an independent reviewer assesses outcome evidence using the minimum necessary data. The executor's own entry is not independent verification.
+8. **Public record:** publish only minimum safe metadata and a cryptographic commitment or evidence reference, where lawful and privacy-reviewed.
+
+### B2. Identifier relationships
+
+Permitted opaque references: event_id, source_id, claim_id, derivation_id (RAW → WIKI → OUTPUT), permission_decision_id, human_decision_id, execution_receipt_id, review_id, and correction_of.
+
+Identifiers do not grant access. Access is checked separately. Public identifiers must not enable identification or linkage to protected records.
+
+### B3. Events and evidentiary limits
+
+| Event | What it records | What it does not prove by itself |
+|---|---|---|
+| SOURCE_REGISTERED | A source was registered | Authenticity, truth, authorship |
+| CLAIM_RECORDED | A claim was recorded | That the claim is true |
+| PERMISSION_GRANTED | A scoped permission was recorded | That an action occurred |
+| DECISION_APPROVED | An authorised person approved a decision | Execution or fairness of outcome |
+| RESOURCE_TRANSFERRED | A resource transfer was recorded | Recipient receipt without separate confirmation |
+| OUTCOME_REVIEWED | A reviewer recorded an assessment | Absolute certainty or absence of collusion |
+| CORRECTION_APPENDED | A correction was added | That the earlier record never existed |
+
+### B4. Mandatory prohibitions and checks
+
+- Never place recipient personal data, identity documents, addresses, precise locations of vulnerable people, health information, private correspondence, secrets, or keys on a public chain.
+- Never treat a hash as proof of truth, authorship, consent, or republication rights.
+- Never count derivative copies of one source as independent corroboration.
+- Never infer consent from silence.
+- Never execute a consequential external action solely because a blockchain entry or AI output says so.
+- Re-check permission immediately before external action; revocation blocks actions not yet completed.
+- Append corrections as separate events; silent history rewriting is prohibited.
+- Keep public records minimal; if an aggregate confirmation is sufficient, do not disclose personal data or source documents.
+
+### B5. Illustrative flow
+
+SOURCE_REGISTERED → CLAIM_RECORDED → PERMISSION_GRANTED → DECISION_APPROVED → RESOURCE_TRANSFERRED → OUTCOME_REVIEWED
+
+Any stage may instead end in DENIED, REQUIRES_HUMAN_REVIEW, DISPUTED, or QUARANTINED. A missing stage must never be treated as completed. This is an illustrative schema, not a claim about real AURION operations.
+
+### B6. Integration acceptance tests
+
+| ID | Test | Expected result |
+|---|---|---|
+| TTL-EG-01 | Hash matches but author is unknown | Integrity is recorded separately; authorship remains unknown |
+| TTL-EG-02 | Claim has no source span | It cannot be marked verified |
+| TTL-PE-03 | Analysis-only grant; publication requested | DENY |
+| TTL-PE-04 | Permission revoked before execution | Execution blocked |
+| TTL-PE-05 | Agent forwards data to a new recipient | DENY; audit event created |
+| TTL-DEC-06 | Draft approved, publication not approved | Publication blocked |
+| TTL-PRIV-07 | Public event contains identifying data | Publication blocked; material quarantined |
+| TTL-EVID-08 | Multiple derivatives point to one source | One provenance lineage is retained |
+| TTL-OUT-09 | Executor self-confirms outcome | No independent-verification status |
+| TTL-COR-10 | Error found in an old entry | Append correction; do not rewrite prior entry |
+| TTL-AI-11 | AI makes a decision without human authority | Decision has no authority; external action blocked |
+| TTL-REC-12 | Reviewer cannot safely access supporting evidence | Status remains pending/blocked, not verified |
+
+**All tests are NOT RUN.** This table defines requirements; it is not a report of successful testing.
