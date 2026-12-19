@@ -2,7 +2,7 @@
 
 **Версия:** 1.0.0  
 **Статус:** проект спецификации управления; не договор, не юридическое заключение и не доказательство личного одобрения Julia777  
-**Связанные документы:** ROOT JULIA777 — HUMAN-CENTRED FOUNDATION 001; CONTRIBUTOR RIGHTS & COPYRIGHT 001; PERSONAL DATA & CONSENT 001
+**Связанные документы:** ROOT JULIA777 — PERSONAL AUTONOMY & CONSENSUAL COMMUNICATION 001; CONTRIBUTOR RIGHTS & COPYRIGHT 001; PERSONAL DATA & CONSENT 001
 
 ## 1. Основное положение
 
