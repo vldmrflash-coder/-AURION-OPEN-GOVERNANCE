@@ -258,3 +258,12 @@ No token, blockchain, wallet, treasury, sale, or investment product exists. No f
 - [Права участников и авторское право AURION 001 — русский](docs/AURION_CONTRIBUTOR_RIGHTS_AND_COPYRIGHT_001_RU.md)
 
 Contributors retain rights in their own work. No automatic copyright assignment or exclusive license is required. The policy is a governance proposal, not a signed CLA or legal opinion.
+
+
+## Artel freedom of understanding, dissent, and exit
+
+- [English](docs/AURION_ARTEL_FREEDOM_OF_EXIT_001.md)
+- [Русский](docs/AURION_ARTEL_FREEDOM_OF_EXIT_001_RU.md)
+- [Deutsch](docs/AURION_ARTEL_FREEDOM_OF_EXIT_001_DE.md)
+
+Questions are welcome; unclear terms can pause the affected work; disagreement and peaceful exit carry no penalty.
