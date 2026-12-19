@@ -5,6 +5,9 @@
 **Purpose:** explain how someone may voluntarily provide practical help directly to people who currently need day-to-day support.  
 **Contact:** the initial public contact route is the [Julia777 YouTube channel](https://www.youtube.com/@yalra-ii9uo). A public comment is not a private message and does not guarantee a reply.
 
+
+**Addendum:** [Physical-First Mutual Aid 002](AURION_PHYSICAL_FIRST_MUTUAL_AID_002.md) — practical ways to provide help in the real world.
+
 ## 1. Small help matters
 
 Help does not have to be large. A person who independently wishes to help may offer:
