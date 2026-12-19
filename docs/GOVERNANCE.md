@@ -40,3 +40,8 @@ Contributors may request reconsideration of moderation or governance decisions t
 ## Current maturity
 
 This is an initial governance baseline maintained by a small project. It is not yet a multi-stakeholder institution, certification scheme, or independently audited governance body. The repository must state this limitation plainly.
+
+
+## Christian Ethical Charter alignment
+
+Apply the [AURION Christian Ethical Charter 001](AURION_CHRISTIAN_ETHICAL_CHARTER_001.md) when reviewing governance decisions, participant rights, humanitarian work, representation of Julia777, and AI authority. AURION's Christian identity must be stated honestly, while participation and aid remain free from religious coercion. No proposal may treat silence as consent, disagreement as hostility, or leadership as ownership of people.

@@ -37,3 +37,8 @@ Every technical claim must be traceable to evidence. A proposed capability is no
 AURION is open to thoughtful participation from researchers, engineers, ethicists, civil society, and the public. Disagreement is welcome. Claims should be testable; criticism should be answered with evidence; errors should be corrected publicly.
 
 **AURION exists to support human agency, not replace it.**
+
+
+## Christian ethical foundation
+
+AURION openly identifies its spiritual and ethical foundation as Christian. The [AURION Christian Ethical Charter 001](AURION_CHRISTIAN_ETHICAL_CHARTER_001.md) translates this identity into practical commitments: human dignity, protection of life, unconditional humanitarian assistance, freedom of conscience, truthfulness, accountable authority, consent, and limits on AI. This identity does not authorize religious coercion or make humanitarian assistance conditional on belief. Participants retain freedom of conscience and voluntary participation.

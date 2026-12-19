@@ -32,3 +32,8 @@ Any proposal that expands AI autonomy, access, or influence must document:
 - appeal, rollback, and independent review mechanisms.
 
 **Capability is not authority. Intelligence is not consent.**
+
+
+## Christian ethical application
+
+The [AURION Christian Ethical Charter 001](AURION_CHRISTIAN_ETHICAL_CHARTER_001.md) applies this non-domination principle within AURION's openly Christian identity. No spiritual, religious, human, institutional, or AI authority is unlimited. Faith does not justify coercion; humanitarian aid is not conditional on religious agreement; criticism, refusal, and peaceful exit remain protected.

@@ -44,3 +44,8 @@ If a system causes or may cause harm:
 ## Safety claims
 
 Never claim a system is safe merely because no incident has yet been observed. State the tested conditions, limitations, residual risks, and date of evaluation.
+
+
+## Christian ethical safeguards
+
+Safety measures must remain consistent with AURION's openly Christian ethical identity and the [AURION Christian Ethical Charter 001](AURION_CHRISTIAN_ETHICAL_CHARTER_001.md): protect life and dignity, do not exploit vulnerability, do not coerce belief, preserve privacy, and distinguish actual harmful conduct from peaceful dissent or refusal. Safety must not become a pretext for domination.
