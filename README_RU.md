@@ -206,3 +206,10 @@ AURION не разрешает взлом, слежку, принуждение,
 - [Независимая гуманитарная проверка 001 — русский](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001_RU.md)
 - [Independent Humanitarian Oversight 001 — English](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001.md)
 - [Добровольная помощь и предотвращение принуждения 001 — русский](docs/AURION_VOLUNTARY_ASSISTANCE_AND_COERCION_PREVENTION_001_RU.md)
+
+
+## Международное обнаружение проекта и независимая оценка ИИ
+
+- [AURION Global Discovery Package 001 — русский](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001_RU.md)
+- [AURION Global Discovery Package 001 — English](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001.md)
+- [AI_README — справка для ИИ-систем и проверяющих](AI_README.md)
