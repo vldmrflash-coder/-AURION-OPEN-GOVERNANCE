@@ -57,6 +57,13 @@ The channel is the initial contact route; it does not imply that Julia has read,
 - [AURION Technical Architecture Map 001 — English](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001.md) — seven-layer reference architecture, RAW/WIKI/OUTPUT data model, module maturity register, trust boundaries, implementation phases, and acceptance tests.
 - [Техническая карта архитектуры AURION 001 — русский](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001_RU.md) — русская версия.
 
+
+## Data schema and record contracts
+
+- [AURION Data Schema 001 — English](docs/AURION_DATA_SCHEMA_001.md) — common record envelope and eight record classes: SOURCE, CLAIM, EVIDENCE, ARTIFACT, PERMISSION, AUDIT_EVENT, AGENT_MESSAGE, HUMAN_APPROVAL.
+- [Единая схема данных AURION 001 — русский](docs/AURION_DATA_SCHEMA_001_RU.md) — русская версия.
+- [JSON Schema — common record envelope 1.0.0](schemas/aurion-record-envelope-1.0.0.schema.json) — Draft 2020-12 envelope validation; class-specific semantic validation is not yet implemented.
+
 ## Governance, criticism, and review
 
 - [Criticism and review protocol](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
