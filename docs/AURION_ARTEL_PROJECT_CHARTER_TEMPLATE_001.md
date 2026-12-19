@@ -136,12 +136,20 @@ AI systems do not provide human consent, hold membership rights, or authorize pa
 - Appeal route:
 - Confidentiality safeguards:
 - Anti-retaliation rule:
+- Independent reporting route for coercion, harassment, or retaliation:
+
+No participant may be threatened, humiliated, harassed, blacklisted, or deprived of unrelated rights for asking questions, disagreeing, declining a task, or leaving. See [Artel Freedom of Understanding, Dissent and Exit 001](AURION_ARTEL_FREEDOM_OF_EXIT_001.md).
 
 ## M. Withdrawal and closure
 
-- How a participant may leave:
-- Handover expectations:
-- Settlement of undisputed obligations:
+- How a participant may leave at any time without having to justify a peaceful departure:
+- How questions and requests for plain-language explanations are handled:
+- How affected work is paused when material terms are unclear:
+- How dissent and minority views are recorded without retaliation:
+- Handover expectations (previously agreed, safe, and proportionate; never a condition that traps a participant):
+- Access revocation and return of project property:
+- Settlement of undisputed obligations and earned compensation:
+- Treatment of disputed amounts and contribution records:
 - Treatment of disputed amounts:
 - Return/revocation of access and property:
 - Archive and retention:
