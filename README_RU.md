@@ -59,6 +59,11 @@ AURION — открытая человекоцентричная рамка дл
 - [Доказательства, происхождение данных и аудит](docs/PROVENANCE.md)
 - [English overview](README.md)
 
+## Реестр модулей и план реализации
+
+- [Реестр модулей и спецификация реализации AURION 001 — русский](docs/AURION_MODULE_REGISTRY_AND_IMPLEMENTATION_SPEC_001_RU.md) — 20 модулей, зависимости, зрелость, межмодульные контракты, критерии приёмки и первый пилот только для чтения.
+- [AURION Module Registry & Implementation Specification 001 — English](docs/AURION_MODULE_REGISTRY_AND_IMPLEMENTATION_SPEC_001.md) — английская версия.
+
 ## Техническая архитектура
 
 - [Техническая карта архитектуры AURION 001 — русский](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001_RU.md) — семь уровней архитектуры, модель RAW/WIKI/OUTPUT, реестр зрелости модулей, границы доверия, этапы реализации и приёмочные испытания.
