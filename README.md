@@ -61,6 +61,7 @@ The channel is the initial contact route; it does not imply that Julia has read,
 ## Data schema and record contracts
 
 - [AURION Data Schema 001 — English](docs/AURION_DATA_SCHEMA_001.md) — common record envelope and eight record classes: SOURCE, CLAIM, EVIDENCE, ARTIFACT, PERMISSION, AUDIT_EVENT, AGENT_MESSAGE, HUMAN_APPROVAL.
+- [Protective AI Agent Activation & Enrolment 001](docs/AURION_PROTECTIVE_AI_AGENT_ACTIVATION_AND_ENROLMENT_001.md) — how independent agents are reviewed, enrolled, connected, tested, activated for bounded tasks, suspended, and revoked.
 - [Единая схема данных AURION 001 — русский](docs/AURION_DATA_SCHEMA_001_RU.md) — русская версия.
 - [JSON Schema — common record envelope 1.0.0](schemas/aurion-record-envelope-1.0.0.schema.json) — Draft 2020-12 envelope validation; class-specific semantic validation is not yet implemented.
 
