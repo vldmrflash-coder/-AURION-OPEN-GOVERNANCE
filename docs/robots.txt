@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/sitemap.xml
