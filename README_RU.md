@@ -213,3 +213,5 @@ AURION не разрешает взлом, слежку, принуждение,
 - [AURION Global Discovery Package 001 — русский](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001_RU.md)
 - [AURION Global Discovery Package 001 — English](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001.md)
 - [AI_README — справка для ИИ-систем и проверяющих](AI_README.md)
+
+- [Шаблоны публикаций AURION 001 — черновики для Reddit, LinkedIn, Mastodon и исследовательских сообществ ИИ](docs/AURION_PUBLICATION_TEMPLATES_001.md)
