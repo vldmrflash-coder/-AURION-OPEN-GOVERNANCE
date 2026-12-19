@@ -65,6 +65,8 @@ AURION — открытая человекоцентричная рамка дл
 - [AURION Christian Ethical Charter 001 — Deutsch](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001_DE.md)
 - [Правила поведения ИИ и защита свободы совести AURION 001 — русский](docs/AURION_CHRISTIAN_AI_CONDUCT_CONSCIENCE_SAFEGUARDS_001_RU.md) — требования к ИИ, защита от духовной манипуляции, человеческое согласие, технические контроли и 16 приёмочных испытаний.
 - [English version](docs/AURION_CHRISTIAN_AI_CONDUCT_CONSCIENCE_SAFEGUARDS_001.md) · [Deutsche Version](docs/AURION_CHRISTIAN_AI_CONDUCT_CONSCIENCE_SAFEGUARDS_001_DE.md)
+- [Протокол согласия и полномочий человека и ИИ 001 — русский](docs/AURION_HUMAN_AI_CONSENT_AUTHORITY_PROTOCOL_001_RU.md) — мандаты агентов, уровни действий, подтверждение, отзыв разрешений, передача задач и аудит.
+- [English version](docs/AURION_HUMAN_AI_CONSENT_AUTHORITY_PROTOCOL_001.md) · [Deutsche Version](docs/AURION_HUMAN_AI_CONSENT_AUTHORITY_PROTOCOL_001_DE.md)
 - [Человеческий суверенитет и недопущение господства ИИ 001](docs/HUMAN_SOVEREIGNTY_001.md)
 - [Управление и принятие решений](docs/GOVERNANCE.md)
 - [Безопасность и ответственное исследование](docs/SAFETY.md)

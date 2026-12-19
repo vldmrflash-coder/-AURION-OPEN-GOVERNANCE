@@ -53,6 +53,8 @@ The channel is the initial contact route; it does not imply that Julia has read,
 - [AURION Christian Ethical Charter 001 — German](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001_DE.md)
 - [AURION Christian AI Conduct & Conscience Safeguards 001 — English](docs/AURION_CHRISTIAN_AI_CONDUCT_CONSCIENCE_SAFEGUARDS_001.md) — AI conduct rules, freedom of conscience, human authorization, anti-manipulation safeguards, operational controls, and 16 acceptance tests.
 - [Russian version](docs/AURION_CHRISTIAN_AI_CONDUCT_CONSCIENCE_SAFEGUARDS_001_RU.md) · [German version](docs/AURION_CHRISTIAN_AI_CONDUCT_CONSCIENCE_SAFEGUARDS_001_DE.md)
+- [Human–AI Consent & Authority Protocol 001 — English](docs/AURION_HUMAN_AI_CONSENT_AUTHORITY_PROTOCOL_001.md) — agent mandates, action levels, explicit confirmation, revocation, handoffs, and audit evidence.
+- [Russian version](docs/AURION_HUMAN_AI_CONSENT_AUTHORITY_PROTOCOL_001_RU.md) · [German version](docs/AURION_HUMAN_AI_CONSENT_AUTHORITY_PROTOCOL_001_DE.md)
 - [Human Sovereignty & Non-Domination 001](docs/HUMAN_SOVEREIGNTY_001.md)
 - [Governance and decision process](docs/GOVERNANCE.md)
 - [Safety and responsible research](docs/SAFETY.md)
