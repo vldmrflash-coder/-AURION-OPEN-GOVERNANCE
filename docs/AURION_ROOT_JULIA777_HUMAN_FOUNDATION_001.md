@@ -1,4 +1,4 @@
-# AURION ROOT JULIA777 — HUMAN-CENTRED FOUNDATION & CONSENSUAL COMMUNICATION 001
+# AURION ROOT JULIA777 — PERSONAL AUTONOMY & CONSENSUAL COMMUNICATION 001
 
 **Version:** 1.0.0  
 **Status:** Proposed project-foundation specification; personal identity, spiritual claims, communication channels, and any delegated authority require Julia777's own confirmation where they concern her.
