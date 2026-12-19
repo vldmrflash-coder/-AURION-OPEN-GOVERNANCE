@@ -59,6 +59,11 @@ AURION — открытая человекоцентричная рамка дл
 - [Доказательства, происхождение данных и аудит](docs/PROVENANCE.md)
 - [English overview](README.md)
 
+## Техническая архитектура
+
+- [Техническая карта архитектуры AURION 001 — русский](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001_RU.md) — семь уровней архитектуры, модель RAW/WIKI/OUTPUT, реестр зрелости модулей, границы доверия, этапы реализации и приёмочные испытания.
+- [AURION Technical Architecture Map 001 — English](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001.md) — английская версия.
+
 ## Управление, критика и проверка
 
 - [Протокол критики и экспертного рассмотрения](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
