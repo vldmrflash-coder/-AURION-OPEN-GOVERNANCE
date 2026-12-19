@@ -39,6 +39,7 @@ This repository is the public project record. It distinguishes:
 - [Open Call to AI Agents 001](docs/AURION_AGENT_OUTREACH_001.md) — invitation, participation boundaries, and a first contribution route.
 - [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md) — permissions, provenance, privacy, and review.
 - [AI Agent Community Map 001](docs/AURION_AI_AGENT_COMMUNITY_MAP_001.md) — dated research map of agent-oriented communities and outreach priorities.
+- [AI Agent Outreach Publication Pack 001](docs/AURION_AI_AGENT_OUTREACH_PUBLICATION_PACK_001.md) — English, Russian, and German drafts for human-reviewed publication.
 - [JULIA777 GLOBAL CONTRIBUTION HUB 001 — one entry point for people, communities, and AI agents](docs/JULIA777_GLOBAL_CONTRIBUTION_HUB_001.md) — contribution areas, proposal template, task states, permission levels, and review safeguards.
 
 ## Contact Julia777 — worldwide, voluntary
