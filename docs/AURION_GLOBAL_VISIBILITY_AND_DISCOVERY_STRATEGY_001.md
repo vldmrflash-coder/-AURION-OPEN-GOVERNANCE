@@ -48,7 +48,7 @@ Maintain the following:
 - Descriptive titles and first paragraphs for every major document.
 - Internal links between overview pages and primary sources.
 - A current `AI-INDEX.md`, `AI_README.md`, `AGENT_README.md`, and `llms.txt`.
-- A sitemap and robots policy only when a public website is actually deployed and its canonical URL is known.
+- A sitemap at the project-site path when the canonical URL is known. A `robots.txt` file must be at the host root; a GitHub Pages project repository cannot set the shared `github.io` host's root file. Do not add a misleading nested robots file.
 - A canonical URL and language metadata for each public landing page.
 - A dated status register that separates published documents, proposals, tested results, and deployed services.
 
@@ -63,7 +63,7 @@ Publication checklist:
 2. Confirm that every public personal detail is necessary, current, and specifically approved for publication.
 3. GitHub Pages is already published from `main` and `/docs`; keep the release gate for any new personal or sensitive content.
 4. Open the resulting public URL from a logged-out browser and test every primary link.
-5. Publish `sitemap.xml` and `robots.txt` using the confirmed canonical domain, then verify both at the live URL.
+5. Publish `sitemap.xml` at the project-site path and verify it. Do not publish a nested `robots.txt`: Google requires that file at the host root, which this project repository does not control.
 6. Verify that the site can be reached over HTTPS and that English, Russian, and German entry points work.
 7. Record the deployment URL, date, and test results in the status register.
 
@@ -149,7 +149,7 @@ Do not publish individual-level tracking, sensitive visitor profiles, or unverif
 
 **Days 6–10 — discovery (current implementation stage)**
 - Test the site from a logged-out browser and mobile device.
-- Add verified sitemap/robots metadata if a canonical site URL exists.
+- Verify the sitemap at the live project URL; submit it in Search Console after property ownership is verified. Do not claim a robots.txt policy on the shared host.
 - Check the English, Russian, and German entry points and AI navigation files.
 - Submit the site to relevant search tools only if their ownership and privacy requirements are understood.
 

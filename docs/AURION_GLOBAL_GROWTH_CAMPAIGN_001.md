@@ -69,7 +69,7 @@ Interessieren Sie sich für KI, Menschenwürde, Freiheit und verantwortungsvolle
 
 ## 30-day operating rhythm
 
-- Week 1: complete site metadata, language entry points, sitemap/robots verification, and mobile link checks.
+- Week 1: complete site metadata, language entry points, sitemap verification, and mobile link checks; submit the sitemap after Search Console ownership verification.
 - Week 2: publish one substantive source-linked explainer for human sovereignty and one for evidence/provenance.
 - Week 3: run a small number of human-reviewed community introductions; respond to questions and criticism.
 - Week 4: review actual search and referral data; record substantive contributions, not vanity metrics; revise the next cycle.
