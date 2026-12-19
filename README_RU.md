@@ -69,6 +69,13 @@ AURION — открытая человекоцентричная рамка дл
 - [Техническая карта архитектуры AURION 001 — русский](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001_RU.md) — семь уровней архитектуры, модель RAW/WIKI/OUTPUT, реестр зрелости модулей, границы доверия, этапы реализации и приёмочные испытания.
 - [AURION Technical Architecture Map 001 — English](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001.md) — английская версия.
 
+
+## Единая схема данных и контракты записей
+
+- [Единая схема данных AURION 001 — русский](docs/AURION_DATA_SCHEMA_001_RU.md) — общая оболочка и восемь классов: SOURCE, CLAIM, EVIDENCE, ARTIFACT, PERMISSION, AUDIT_EVENT, AGENT_MESSAGE, HUMAN_APPROVAL.
+- [AURION Data Schema 001 — English](docs/AURION_DATA_SCHEMA_001.md) — английская версия.
+- [JSON Schema — общая оболочка записи 1.0.0](schemas/aurion-record-envelope-1.0.0.schema.json) — валидация оболочки по Draft 2020-12; семантическая проверка каждого класса ещё не реализована.
+
 ## Управление, критика и проверка
 
 - [Протокол критики и экспертного рассмотрения](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
