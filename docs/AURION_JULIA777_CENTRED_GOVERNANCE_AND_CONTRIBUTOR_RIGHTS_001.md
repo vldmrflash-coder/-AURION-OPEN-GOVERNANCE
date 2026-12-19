@@ -2,7 +2,7 @@
 
 **Version:** 1.0.0  
 **Status:** Governance specification proposal; not a contract, legal opinion, or proof of Julia777's personal approval  
-**Related:** ROOT JULIA777 — HUMAN-CENTRED FOUNDATION 001; CONTRIBUTOR RIGHTS & COPYRIGHT 001; PERSONAL DATA & CONSENT 001
+**Related:** ROOT JULIA777 — PERSONAL AUTONOMY & CONSENSUAL COMMUNICATION 001; CONTRIBUTOR RIGHTS & COPYRIGHT 001; PERSONAL DATA & CONSENT 001
 
 ## 1. Foundational position
 
@@ -69,7 +69,7 @@ Each permission must have a defined purpose, scope, recipient, duration where re
 
 ## 6. Project coordination and decision rights
 
-AURION coordination uses distributed, limited roles; Julia777 is not appointed as a centre of governance. Responsibilities remain separate:
+AURION coordination uses distributed, limited roles; Julia777 is not assigned a governance position. Responsibilities remain separate:
 - **Origin and public identity:** attributed to Julia777 only to the extent supported by her confirmed statements and the project's documented history.
 - **Personal decisions:** Julia decides for herself whether to participate, communicate, approve use of her identity, or delegate a task.
 - **Contributor decisions:** each contributor controls their own work and decides whether to participate or license it.
