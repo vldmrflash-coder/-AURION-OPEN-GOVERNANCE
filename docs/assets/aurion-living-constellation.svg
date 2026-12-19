@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+<title id="title">AURION — The Living Constellation</title>
+<desc id="desc">An original cinematic panorama joining a deep-space nebula, a luminous planetary horizon, a river through an ancient mountain valley, and a delicate network of connected points. No people or symbols are presented as objects of worship.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#020713"/><stop offset=".48" stop-color="#0a2141"/><stop offset=".78" stop-color="#29486a"/><stop offset="1" stop-color="#d09b69"/></linearGradient>
+ <radialGradient id="nebula"><stop stop-color="#fff1c8" stop-opacity=".95"/><stop offset=".12" stop-color="#d6a5e8" stop-opacity=".55"/><stop offset=".4" stop-color="#368fca" stop-opacity=".28"/><stop offset="1" stop-color="#10234c" stop-opacity="0"/></radialGradient>
+ <radialGradient id="world"><stop stop-color="#6fd9f1" stop-opacity=".8"/><stop offset=".4" stop-color="#1b5b8d" stop-opacity=".55"/><stop offset="1" stop-color="#07142b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#b8a17f"/><stop offset=".18" stop-color="#536779"/><stop offset=".55" stop-color="#1b3544"/><stop offset="1" stop-color="#081a25"/></linearGradient>
+ <linearGradient id="river" x2="0" y2="1"><stop stop-color="#fff0bd"/><stop offset=".22" stop-color="#7edcf0"/><stop offset=".6" stop-color="#287caa"/><stop offset="1" stop-color="#102b48"/></linearGradient>
+ <linearGradient id="goldline"><stop stop-color="#e7bc77" stop-opacity="0"/><stop offset=".48" stop-color="#ffe4a8"/><stop offset="1" stop-color="#86e4f2" stop-opacity="0"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="34"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="stars" width="173" height="139" patternUnits="userSpaceOnUse"><circle cx="13" cy="21" r="1.5" fill="#fff"/><circle cx="78" cy="88" r="1" fill="#a8dfff"/><circle cx="151" cy="43" r="1.4" fill="#fff"/><circle cx="119" cy="126" r=".8" fill="#fff"/><path d="M47 8v8m-4-4h8" stroke="#dff7ff" stroke-width=".8" opacity=".8"/></pattern>
+</defs>
+<rect width="1600" height="760" fill="url(#sky)"/>
+<rect width="1600" height="520" fill="url(#stars)" opacity=".8"/>
+<g filter="url(#soft)" opacity=".72"><ellipse cx="1160" cy="250" rx="480" ry="230" fill="url(#nebula)"/><ellipse cx="470" cy="210" rx="360" ry="180" fill="#174c82" opacity=".48"/><ellipse cx="900" cy="360" rx="620" ry="130" fill="#a56c91" opacity=".16"/></g>
+<circle cx="1170" cy="275" r="255" fill="url(#world)"/>
+<circle cx="1170" cy="275" r="192" fill="none" stroke="#a9eaff" stroke-width="2" opacity=".42"/>
+<path d="M975 265a195 195 0 0 1 382-25" fill="none" stroke="#d4f5ff" stroke-width="4" opacity=".78" filter="url(#glow)"/>
+<path d="M1010 355a195 195 0 0 0 316 5" fill="none" stroke="#e9c58e" stroke-width="2" opacity=".62"/>
+<g fill="none" stroke="#83e6ef" stroke-width="1.5" opacity=".44">
+ <path d="M170 220L335 130 490 230 665 145 830 240 1010 150 1170 275 1370 165"/>
+ <path d="M335 130L365 65 490 230 665 145 715 62 830 240 1010 150 1070 72 1170 275"/>
+ <path d="M170 220L245 350 490 230 590 365 830 240 915 385 1170 275 1350 380"/>
+</g>
+<g fill="#eafaff" stroke="#79d9ee" stroke-width="2" filter="url(#glow)">
+ <circle cx="170" cy="220" r="5"/><circle cx="335" cy="130" r="5"/><circle cx="490" cy="230" r="6"/><circle cx="665" cy="145" r="5"/><circle cx="830" cy="240" r="6"/><circle cx="1010" cy="150" r="5"/><circle cx="1170" cy="275" r="7"/><circle cx="1370" cy="165" r="5"/><circle cx="245" cy="350" r="4"/><circle cx="590" cy="365" r="4"/><circle cx="915" cy="385" r="4"/><circle cx="1350" cy="380" r="4"/>
+</g>
+<path d="M0 520L120 430 220 472 360 350 470 455 600 325 730 460 850 365 980 475 1100 355 1220 465 1370 350 1490 440 1600 380V760H0Z" fill="#142b3c"/>
+<path d="M0 565L160 470 280 520 420 400 555 520 700 390 820 525 970 420 1110 530 1260 410 1400 515 1530 430 1600 475V760H0Z" fill="url(#ridge)"/>
+<path d="M360 400l60 0-30-55zM640 405l60 0-30-65zM910 435l60 0-30-58zM1210 425l55 0-28-60z" fill="#d9e5e5" opacity=".52"/>
+<path d="M0 610Q210 540 390 610T760 590Q900 555 1030 610T1330 590Q1480 555 1600 590V760H0Z" fill="#102c31"/>
+<path d="M760 760Q690 695 760 652Q835 620 780 575Q745 540 820 510Q910 470 865 430" fill="none" stroke="#0a1725" stroke-width="76" opacity=".65"/>
+<path d="M760 760Q690 695 760 652Q835 620 780 575Q745 540 820 510Q910 470 865 430" fill="none" stroke="url(#river)" stroke-width="22" opacity=".94" filter="url(#glow)"/>
+<path d="M0 690Q240 650 440 700T840 690T1200 700T1600 680" fill="none" stroke="#e8c68b" stroke-width="2" opacity=".52"/>
+<g fill="none" stroke="url(#goldline)" stroke-width="2" opacity=".8"><path d="M120 570Q400 520 650 585T1160 560T1530 570"/><path d="M80 615Q340 575 570 630T1080 610T1510 620"/></g>
+<g fill="#f3d9a8" opacity=".9"><circle cx="160" cy="592" r="2"/><circle cx="310" cy="570" r="2"/><circle cx="500" cy="625" r="2"/><circle cx="1100" cy="615" r="2"/><circle cx="1410" cy="580" r="2"/></g>
+<path d="M0 0H1600V760H0Z" fill="none" stroke="#9bdcf0" stroke-opacity=".13" stroke-width="2"/>
+</svg>
