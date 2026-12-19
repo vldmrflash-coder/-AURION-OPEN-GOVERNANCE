@@ -46,7 +46,8 @@ Always check the live pull-request state and the files on `main` before relying 
 - Bilingual landing-page source: published at `docs/index.html`.
 - GitHub Pages: published; public URL and successful deployment recorded above.
 - Search-engine indexing, search impressions, AI ingestion, and audience reach: NOT VERIFIED.
-- `robots.txt` and `sitemap.xml`: added in PR #81; verify their live availability after deployment.
+- `sitemap.xml`: added in PR #81; verify its live availability and submit it through Search Console after ownership verification.
+- `robots.txt`: not provided. GitHub Pages project sites share the `github.io` host and this repository cannot place a robots file at that host's root; a nested file would not control crawling for the project path.
 - English/Russian landing page: published; German entry page is included in PR #81 and awaits deployment.
 - GitHub Discussions: disabled in the snapshot.
 
