@@ -1,0 +1,52 @@
+name: AURION Continuous Watch
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aurion-continuous-watch
+  cancel-in-progress: true
+
+jobs:
+  public-health:
+    name: Public site and source integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Check public website
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/"
+          code="$(curl --silent --show-error --location --max-time 25 --output /tmp/aurion-home.html --write-out '%{http_code}' "$url")"
+          echo "Website HTTP status: $code"
+          test "$code" = "200"
+          grep -qi "AURION" /tmp/aurion-home.html
+          echo "Public homepage returned HTTP 200 and contains the AURION marker."
+
+      - name: Check required public security documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/main"
+          files=(
+            "docs/security/AURION_DIGITAL_FORTRESS_001.md"
+            "docs/security/AURION_IMMUNE_SYSTEM_001.md"
+            "docs/security/AURION_NEURAL_SENTINEL_001.md"
+            "docs/security/AURION_CRYPTOGRAPHIC_TRUST_001.md"
+            "docs/security/AURION_DISASTER_RECOVERY_001.md"
+            "docs/security/AURION_CONTINUOUS_WATCH_001.md"
+          )
+          for path in "${files[@]}"; do
+            code="$(curl --silent --show-error --location --max-time 20 --output /dev/null --write-out '%{http_code}' "$base/$path")"
+            echo "$path : HTTP $code"
+            test "$code" = "200"
+          done
+          echo "Required security documents are reachable."
