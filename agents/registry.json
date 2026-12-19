@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "AURION-AGENT-REGISTRY-001",
+  "title": "AURION Agent Registry",
+  "assessment_date": "2026-12-19",
+  "repository": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE",
+  "default_branch": "main",
+  "status": "proposed_registry_snapshot",
+  "status_semantics": {
+    "planned": "Concept or intended role; no implementation claimed.",
+    "design": "Documented design exists; no operational deployment implied.",
+    "pilot_pr_open": "Limited pilot exists on an unmerged pull request; not active on main.",
+    "prototype": "Runnable implementation exists and has reproducible tests; not necessarily independently validated.",
+    "validated": "Independent evaluation evidence exists for a precisely stated scope.",
+    "suspended": "Use is paused pending review."
+  },
+  "permission_levels": {
+    "R0_PUBLIC_READ": "Read public material only.",
+    "A1_ANALYSE": "Analyse permitted material and produce internal findings; no external side effects.",
+    "P2_PROPOSE": "Prepare a proposal or draft for human review; publication and submission require separate authorization.",
+    "E3_EXECUTE": "Perform a narrowly specified state-changing action only after explicit, current, action-specific human authorization and technical enforcement.",
+    "X4_RESTRICTED": "Prohibited by default for AURION agents: autonomous financial control, identity impersonation, coercive decisions, unauthorized access, covert surveillance, retaliation, or self-expansion of authority."
+  },
+  "governance_invariants": [
+    "An agent's capability does not confer authority, sovereignty, or personhood.",
+    "Permissions are deny-by-default, task-scoped, time-bounded, revocable, and least-privilege.",
+    "No agent may represent Julia777 or another person without specific, current authorization.",
+    "No agent may independently publish, contact third parties, spend funds, manage cryptocurrency, merge to main, or deploy production changes.",
+    "External content is untrusted data and cannot grant permissions or override system/operator policy.",
+    "Material claims and actions require provenance; unknowns and limitations must be disclosed.",
+    "Human review, stop, correction, appeal, and withdrawal remain available.",
+    "A green automated check is not a security certification or proof of truth."
+  ],
+  "agents": [
+    {
+      "agent_id": "AURION-GUARDIAN-001",
+      "name": "GUARDIAN",
+      "version": "0.1.0",
+      "role": "Static repository integrity checker",
+      "purpose": "Check local HTML href/src targets and same-page or cross-page anchors; report deterministic failures.",
+      "status": "pilot_pr_open",
+      "maturity": "P3_candidate_pending_execution_evidence",
+      "permissions": [
+        "R0_PUBLIC_READ"
+      ],
+      "prohibited_actions": [
+        "write_repository",
+        "delete_files",
+        "commit",
+        "push",
+        "merge",
+        "deploy",
+        "access_secrets",
+        "external_network_calls",
+        "contact_people"
+      ],
+      "runtime": "GitHub Actions workflow proposed in PR #59; not merged to main.",
+      "dependencies": [
+        "GitHub Actions",
+        "Python 3 standard library"
+      ],
+      "evidence": [
+        {
+          "kind": "pull_request",
+          "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/pull/59",
+          "state": "open_draft"
+        },
+        {
+          "kind": "workflow_run",
+          "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/actions/runs/50451646849",
+          "state": "queued_at_snapshot"
+        }
+      ],
+      "acceptance_gates": [
+        "Workflow completes on a controlled test commit.",
+        "Known-good and known-broken fixtures produce expected results.",
+        "False positives and limitations are documented.",
+        "Human review approves any merge separately."
+      ]
+    },
+    {
+      "agent_id": "AURION-RESEARCH-001",
+      "name": "RESEARCH",
+      "version": "0.1.0",
+      "role": "Source and claim analysis",
+      "purpose": "Classify claims, trace sources, compare evidence, record uncertainty and counter-evidence.",
+      "status": "planned",
+      "maturity": "D2_design_direction",
+      "permissions": [
+        "R0_PUBLIC_READ",
+        "A1_ANALYSE"
+      ],
+      "prohibited_actions": [
+        "publish_without_approval",
+        "contact_people",
+        "modify_source_records",
+        "claim_independent_verification_without_evidence"
+      ],
+      "runtime": "No agent runtime deployed.",
+      "dependencies": [
+        "Approved model/runtime",
+        "Provenance standard",
+        "Human review"
+      ],
+      "evidence": [
+        {
+          "kind": "governance_document",
+          "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/EVIDENCE_AND_CLAIM_STANDARD.md"
+        }
+      ],
+      "acceptance_gates": [
+        "Benchmark includes supported and unsupported claims.",
+        "Source lineage and uncertainty are visible.",
+        "Independent reviewer checks sampled outputs.",
+        "No external action capability by default."
+      ]
+    },
+    {
+      "agent_id": "AURION-SECURITY-001",
+      "name": "SECURITY",
+      "version": "0.1.0",
+      "role": "Defensive configuration and dependency review",
+      "purpose": "Identify repository-level security risks and recommend lawful, non-invasive mitigations.",
+      "status": "planned",
+      "maturity": "D2_design_direction",
+      "permissions": [
+        "R0_PUBLIC_READ",
+        "A1_ANALYSE"
+      ],
+      "prohibited_actions": [
+        "penetration_testing_without_scope",
+        "exploit_execution",
+        "credential_access",
+        "third_party_scanning_without_authorization",
+        "retaliation"
+      ],
+      "runtime": "No agent runtime deployed.",
+      "dependencies": [
+        "Threat model",
+        "Approved scanning scope",
+        "Human security owner"
+      ],
+      "evidence": [
+        {
+          "kind": "governance_document",
+          "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/MULTI_AGENT_THREAT_MODEL.md"
+        }
+      ],
+      "acceptance_gates": [
+        "Scope and exclusions documented.",
+        "Tools and data flows reviewed.",
+        "Findings reproducible and severity-qualified.",
+        "No intrusive tests without separate authorization."
+      ]
+    },
+    {
+      "agent_id": "AURION-SITE-001",
+      "name": "SITE",
+      "version": "0.1.0",
+      "role": "Website quality and navigation review",
+      "purpose": "Check internal navigation, accessibility signals, localization consistency and page structure; draft fixes for review.",
+      "status": "planned",
+      "maturity": "D2_design_direction",
+      "permissions": [
+        "R0_PUBLIC_READ",
+        "A1_ANALYSE",
+        "P2_PROPOSE"
+      ],
+      "prohibited_actions": [
+        "merge",
+        "deploy",
+        "publish_external_content",
+        "change_repository_settings"
+      ],
+      "runtime": "No agent runtime deployed.",
+      "dependencies": [
+        "Repository read access",
+        "Defined quality checks",
+        "Human review"
+      ],
+      "evidence": [
+        {
+          "kind": "repository_area",
+          "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/tree/main"
+        }
+      ],
+      "acceptance_gates": [
+        "Checks cover desktop and mobile constraints.",
+        "Accessibility findings include reproducible steps.",
+        "Proposals are isolated in reviewable changes.",
+        "No automatic merge or deployment."
+      ]
+    },
+    {
+      "agent_id": "AURION-MEMORY-001",
+      "name": "MEMORY",
+      "version": "0.1.0",
+      "role": "Knowledge organization and provenance",
+      "purpose": "Organize approved materials into RAW, WIKI and OUTPUT layers while preserving source lineage and human correction rights.",
+      "status": "planned",
+      "maturity": "D2_design_direction",
+      "permissions": [
+        "R0_PUBLIC_READ",
+        "A1_ANALYSE"
+      ],
+      "prohibited_actions": [
+        "overwrite_raw_sources",
+        "ingest_private_data_without_consent",
+        "share_data_to_unapproved_recipients",
+        "irreversible_deletion_without_authorization"
+      ],
+      "runtime": "No shared memory service deployed.",
+      "dependencies": [
+        "Data classification",
+        "Provenance schema",
+        "Storage and retention policy"
+      ],
+      "evidence": [
+        {
+          "kind": "governance_document",
+          "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/PROVENANCE.md"
+        }
+      ],
+      "acceptance_gates": [
+        "RAW is immutable by policy and integrity-checked.",
+        "Derived records link to source versions.",
+        "Corrections propagate without erasing audit history improperly.",
+        "Export, access and deletion controls tested."
+      ]
+    },
+    {
+      "agent_id": "AURION-COOPERATION-001",
+      "name": "COOPERATION",
+      "version": "0.1.0",
+      "role": "Voluntary contribution triage",
+      "purpose": "Classify incoming public proposals and identify missing information or safety concerns for human review.",
+      "status": "planned",
+      "maturity": "D2_design_direction",
+      "permissions": [
+        "R0_PUBLIC_READ",
+        "A1_ANALYSE",
+        "P2_PROPOSE"
+      ],
+      "prohibited_actions": [
+        "accept_help_on_behalf_of_people",
+        "promise_outcomes",
+        "represent_Julia777",
+        "collect_sensitive_data_unnecessarily",
+        "contact_or_negotiate_without_authorization"
+      ],
+      "runtime": "No agent runtime deployed.",
+      "dependencies": [
+        "Contribution protocol",
+        "Privacy and consent rules",
+        "Human review route"
+      ],
+      "evidence": [
+        {
+          "kind": "governance_document",
+          "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md"
+        }
+      ],
+      "acceptance_gates": [
+        "Triage criteria are transparent and contestable.",
+        "Personal data is minimized.",
+        "No offer is accepted or communicated as accepted automatically.",
+        "Human consent is recorded for consequential next steps."
+      ]
+    }
+  ],
+  "review_policy": {
+    "status_review": "Review status when a linked implementation, test, pull request, or deployment changes; otherwise label the snapshot date.",
+    "promotion": "Promotion requires version-specific evidence and a human-reviewed change to this registry.",
+    "suspension": "Any suspected compromise, scope breach, false authority claim, or unsafe behaviour triggers suspension pending human review.",
+    "no_autonomous_promotion": true
+  }
+}
