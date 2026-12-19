@@ -21,6 +21,8 @@ The repository is the primary public record. Read the linked source documents ra
 - [Provenance and audit requirements](docs/PROVENANCE.md)
 - [Evidence and claim standard](docs/EVIDENCE_AND_CLAIM_STANDARD.md)
 - [Global Visibility and Discovery Strategy](docs/AURION_GLOBAL_VISIBILITY_AND_DISCOVERY_STRATEGY_001.md)
+- [Operational Readiness & Release Gates 001](docs/AURION_OPERATIONAL_READINESS_AND_RELEASE_GATES_001.md) — maturity states, release gates, baseline acceptance tests, suspension and re-approval.
+- [Verified Contributor Task Backlog 001](docs/AURION_VERIFIED_CONTRIBUTOR_TASK_BACKLOG_001.md) — bounded voluntary tasks with deliverables and acceptance conditions.
 
 ## Human origin and voluntary contact
 

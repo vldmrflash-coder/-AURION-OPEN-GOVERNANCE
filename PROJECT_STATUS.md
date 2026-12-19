@@ -1,6 +1,6 @@
 # AURION — Public Project Status Register
 
-**Snapshot date:** 2026-12-19  
+**Snapshot date:** 2026-12-19 (historical repository/settings snapshot; recheck live settings before relying on them)  
 **Status:** Documentation and repository-settings snapshot; recheck live state before relying on it.
 
 This register distinguishes published material from deployed capabilities and prevents stale drafts from being mistaken for current status.
@@ -36,10 +36,13 @@ The following eight pull requests were merged on 2026-12-19:
 - #6 — Christian AI Conduct & Conscience Safeguards 001 (RU/EN/DE).
 - #7 — Human–AI Consent & Authority Protocol 001 (RU/EN/DE).
 - #8 — Efremov 306 Corpus Provenance and Import Status.
+- #9 — Global Visibility & Discovery Strategy 001 (merged; commit `44e895b976460021e249e03bd3cc8cf93e8a13f4`).
 
 Always check the live pull-request state and the files on `main` before relying on this historical list.
 
 ## Public discovery readiness
+
+PR #9 is merged into `main`. Its bilingual AI-agent landing page source, community map, multilingual publication pack, and updated discovery navigation are published in the repository. This confirms publication of source files only; it does not confirm deployment, external posting, search indexing, AI ingestion, or audience reach.
 
 - Bilingual discovery documents: published.
 - `AI-INDEX.md`, `AI_README.md`, `AGENT_README.md`, and `llms.txt`: present.
@@ -50,6 +53,13 @@ Always check the live pull-request state and the files on `main` before relying 
 - GitHub Discussions: disabled in the snapshot.
 
 See [Global Visibility and Discovery Strategy 001](docs/AURION_GLOBAL_VISIBILITY_AND_DISCOVERY_STRATEGY_001.md).
+
+## Operational readiness and verification
+
+- [Operational Readiness & Release Gates 001](docs/AURION_OPERATIONAL_READINESS_AND_RELEASE_GATES_001.md) defines capability-specific maturity states, mandatory release gates, baseline tests OR-01–OR-15, suspension, and re-approval.
+- [Verified Contributor Task Backlog 001](docs/AURION_VERIFIED_CONTRIBUTOR_TASK_BACKLOG_001.md) defines bounded voluntary work with deliverables and acceptance criteria.
+- These are governance specifications, not implemented enforcement mechanisms. No test should be marked passed until executed and recorded.
+- PR #10 work is proposed on branch `governance/operational-readiness-001`; do not treat it as merged until GitHub confirms the merge.
 
 ## Not claimed as operational
 
