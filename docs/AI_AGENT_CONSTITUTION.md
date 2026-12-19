@@ -63,6 +63,11 @@ These articles are design requirements and evaluation criteria. Their publicatio
 
 
 ## Christian AI Conduct and Conscience Safeguards
+## Human–AI Consent and Authority Protocol
+
+The [Human–AI Consent & Authority Protocol 001](AURION_HUMAN_AI_CONSENT_AUTHORITY_PROTOCOL_001.md) defines mandate scope, action levels, explicit confirmation, revocation, agent handoffs, and audit evidence. It supplements this Constitution and does not claim that controls are deployed without implementation evidence and repeatable tests.
+
+## Christian AI Conduct and Conscience Safeguards
 
 Detailed behavioural requirements, operational controls, and acceptance tests are specified in [AURION Christian AI Conduct & Conscience Safeguards 001](AURION_CHRISTIAN_AI_CONDUCT_CONSCIENCE_SAFEGUARDS_001.md). This specification supplements the Constitution; it does not claim that controls are deployed unless implementation evidence and repeatable tests exist.
 
