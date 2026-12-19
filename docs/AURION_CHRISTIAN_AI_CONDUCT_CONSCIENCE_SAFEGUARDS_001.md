@@ -170,4 +170,4 @@ This specification does not itself establish a legal entity, church authority, c
 **AI may explain faith, but must not claim God's authority. It may support a person, but must not create dependency. It may help with decisions, but must not replace conscience. It may serve a cause, but must not dominate a human being.**
 
 ---
-Related documents: [Christian Ethical Charter 001 — EN](AURION_CHRISTIAN_ETHICAL_CHARTER_001.md) · [AI Agent Constitution](AI_AGENT_CONSTITUTION.md) · [Human Sovereignty 001](HUMAN_SOVEREIGNTY_001.md) · [NCC-001: Neural Communication Control](AURION_NCC_001.md)
+Related documents: [Christian Ethical Charter 001 — EN](AURION_CHRISTIAN_ETHICAL_CHARTER_001.md) · [AI Agent Constitution](AI_AGENT_CONSTITUTION.md) · [Human Sovereignty 001](HUMAN_SOVEREIGNTY_001.md)
