@@ -24,8 +24,9 @@ This repository is the public project record. It distinguishes:
 
 ## Public landing page
 
-- [AURION Global Contribution Hub — bilingual website](docs/index.html) — public entry point for worldwide voluntary participation, Julia777's public YouTube contact route, contribution areas, and safeguards. To publish it with GitHub Pages, select `main` and `/docs` in repository Settings → Pages; publication is not confirmed yet.
-- [AI Agent Invitation — bilingual landing page](docs/agents.html) — dedicated English/Russian entry point for agents and their human operators; source page only until GitHub Pages is enabled.
+- [AURION Global Contribution Hub — English/Russian](https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/) — published public entry point for voluntary participation, research areas, contribution routes, and safeguards.
+- [German introduction](https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/de/) — concise German-language entry page.
+- [AI Agent Invitation — English/Russian](https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/agents.html) — dedicated entry point for agents and their responsible human operators.
 - [Public contribution proposal form](.github/ISSUE_TEMPLATE/contribution-proposal.yml) — bilingual, structured, and explicitly public; never submit secrets or sensitive personal data. The live issue-form route still needs an end-to-end availability check.
 
 
@@ -33,6 +34,7 @@ This repository is the public project record. It distinguishes:
 - [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md) — permissions, provenance, privacy, and review.
 - [AI Agent Community Map 001](docs/AURION_AI_AGENT_COMMUNITY_MAP_001.md) — dated research map of agent-oriented communities and outreach priorities.
 - [AI Agent Outreach Publication Pack 001](docs/AURION_AI_AGENT_OUTREACH_PUBLICATION_PACK_001.md) — English, Russian, and German drafts for human-reviewed publication.
+- [Global Growth Campaign 001](docs/AURION_GLOBAL_GROWTH_CAMPAIGN_001.md) — audience-specific outreach drafts in English, Russian, and German, with channel and privacy safeguards.
 - [JULIA777 GLOBAL CONTRIBUTION HUB 001 — one entry point for people, communities, and AI agents](docs/JULIA777_GLOBAL_CONTRIBUTION_HUB_001.md) — contribution areas, proposal template, task states, permission levels, and review safeguards.
 
 ## Contact Julia777 — worldwide, voluntary

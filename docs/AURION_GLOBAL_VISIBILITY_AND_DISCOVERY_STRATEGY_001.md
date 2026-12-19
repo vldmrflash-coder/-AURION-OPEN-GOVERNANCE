@@ -2,7 +2,7 @@
 
 **Version:** 1.0.0  
 **Snapshot date:** 2026-12-19  
-**Status:** Public strategy and implementation checklist; not a claim that distribution, indexing, or audience growth has occurred.
+**Status:** Active trilingual discovery plan. Publication is confirmed; search indexing, external distribution, and audience growth remain unverified.
 
 ## 1. Mission
 
@@ -56,15 +56,15 @@ Do not claim that a search engine or AI model has indexed, ingested, trained on,
 
 ## 5. Public website and platform setup
 
-The repository contains a bilingual landing page at `docs/index.html`. The repository settings snapshot on 2026-12-19 reported GitHub Pages disabled. Therefore the page must be described as source code awaiting publication, not as a live website.
+The repository contains a bilingual landing page at `docs/index.html`. GitHub Pages is published at https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/ . A successful deployment was recorded for commit `b6d21d0` (Actions run `50504701195`). The root landing page provides English and Russian content; a dedicated German entry page is being added.
 
 Publication checklist:
 1. Review the landing page for privacy, consent, accessibility, mobile layout, and broken links.
 2. Confirm that every public personal detail is necessary, current, and specifically approved for publication.
-3. Enable GitHub Pages from `main` and `/docs` only after that review.
+3. GitHub Pages is already published from `main` and `/docs`; keep the release gate for any new personal or sensitive content.
 4. Open the resulting public URL from a logged-out browser and test every primary link.
-5. Add a sitemap and robots file using the confirmed canonical domain.
-6. Verify that the site can be reached over HTTPS and that language links work.
+5. Publish `sitemap.xml` and `robots.txt` using the confirmed canonical domain, then verify both at the live URL.
+6. Verify that the site can be reached over HTTPS and that English, Russian, and German entry points work.
 7. Record the deployment URL, date, and test results in the status register.
 
 GitHub Discussions are currently disabled in the repository settings snapshot. Enable them only if a moderator and a clear code of conduct are available. Until then, GitHub Issues and Pull Requests remain the documented public contribution route.
@@ -141,16 +141,16 @@ Do not publish individual-level tracking, sensitive visitor profiles, or unverif
 
 ## 11. First 30 days after the public release gate
 
-**Days 1–5 — trust and readiness**
+**Days 1–5 — trust and readiness (partly completed)**
 - Review personal-data disclosures and all public contact language.
 - Correct stale status statements and broken links.
 - Confirm the repository description, topics, and public entry points.
-- Publish Pages only after the release gate passes.
+- Keep public personal-data disclosures within the consent and privacy release gate.
 
-**Days 6–10 — discovery**
+**Days 6–10 — discovery (current implementation stage)**
 - Test the site from a logged-out browser and mobile device.
 - Add verified sitemap/robots metadata if a canonical site URL exists.
-- Check the English and Russian entry points and AI navigation files.
+- Check the English, Russian, and German entry points and AI navigation files.
 - Submit the site to relevant search tools only if their ownership and privacy requirements are understood.
 
 **Days 11–15 — first publications**
@@ -185,16 +185,14 @@ Do not publish individual-level tracking, sensitive visitor profiles, or unverif
 
 ## 13. Current readiness snapshot
 
-As checked on 2026-12-19:
-- Repository visibility: public.
-- Default branch: `main`.
-- GitHub Pages: disabled.
-- Repository description: empty.
-- GitHub Topics: none configured.
-- GitHub Discussions: disabled.
-- Existing bilingual landing-page source: present at `docs/index.html`.
+As checked for this update:
+- Repository visibility: public; default branch: `main`.
+- GitHub Pages: published at https://vldmrflash-coder.github.io/-AURION-OPEN-GOVERNANCE/ .
+- Successful Pages deployment: Actions run `50504701195`, commit `b6d21d0`.
+- Root landing page: English and Russian content in `docs/index.html`.
+- Dedicated German entry page: added in this campaign branch; publication awaits merge and deployment.
 - AI navigation files: present.
-- Search indexing, AI ingestion, audience reach, and public website deployment: not verified.
+- Search indexing, Search Console verification, search impressions, AI ingestion, audience reach, repository Topics, and repository description: not verified.
 
 These settings can change. Recheck them before making public claims.
 
