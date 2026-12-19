@@ -53,6 +53,7 @@ These are specifications and governance documents. Their publication does not me
 - [Efremov research progress](docs/EFREMOV_RESEARCH_PROGRESS.md)
 - [Efremov 306-item corpus structure](docs/EFREMOV_306_CORPUS_STRUCTURE.md)
 - [Machine-readable article catalogue](data/EFREMOV_306_ARTICLE_CATALOG.csv)
+- [Claim analysis and verification standard](docs/EFREMOV_CLAIM_ANALYSIS_STANDARD.md)
 
 Corpus counts, attribution, completeness, and interpretation must be checked against the relevant source records. Do not treat a catalogue entry or an extracted link as independent verification of a claim.
 
