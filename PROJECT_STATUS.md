@@ -1,34 +1,55 @@
 # AURION — Public Project Status Register
 
 **Snapshot date:** 2026-12-19  
-**Status:** Documentation snapshot; verify GitHub for later changes.
+**Status:** Documentation and repository-settings snapshot; recheck live state before relying on it.
 
-This register prevents readers and AI systems from confusing published documents with deployed capabilities.
+This register distinguishes published material from deployed capabilities and prevents stale drafts from being mistaken for current status.
 
 ## Repository
 
 - Public repository: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE
 - Default branch: `main`
-- This register describes the state observed while preparing Discovery Package 001. GitHub may change after this snapshot.
+- Visibility: public
+- GitHub Pages: disabled at the time of this snapshot.
+- GitHub Discussions: disabled at the time of this snapshot.
+- Repository description: not set at the time of this snapshot.
+- GitHub Topics: none configured at the time of this snapshot.
 
 ## Status vocabulary
 
 - **PUBLISHED:** file is present on the stated branch.
-- **PROPOSED:** documented in a branch or pull request but not merged into `main`.
+- **PROPOSED:** documented as a proposal; not necessarily implemented.
 - **DESIGN ONLY:** architecture or process is described; no operational deployment is claimed.
 - **NOT VERIFIED:** available evidence is insufficient to confirm the state.
 - **NOT DEPLOYED:** no live operational system is claimed.
 
-## Confirmed documentation
+## Confirmed documentation on main
 
-The `main` branch contains public governance, provenance, research, contributor-rights, humanitarian-appeal, and AI-agent architecture documents. See `README.md` and `AI-INDEX.md` for the navigation index.
+The `main` branch contains public governance, provenance, research, contributor-rights, humanitarian, and AI-agent architecture documents. See `README.md`, `README_RU.md`, and `AI-INDEX.md`.
 
-## Proposals awaiting review
+The following eight pull requests were merged on 2026-12-19:
+- #1 — GitHub Integrity Baseline 001.
+- #2 — Direct Humanitarian Support Guidance (RU/EN/DE).
+- #3 — AURION Discovery Package 001.
+- #4 — Artel Freedom of Understanding, Dissent and Exit 001.
+- #5 — Christian Ethical Charter 001 (RU/EN/DE).
+- #6 — Christian AI Conduct & Conscience Safeguards 001 (RU/EN/DE).
+- #7 — Human–AI Consent & Authority Protocol 001 (RU/EN/DE).
+- #8 — Efremov 306 Corpus Provenance and Import Status.
 
-- [PR #1 — GitHub Integrity Baseline 001](https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/pull/1): read-only repository integrity baseline in English and Russian. It is a draft pull request and has not been merged into `main`.
-- [PR #2 — Direct Humanitarian Support Guidance](https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/pull/2): guidance in Russian, English, and German, including direct voluntary support boundaries. It is a draft pull request and has not been merged into `main`.
+Always check the live pull-request state and the files on `main` before relying on this historical list.
 
-Always check the live pull-request state before relying on these statements.
+## Public discovery readiness
+
+- Bilingual discovery documents: published.
+- `AI-INDEX.md`, `AI_README.md`, `AGENT_README.md`, and `llms.txt`: present.
+- Bilingual landing-page source: published at `docs/index.html`.
+- GitHub Pages: disabled in the repository settings snapshot; no live website deployment is claimed.
+- Search-engine indexing and AI ingestion: not verified.
+- Repository description and Topics: not configured in the snapshot.
+- GitHub Discussions: disabled in the snapshot.
+
+See [Global Visibility and Discovery Strategy 001](docs/AURION_GLOBAL_VISIBILITY_AND_DISCOVERY_STRATEGY_001.md).
 
 ## Not claimed as operational
 
@@ -37,8 +58,9 @@ The repository does not claim that the following are currently deployed:
 - an autonomous GitHub security monitor;
 - a live multi-agent network connected to Julia777;
 - a payment processor, project treasury, donation wallet, or registered charity;
-- a live public GitHub Pages website, unless separately verified in GitHub Settings and by opening its public URL;
-- a validated quantum communication network or neural interface.
+- a public GitHub Pages website, unless separately enabled and verified at its public URL;
+- a validated quantum communication network or neural interface;
+- a verified international audience, active global membership, or independent institutional endorsement.
 
 ## Licensing and reuse
 
@@ -48,12 +70,17 @@ Public repository visibility does not itself grant an open-source license or wai
 
 Julia777 is identified by the project as its human founding centre. Her public YouTube channel is an initial contact route, not proof of receipt, endorsement, or authorization. No AI or contributor may impersonate her or speak on her behalf without specific, current authorization.
 
+## Privacy and humanitarian publication
+
+Public humanitarian information must be reviewed for necessity, accuracy, current consent, and privacy before promotion. Do not publish precise sleeping locations, daily routes, private contact details, health information, or financial credentials. AURION does not claim charitable status or operate a project fundraising service.
+
 ## How to verify
 
 1. Open the repository and select the stated branch.
 2. Inspect the file path and latest commit.
 3. Open each referenced pull request and verify its current state.
-4. Check actual deployment endpoints rather than assuming a deployment from source files.
-5. Record the date and limitations of each check.
+4. Check repository Settings → Pages and the actual public URL before claiming deployment.
+5. Check search-console or analytics evidence before claiming indexing or audience reach.
+6. Record the date and limitations of each check.
 
 **Principle:** report what can be demonstrated; label everything else as a proposal, hypothesis, or unknown.
