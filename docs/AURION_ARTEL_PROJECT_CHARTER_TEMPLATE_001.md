@@ -150,8 +150,6 @@ No participant may be threatened, humiliated, harassed, blacklisted, or deprived
 - Access revocation and return of project property:
 - Settlement of undisputed obligations and earned compensation:
 - Treatment of disputed amounts and contribution records:
-- Treatment of disputed amounts:
-- Return/revocation of access and property:
 - Archive and retention:
 - Final report:
 - Conditions for renewal:
