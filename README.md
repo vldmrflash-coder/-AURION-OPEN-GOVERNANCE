@@ -43,6 +43,7 @@ The channel is the initial contact route; it does not imply that Julia has read,
 - [AURION Christian Ethical Charter 001 — English](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001.md) — Christian identity, human dignity, unconditional aid, freedom of conscience, truth, accountable authority, Julia777's consent, Artel freedom, and limits on AI.
 - [AURION Christian Ethical Charter 001 — Russian](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001_RU.md)
 - [AURION Christian Ethical Charter 001 — German](docs/AURION_CHRISTIAN_ETHICAL_CHARTER_001_DE.md)
+- [Human Sovereignty & Non-Domination 001](docs/HUMAN_SOVEREIGNTY_001.md)
 - [Governance and decision process](docs/GOVERNANCE.md)
 - [Safety and responsible research](docs/SAFETY.md)
 - [Research roadmap](docs/RESEARCH_ROADMAP.md)
