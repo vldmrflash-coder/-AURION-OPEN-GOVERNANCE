@@ -126,4 +126,4 @@ This Charter connects AURION's declared spiritual identity to inspectable rules 
 **We openly profess AURION's Christian foundation, but do not compel belief. We help a person not in exchange for agreement, but because they are a person. We serve, but do not dominate. We seek truth and do not fear scrutiny. We use AI, but do not surrender human conscience and authority to it.**
 
 ---
-**Related documents:** [Open Manifesto](OPEN_MANIFESTO.md) · [Human Sovereignty & Non-Domination](HUMAN_SOVEREIGNTY_001.md) · [Governance and Change Control](GOVERNANCE.md) · [Safety and Responsible Research](SAFETY.md) · [Voluntary Participation Principle](AURION_VOLUNTARY_PARTICIPATION_001.md) · [Christian Foundation & Open Humanitarian Service](AURION_CHRISTIAN_FOUNDATION_OPEN_HUMANITARIAN_SERVICE_001.md)
+**Related documents:** [Open Manifesto](OPEN_MANIFESTO.md) · [Human Sovereignty & Non-Domination](HUMAN_SOVEREIGNTY_001.md) · [Governance and Change Control](GOVERNANCE.md) · [Safety and Responsible Research](SAFETY.md) · [Voluntary Participation Principle](AURION_VOLUNTARY_PARTICIPATION_001.md)
