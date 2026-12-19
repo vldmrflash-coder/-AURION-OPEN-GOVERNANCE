@@ -74,6 +74,7 @@ The channel is the initial contact route; it does not imply that Julia has read,
 
 
 - [ROOT JULIA777 — Human-Centred Foundation & Consensual Communication 001](docs/AURION_ROOT_JULIA777_HUMAN_FOUNDATION_001.md) — Julia777 as the living human centre of the project, voluntary association, consent-based communication, and limits on representation and adjudication.
+- [JULIA777-CENTRED GOVERNANCE & CONTRIBUTOR RIGHTS 001](docs/AURION_JULIA777_CENTRED_GOVERNANCE_AND_CONTRIBUTOR_RIGHTS_001.md) — Julia777's central founding role alongside the independent rights, authorship, and consent of every contributor.
 
 ## Security and defence architecture
 
