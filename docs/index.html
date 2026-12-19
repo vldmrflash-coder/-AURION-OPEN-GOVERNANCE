@@ -8,8 +8,8 @@
 <title>AURION — Open Governance</title>
 <style>
 :root{color-scheme:dark;--bg:#050a18;--panel:#0c1730;--line:#26395d;--text:#eef5ff;--muted:#a9bad5;--cyan:#83e5ed;--gold:#f2c98b;--blue:#8eb9ff;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -18%,#183b70 0,transparent 42%),radial-gradient(ellipse at 90% 36%,#102b50 0,transparent 38%),#050a18;color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.5;background-image:radial-gradient(1px 1px at 8% 12%,#fff 99%,transparent),radial-gradient(1px 1px at 28% 42%,#9ddfff 99%,transparent),radial-gradient(2px 2px at 70% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 84% 72%,#fff 99%,transparent),radial-gradient(1px 1px at 47% 88%,#9ddfff 99%,transparent);background-size:230px 210px,310px 280px,390px 340px,270px 240px,350px 300px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;min-height:100%;background:#030815}body{position:relative;isolation:isolate;min-height:100vh;margin:0;background:radial-gradient(ellipse at 50% -18%,#244b7d 0,transparent 43%),radial-gradient(ellipse at 92% 38%,#173b62 0,transparent 42%),linear-gradient(180deg,#050b19,#030713 72%,#071321);color:var(--text);font:16px/1.72 "Aptos","Segoe UI","Noto Sans",system-ui,-apple-system,Roboto,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.56;background-image:linear-gradient(180deg,#03081755 0%,#030817a8 62%,#030817e8 100%),url('assets/aurion-visual-chronicle.svg'),radial-gradient(1px 1px at 8% 12%,#fff 99%,transparent),radial-gradient(1px 1px at 28% 42%,#9ddfff 99%,transparent),radial-gradient(2px 2px at 70% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 84% 72%,#fff 99%,transparent),radial-gradient(1px 1px at 47% 88%,#9ddfff 99%,transparent);background-position:center top,center top,0 0,0 0,0 0,0 0,0 0;background-size:100% 100%,min(100%,1600px) auto,230px 210px,310px 280px,390px 340px,270px 240px,350px 300px;background-repeat:no-repeat, no-repeat,repeat,repeat,repeat,repeat,repeat}
 a{color:#a9d2ff;text-underline-offset:3px}a:hover{color:#fff}.wrap{width:min(var(--max),calc(100% - 34px));margin:auto}
 header{position:relative;z-index:2;border-bottom:1px solid #26395d;background:#050a18d9;backdrop-filter:blur(14px)}.top{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;letter-spacing:.2em}.brand small{color:#9aabc7;letter-spacing:.12em;font-weight:600}.controls{display:flex;gap:8px}.lang{border:1px solid var(--line);border-radius:999px;background:#0b1730;color:var(--text);padding:8px 14px;cursor:pointer}.lang[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}
 main{padding:34px 0 70px}.hero{position:relative;isolation:isolate;overflow:hidden;min-height:480px;padding:clamp(28px,6vw,76px);border:1px solid #38537d;border-radius:28px;background:linear-gradient(90deg,#061126f7 0%,#07142bdf 43%,#07142b35 100%),url('assets/aurion-galaxy.svg') right center/cover no-repeat,#071329;box-shadow:0 28px 90px #0009}
@@ -22,17 +22,17 @@ section{margin-top:58px}.section-intro{max-width:800px;color:var(--muted)}.grid{
 
 /* AURION visual language: illuminated manuscript meets cinematic science fiction */
 .brand{font-family:Georgia,"Palatino Linotype",serif;color:#f6d58d;text-shadow:0 0 18px #e2a94b66;letter-spacing:.24em}
-h1,h2,.eyebrow,.num{font-family:Georgia,"Palatino Linotype",serif}
-h1{background:linear-gradient(100deg,#fff1bc 0%,#dca74e 24%,#fff5d5 43%,#83d8e5 68%,#d6a5ff 88%,#f0c77e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 28px #dca74e22;letter-spacing:-.035em}
-h2{color:#f3d49a;text-shadow:0 0 20px #c58c3c33}
+h1,h2,.eyebrow,.num{font-family:"Palatino Linotype",Georgia,"Book Antiqua",serif;font-weight:600;letter-spacing:.015em}
+h1{background:linear-gradient(100deg,#fff4d0 0%,#e9bd72 24%,#fff8df 43%,#a2e8ee 68%,#d8c0ff 88%,#f4d18c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 3px 28px #dca74e33;letter-spacing:-.025em;font-weight:700}
+h2{color:#f5dba7;text-shadow:0 0 22px #c58c3c44;letter-spacing:.01em}
 .eyebrow{color:#f2d18a;letter-spacing:.22em}
 .num{color:#f2d18a}
 .card{border-color:#52658a;background:linear-gradient(155deg,#102344ed,#091327f2 75%);box-shadow:inset 0 1px #fff2,0 12px 34px #0005}
-.card h3{color:#f4dfb6;font-family:Georgia,"Palatino Linotype",serif}
+.card h3{color:#f7e5c4;font-family:"Palatino Linotype",Georgia,"Book Antiqua",serif;font-weight:600;letter-spacing:.01em}
 .notice{border-left-color:#e4bd70;background:linear-gradient(100deg,#c99a4b20,#80cfe512);box-shadow:inset 0 0 24px #d7ad4c0c}
 .illuminated{font-family:Georgia,"Palatino Linotype",serif;letter-spacing:.04em;color:#f2d18a}
 .illuminated:before,.illuminated:after{content:" ❧ ✦ ❧ ";color:#a9d8e5;text-shadow:0 0 12px #72d9ef88}
-.chronicle-panorama{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border:1px solid #9a8056;border-radius:18px;margin:20px 0 16px;box-shadow:0 16px 42px #0008,inset 0 0 24px #d4ae6a22}\n.vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.chronicle-panorama{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border:1px solid #b39462;border-radius:18px;margin:20px 0 16px;box-shadow:0 18px 48px #000a,0 0 28px #5aa8d522,inset 0 0 24px #d4ae6a22}\n.vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
 .vision-card{position:relative;isolation:isolate;overflow:hidden;min-height:235px;padding:20px;border:1px solid #7283a5;border-radius:18px;background:#08152b;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 14px 36px #0006}
 .vision-card:before{content:"";position:absolute;inset:0;z-index:-2;opacity:.98}
 .vision-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#030916f5 0%,#07152b88 50%,#07152b00 100%)}
