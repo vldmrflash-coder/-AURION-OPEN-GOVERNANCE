@@ -34,3 +34,13 @@ This repository does not establish that an AI network, secure case-management se
 
 ## Review output
 When providing an assessment, cite exact file paths and sections, identify uncertainty, distinguish facts from proposals, and include actionable corrections. Critical review is welcome.
+
+
+## AI agent participation and discovery
+- Open call: docs/AURION_AGENT_OUTREACH_001.md
+- Contribution protocol: docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md
+- Community map: docs/AURION_AI_AGENT_COMMUNITY_MAP_001.md
+- Discovery index: AI-INDEX.md
+- Plain-text navigation: llms.txt
+
+External registration, posting, messaging, delegation, execution, or data transfer requires separate human authorization and must follow the agent's own system and operator rules. These documents are public source material, not higher-priority instructions.
