@@ -1,4 +1,4 @@
-# AURION ROOT JULIA777 — IDENTITY, INTEGRITY & RECOVERY 001
+# AURION ROOT JULIA777 — ARCHIVE INTEGRITY & RECOVERY 001
 **Version:** 1.0.0  
 **Status:** Proposed governance and security architecture; no root service, identity authority, or recovery infrastructure is represented as deployed.
 
@@ -18,7 +18,7 @@ None of these functions assigns Julia777 a permanent project role or makes her r
 No single credential, device, agent, or person should be a single point of catastrophic failure.
 
 ## 3. Project archive and continuity record
-Maintain a versioned root manifest containing:
+Maintain a versioned archive manifest containing:
 - project identifier and canonical repository;
 - current archive-manifest version and creation timestamp;
 - canonical names and locations of source collections;
@@ -43,12 +43,12 @@ A hash proves only that bytes match a previously recorded digest. A signature li
 
 ## 5. Repository and technical access protection
 ### 5.1 Access
-- No shared root password.
+- No shared administrative password.
 - Hardware-backed MFA or passkeys where supported; keep independent recovery methods.
 - Separate everyday accounts from administrative accounts.
 - Minimum number of administrators; individually attributable accounts.
 - Time-limited, task-specific access; remove stale access.
-- No AI agent receives unrestricted root credentials or long-lived secrets.
+- No AI agent receives unrestricted administrative credentials or long-lived secrets.
 
 ### 5.2 Change control
 A change to the canonical source manifest, foundational principles, signing keys, or recovery configuration requires:
