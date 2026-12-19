@@ -222,3 +222,12 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [Publication Templates 001 — draft posts for Reddit, LinkedIn, Mastodon, and AI research communities](docs/AURION_PUBLICATION_TEMPLATES_001.md)
 
 - [Global Outreach Map 002 — researched channel suitability and publication safeguards](docs/AURION_GLOBAL_OUTREACH_MAP_002.md)
+
+
+## JULION — human-centred AI companion research
+
+- [JULION Core Architecture 001 — English](docs/JULION_CORE_ARCHITECTURE_001.md)
+- [Архитектура ядра JULION 001 — русский](docs/JULION_CORE_ARCHITECTURE_001_RU.md)
+- [JULION Multilingual Access 001](docs/JULION_MULTILINGUAL_ACCESS_001.md) — English/Russian full specifications and German, Spanish, French public summaries.
+
+JULION is a design-stage human-centred AI companion and learning system. Its core requirements include human agency, scoped consent, privacy, honest AI identity, provenance, non-domination, and explicit authorization for external actions. No deployed JULION agent or service is claimed.
