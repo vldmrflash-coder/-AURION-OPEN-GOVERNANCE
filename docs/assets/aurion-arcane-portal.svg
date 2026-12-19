@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" role="img" aria-labelledby="title desc">
+<title id="title">AURION Arcane Gold Cosmos</title>
+<desc id="desc">A midnight indigo and violet nebula with luminous golden orbital rings, interlocking pentagonal geometry, and distant stars.</desc>
+<defs>
+ <radialGradient id="space"><stop stop-color="#29204f"/><stop offset=".48" stop-color="#11152f"/><stop offset="1" stop-color="#030713"/></radialGradient>
+ <radialGradient id="nebula"><stop stop-color="#9d69c9" stop-opacity=".48"/><stop offset=".42" stop-color="#51458e" stop-opacity=".24"/><stop offset="1" stop-color="#080d24" stop-opacity="0"/></radialGradient>
+ <radialGradient id="goldGlow"><stop stop-color="#ffe9a8" stop-opacity=".9"/><stop offset=".2" stop-color="#d8a84f" stop-opacity=".32"/><stop offset="1" stop-color="#d8a84f" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd" stop-opacity=".15"/><stop offset=".48" stop-color="#e7bd69" stop-opacity=".9"/><stop offset="1" stop-color="#9b6b32" stop-opacity=".35"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="stars" width="173" height="149" patternUnits="userSpaceOnUse"><circle cx="13" cy="21" r="1.2" fill="#fff1ce" opacity=".8"/><circle cx="81" cy="63" r=".8" fill="#a9c8ff" opacity=".8"/><circle cx="142" cy="119" r="1" fill="#f3d28e" opacity=".65"/><circle cx="44" cy="132" r=".6" fill="#fff" opacity=".6"/></pattern>
+</defs>
+<rect width="1800" height="1200" fill="url(#space)"/>
+<ellipse cx="1280" cy="380" rx="720" ry="540" fill="url(#nebula)"/>
+<ellipse cx="480" cy="920" rx="620" ry="470" fill="url(#nebula)"/>
+<rect width="1800" height="1200" fill="url(#stars)"/>
+<g opacity=".8" fill="none" stroke="url(#gold)" filter="url(#glow)" transform="translate(1280 520)">
+ <circle r="410" stroke-width="2"/><circle r="365" stroke-width="1.4"/><circle r="300" stroke-width="1.2"/>
+ <ellipse rx="520" ry="170" transform="rotate(-28)" stroke-width="2"/>
+ <ellipse rx="500" ry="145" transform="rotate(32)" stroke-width="1.5"/>
+ <polygon points="0,-340 323,-105 200,276 -200,276 -323,-105" stroke-width="2.2"/>
+ <polygon points="0,-275 262,-85 162,223 -162,223 -262,-85" transform="rotate(36)" stroke-width="1.2"/>
+ <polygon points="0,-220 209,-68 129,178 -129,178 -209,-68" transform="rotate(72)" stroke-width="1.1"/>
+ <path d="M0-410 L0 410 M-410 0H410 M-290-290L290 290 M290-290L-290 290" stroke-width=".8" opacity=".55"/>
+ <circle r="92" fill="url(#goldGlow)" stroke-width="1.4"/>
+ <circle r="34" fill="#f5d38c" fill-opacity=".08" stroke-width="1.5"/>
+</g>
+<g fill="none" stroke="#d6b16b" opacity=".28">
+ <path d="M0 170 Q420 -20 760 170 T1500 170 T2200 170" stroke-width="1"/>
+ <path d="M-100 1020 Q400 760 900 1010 T1900 960" stroke-width="1"/>
+ <circle cx="1280" cy="520" r="560" stroke-dasharray="2 16"/>
+</g>
+<rect width="1800" height="1200" fill="#020611" opacity=".26"/>
+</svg>
