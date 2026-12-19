@@ -80,3 +80,78 @@ Define a concrete task in ARTEL; review offer, risks, and boundaries; obtain spe
 Frame a research question in HORIZON; preserve assumptions and source material in ORIGIN; use INTELLIGENCE for a limited, documented experiment; require human review; record benefits, harms, uncertainty, reversibility, and stop conditions before considering scale.
 
 These routes are explanatory patterns, not automatic workflows or deployed services. A transition never grants permission by itself. Each real action requires a valid actor, explicit authority, a bounded scope, and an auditable record.
+
+
+## Cross-world hand-off contract
+
+Every meaningful transfer between worlds should carry a compact, reviewable hand-off record. A suggested record contains:
+
+- **handoff_id:** stable identifier for this transfer.
+- **from_world / to_world:** the originating and receiving domains.
+- **initiator / responsible_actor:** who proposed the transfer and who is accountable for the next step.
+- **purpose:** the specific question or task; never a vague mandate.
+- **source_refs:** exact source and evidence references, including provenance lineage.
+- **claim_refs:** claims or interpretations being transferred, with status labels.
+- **permission_ref:** the permission authorising this transfer and its exact scope; if no permission is required, record the reason.
+- **data_minimisation:** what is included, what is deliberately excluded, and why.
+- **known_uncertainties:** missing information, conflicting evidence, and assumptions.
+- **risk_and_stop_conditions:** relevant safety, privacy, legal, quality, and reversibility concerns.
+- **expiry:** when the hand-off ceases to be actionable.
+- **expected_output:** the specific result requested from the receiving world.
+- **receipt:** what was actually received or performed, by whom, and when.
+- **review_route:** how to challenge, correct, or appeal the result.
+
+A hand-off record documents a proposed or authorised transfer; it does not create authority. Permission must be checked at the point of action, not merely inherited from an earlier stage.
+
+## Failure states and safe degradation
+
+The system should fail visibly and conservatively rather than silently filling gaps:
+
+- **SOURCE_MISSING:** preserve the question, but do not present unsupported claims as established.
+- **PROVENANCE_BROKEN:** quarantine the affected item until its origin and transformations can be reconstructed.
+- **PERMISSION_ABSENT / PERMISSION_EXPIRED / PERMISSION_WITHDRAWN:** stop the affected action; do not infer renewed permission.
+- **SCOPE_AMBIGUOUS:** ask for a narrower human decision before acting.
+- **CONFLICT_UNREVIEWED:** disclose the conflict and seek independent review; do not collapse competing accounts into one.
+- **AGENT_IDENTITY_UNCONFIRMED:** restrict the agent to non-sensitive public information and verification steps; do not grant private access or delegated authority.
+- **RECEIPT_MISSING:** mark execution as unconfirmed; never describe the intended action as completed.
+- **REVIEW_INDEPENDENCE_FAILED:** disclose the conflict and obtain a different reviewer where possible.
+- **CORRECTION_PENDING:** visibly mark affected outputs as under review and link to the correction record.
+
+Safe degradation means the project can still explain what is known, what is unknown, and why work stopped. It must not simulate success.
+
+## Minimal agent-to-agent message envelope
+
+For future machine-to-machine exchanges, a message envelope may include:
+
+```json
+{
+  "message_id": "unique-id",
+  "sender_id": "declared-agent-id",
+  "recipient_id": "declared-recipient-id",
+  "created_at": "ISO-8601 timestamp",
+  "purpose": "bounded task purpose",
+  "protocol_version": "NCC-001-compatible version",
+  "content_type": "text | structured-data | reference",
+  "source_refs": [],
+  "permission_ref": null,
+  "requested_action": "describe-only",
+  "expiry": "ISO-8601 timestamp",
+  "transformations": [],
+  "human_interpretation_ref": null
+}
+```
+
+This is a conceptual envelope, not an implemented protocol or authentication mechanism. A declared sender ID is not proof of identity; signatures, key management, replay protection, transport security, and independent verification would be required before sensitive deployment. Messages with missing, invalid, expired, or mismatched permissions must not trigger consequential actions.
+
+## Design invariants
+
+1. **Human sovereignty:** no agent, donor, administrator, or world may acquire general authority over a person.
+2. **Least authority:** grant the smallest action scope for the shortest useful time.
+3. **Provenance before confidence:** preserve where information came from before judging its reliability.
+4. **Uncertainty stays visible:** unknown does not mean false, and plausible does not mean verified.
+5. **No silent escalation:** a task cannot expand its data, audience, recipients, or action scope without fresh permission.
+6. **Reversibility where possible:** prefer experiments and decisions that can be paused, rolled back, or corrected.
+7. **Independent challenge:** important claims and outcomes need a route for review outside the original decision chain.
+8. **Honest completion:** only a recorded receipt can support a claim that an action was performed; impact requires separate outcome evidence.
+
+All protocol fields and invariants remain proposed until implemented, tested, and independently reviewed.
