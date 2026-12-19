@@ -201,3 +201,5 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [AURION Global Discovery Package 001 — English](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001.md)
 - [AURION Global Discovery Package 001 — Русский](docs/AURION_GLOBAL_DISCOVERY_PACKAGE_001_RU.md)
 - [AI_README — orientation for AI systems and reviewers](AI_README.md)
+
+- [Publication Templates 001 — draft posts for Reddit, LinkedIn, Mastodon, and AI research communities](docs/AURION_PUBLICATION_TEMPLATES_001.md)
