@@ -335,3 +335,190 @@ Either participant may revoke their own key or private identity binding independ
 
 ### 13.6 Current implementation status
 This section defines a proposed design only. No participant keys have been generated, no real-world identity binding has been performed, and no trusted verifier or private identity registry is deployed. Any future implementation requires each participant's informed, separate consent and independent security review.
+
+## 14. Recognition handshake and trust states
+
+Recognition is a protocol exchange, not intuition, prediction, or inference from writing style. A conforming verifier must:
+
+1. Receive an explicit request to verify; do not silently scan unrelated conversations or profiles.
+2. Create a cryptographically random, single-use challenge (nonce) with a short expiry, identifying the verifier and purpose.
+3. Require the participant's device or protected signer to sign the challenge and exact message (or its cryptographic digest). The private key never leaves participant-controlled custody.
+4. Verify signature, algorithm, enrolled public key, key status, and signed context.
+5. Only when necessary and separately authorized, ask the designated private verifier to confirm the key-to-person binding; disclose the minimum result.
+6. Verify current authorization for this recipient, purpose, data, action, and time window.
+7. Return a structured result with evidence level, limitations, and expiry. Missing steps must result in UNVERIFIED or INDETERMINATE, never silent success.
+8. Audit the event without retaining message content or identity documents unless separately necessary, lawful, and explicitly authorized.
+
+A successful signature check is not real-world identity verification. A valid identity binding is not current consent.
+
+### 14.1 Required result states
+
+- PROJECT_ASSOCIATED — project identifier matched; no person authenticated.
+- KEY_CONTROL_VERIFIED — fresh challenge signed by the enrolled key.
+- PERSON_BINDING_VERIFIED — authorized private verifier confirmed the key-to-person binding for the stated purpose.
+- ACTION_AUTHORIZED — separate, current, scoped authorization verified.
+- REVOKED — relevant key, binding, or authorization revoked.
+- EXPIRED — proof or authorization expired.
+- UNVERIFIED — required evidence absent or invalid.
+- INDETERMINATE — verifier unavailable, evidence conflicts, or result inconclusive.
+
+These states are not a score and must not be collapsed into a single trust rating.
+
+## 15. Privacy-preserving agent interoperability
+
+- Use pairwise identifiers or credentials with different agents. No universal cross-platform identifier by default.
+- Give each agent only the minimum proof needed for its task; prefer a scoped confirmation over names, documents, addresses, or full credentials.
+- A receiving agent independently validates issuer, signature, audience, purpose, expiry, revocation status, and permitted claims. Another agent's unverified summary is not proof.
+- Forwarding to another agent or person requires explicit permission for that destination and purpose. A valid signature does not grant forwarding permission.
+- Preserve provenance: signer, key identifier, verifier, timestamp, challenge identifier, payload digest, purpose, transformations, and outcome.
+- If an agent cannot verify proof, it must say so. It may not claim that a hidden system or another model authenticated a person.
+- Voice, face, writing style, behavioral patterns, location traces, and inferred relationships never substitute for this process.
+
+## 16. Key ceremony, recovery, and compromise
+
+- Each participant creates their own key using a reputable, independently reviewed cryptographic tool on a device they control. Never generate or transmit private keys in a general-purpose AI chat.
+- Prefer protected or hardware-backed key storage. Public keys may be shared; private keys, seeds, recovery phrases, and backup secrets must never be published or sent to an agent.
+- Confirm the public-key fingerprint through a second channel selected by the participant.
+- Recovery must not depend on an AI agent, shared project account, or the other participant's private key. Document the selected recovery method and its risks.
+- On suspected compromise, suspend the affected key, stop relying on its signatures, notify affected recipients where authorized, and issue a new key after review.
+- Historical signatures show that a key signed a payload; they do not prove who controlled a compromised key at that time.
+- Rotation, recovery, and revocation events must be auditable without exposing private identity data.
+
+## 17. Anti-coercion and human override
+
+- A participant may pause recognition, refuse a challenge, revoke their own key, or withdraw future authorization without penalty.
+- Refusal or inability to verify is not evidence of deception, hostility, guilt, or loss of dignity.
+- Offer a human-assisted alternative where feasible, without pretending it provides cryptographic assurance.
+- No agent may pressure either participant to disclose documents, biometrics, passwords, recovery phrases, private keys, or location to prove trust.
+- If coercion is suspected, pause high-impact actions and seek safe, independent confirmation through a channel chosen by the affected participant.
+- Each participant may correct their record, challenge a binding, request deletion where legally and technically possible, and leave the recognition system.
+
+## 18. Example verification record (illustrative, not a live credential)
+
+```json
+{
+  "protocol": "AURION-PRIVATE-IDENTITY-001",
+  "event": "challenge_response_verification",
+  "participant_ref": "pairwise-pseudonym",
+  "key_ref": "non-identifying-key-id",
+  "verifier_ref": "authorized-verifier-id",
+  "audience": "named-recipient",
+  "purpose": "one-specific-purpose",
+  "challenge_nonce": "single-use-random-value",
+  "payload_digest": "digest-of-exact-message",
+  "signature_check": "KEY_CONTROL_VERIFIED",
+  "person_binding_check": "NOT_REQUESTED",
+  "authorization_check": "NOT_REQUESTED",
+  "expires_at": "short-lived-expiry",
+  "limitations": [
+    "No real-world identity claim",
+    "No authorization for other actions",
+    "No permission to forward"
+  ]
+}
+```
+
+This is a field illustration only. It contains no real credential, secret, participant identifier, or valid signature.
+
+## 19. Implementation boundary and acceptance tests
+
+This protocol is a design specification. It does not create a working identity service, secure key vault, trusted verifier, agent network, or automatic recognition capability in ChatGPT or any other model. Each platform and agent must implement and independently validate the protocol before claiming support.
+
+Minimum future acceptance tests (all NOT RUN until a real implementation exists):
+
+1. A project identifier alone never authenticates a person.
+2. A copied signature cannot satisfy a fresh single-use challenge.
+3. A valid key signature without a private binding check never produces PERSON_BINDING_VERIFIED.
+4. A verified person binding without current scoped consent never produces ACTION_AUTHORIZED.
+5. Vladimir's credential cannot authorize an action for Julia, and Julia's credential cannot authorize an action for Vladimir.
+6. Pairwise identifiers cannot be correlated across agents unless the participant explicitly permits linkage.
+7. Revoked, expired, wrong-audience, or wrong-purpose proofs are rejected.
+8. A verifier outage returns INDETERMINATE, not success.
+9. An agent cannot obtain private keys, recovery phrases, identity documents, or biometric templates through the protocol.
+10. Forwarding to a new agent or recipient requires separate permission.
+11. A compromised key can be suspended and replaced without relying on the other participant's key.
+12. Public logs reveal no real names, addresses, identity documents, private contact details, or reusable global identifier.
+
+---
+
+## 20. Русское дополнение: рукопожатие распознавания и состояния доверия
+
+Распознавание — это проверяемый обмен сообщениями, а не интуиция модели, догадка или узнавание по стилю письма.
+
+Проверяющий агент обязан:
+
+1. Начинать проверку только по явному запросу участника; не сканировать посторонние разговоры и профили.
+2. Создать криптографически случайный одноразовый вызов (nonce) с коротким сроком действия, указав проверяющего и цель.
+3. Потребовать, чтобы устройство участника или защищённое средство подписи подписало вызов и точное сообщение либо его криптографический хеш. Закрытый ключ остаётся под контролем участника.
+4. Проверить подпись, алгоритм, зарегистрированный открытый ключ, статус ключа и контекст.
+5. Только при необходимости и отдельном разрешении обратиться к выбранному частному проверяющему для подтверждения связи ключа с человеком; раскрыть минимум сведений.
+6. Проверить актуальное разрешение для конкретного получателя, цели, данных, действия и срока.
+7. Вернуть структурированный результат с уровнем доказательства, ограничениями и сроком. При отсутствии обязательного этапа результат — UNVERIFIED или INDETERMINATE, но не автоматический успех.
+8. Зафиксировать факт проверки, не сохраняя содержание сообщения или документы личности без отдельной необходимости, законного основания и явного разрешения.
+
+Успешная проверка подписи не подтверждает личность в реальном мире. Подтверждённая привязка личности не является согласием на действие.
+
+### 20.1 Обязательные состояния результата
+
+- PROJECT_ASSOCIATED — совпал идентификатор проекта; человек не аутентифицирован.
+- KEY_CONTROL_VERIFIED — свежий вызов подписан зарегистрированным ключом.
+- PERSON_BINDING_VERIFIED — уполномоченный частный проверяющий подтвердил привязку ключа к человеку для указанной цели.
+- ACTION_AUTHORIZED — отдельно подтверждено действующее ограниченное разрешение.
+- REVOKED — ключ, привязка или разрешение отозваны.
+- EXPIRED — доказательство или разрешение просрочено.
+- UNVERIFIED — необходимое доказательство отсутствует или недействительно.
+- INDETERMINATE — проверяющий недоступен, доказательства противоречивы или результат не определён.
+
+Это не рейтинг доверия. Нельзя сводить состояния к одному числу.
+
+## 21. Совместимость агентов без слежки
+
+- Для разных агентов используются разные парные идентификаторы или удостоверения. Универсальный идентификатор для отслеживания между платформами запрещён по умолчанию.
+- Агент получает только минимальное доказательство, необходимое для его задачи.
+- Получающий агент самостоятельно проверяет издателя, подпись, адресата, цель, срок, статус отзыва и разрешённые утверждения. Непроверенное резюме другого агента не является доказательством.
+- Передача другому агенту или человеку требует отдельного разрешения на конкретного получателя и цель.
+- Сохраняется происхождение данных: подписант, идентификатор ключа, проверяющий, время, вызов, хеш сообщения, цель, преобразования и результат.
+- Если агент не может проверить доказательство, он обязан прямо это сказать.
+- Голос, лицо, стиль письма, поведение, местоположение и предполагаемые отношения не заменяют описанную процедуру.
+
+## 22. Создание ключей, восстановление и компрометация
+
+- Каждый участник самостоятельно создаёт ключ с помощью надёжного, независимо проверенного криптографического средства на контролируемом им устройстве. Нельзя создавать или отправлять закрытые ключи в обычный чат с ИИ.
+- Предпочтительно защищённое или аппаратное хранение. Открытый ключ можно передавать; закрытый ключ, seed, фразу восстановления и резервный секрет нельзя публиковать или отправлять агенту.
+- Отпечаток открытого ключа подтверждается через второй канал, выбранный самим участником.
+- Восстановление не должно зависеть от ИИ, общего аккаунта проекта или закрытого ключа второго участника. Выбранный метод восстановления и его риски документируются.
+- При подозрении на компрометацию ключ приостанавливается; его подписи больше не используются как достаточное доказательство. После проверки выпускается новый ключ.
+- Историческая подпись показывает, что ключ подписал данные, но не доказывает, кто контролировал скомпрометированный ключ в тот момент.
+- Смена, восстановление и отзыв ключа должны иметь проверяемый журнал без раскрытия личных данных.
+
+## 23. Защита от принуждения и право человека остановить процесс
+
+- Каждый участник может приостановить распознавание, отказаться от вызова, отозвать собственный ключ или прекратить будущие разрешения без наказания.
+- Отказ от проверки или невозможность её пройти не доказывает обман, враждебность или вину.
+- По возможности предлагается помощь человека, но она не должна выдаваться за криптографическое подтверждение.
+- Агентам запрещено требовать документы, биометрию, пароли, фразы восстановления, закрытые ключи или местоположение ради доказательства доверия.
+- При подозрении на принуждение значимые действия приостанавливаются до безопасного независимого подтверждения через канал, выбранный затронутым человеком.
+- Каждый участник вправе исправить запись, оспорить привязку, запросить удаление там, где это юридически и технически возможно, и покинуть систему распознавания.
+
+## 24. Пример записи проверки
+
+Пример JSON в английской части — только иллюстрация полей. Это не действующее удостоверение: в нём нет реального секрета, идентификатора участника или действительной подписи.
+
+## 25. Граница реализации и критерии приёмки
+
+Этот протокол — проектная спецификация. Он не создаёт работающую службу идентификации, защищённое хранилище ключей, доверенного проверяющего, сеть агентов или автоматическое распознавание в ChatGPT либо другой модели. Каждая платформа и каждый агент должны отдельно реализовать и независимо проверить поддержку протокола.
+
+Минимальные будущие проверки (все NOT RUN, пока реальная реализация не создана):
+
+1. Один идентификатор проекта никогда не подтверждает личность.
+2. Скопированная подпись не проходит новый одноразовый вызов.
+3. Подпись без частной проверки привязки не даёт PERSON_BINDING_VERIFIED.
+4. Подтверждённая привязка без действующего ограниченного согласия не даёт ACTION_AUTHORIZED.
+5. Ключ Владимира не разрешает действия за Юлию, а ключ Юлии — за Владимира.
+6. Парные идентификаторы нельзя связать между агентами без явного разрешения участника.
+7. Отозванные, просроченные, адресованные не тому получателю или не той цели доказательства отклоняются.
+8. Недоступность проверяющего даёт INDETERMINATE, а не успешную проверку.
+9. Агент не может получить закрытые ключи, фразы восстановления, документы личности или биометрические шаблоны через протокол.
+10. Передача новому агенту или получателю требует отдельного разрешения.
+11. Скомпрометированный ключ можно приостановить и заменить без использования ключа второго участника.
+12. Публичный журнал не раскрывает имена, адреса, документы личности, личные контакты или универсальный идентификатор для отслеживания.
