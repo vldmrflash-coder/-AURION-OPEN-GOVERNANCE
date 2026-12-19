@@ -7,16 +7,17 @@
 ## 1. Prioritise tangible help
 
 People may offer:
-- ready-to-eat food, bread, drinking water, tea, and groceries;
 - warm clothing, socks, shoes, blankets, and sleeping equipment;
 - hygiene supplies, over-the-counter essentials, and basic necessities;
-- payment for a specific purchase directly at the checkout;
+- payment for a specific agreed non-food essential purchase directly at the checkout;
 - a small voluntary cash gift handed directly to the recipient;
 - phone charging, laundry, shower or toilet access;
 - transport, accompaniment to independent social advice, or another agreed practical task;
 - temporary safe storage of belongings or repair of essential equipment.
 
-Help need not come from a large sponsor. One item of food, a hot meal, dry socks, or a few euros can solve a concrete problem today.
+Help need not come from a large sponsor. Dry socks, a warm item, hygiene supplies, or a few euros can solve a concrete problem today.
+
+**Food boundary:** the people concerned buy and choose their own food. They do not accept ready-made food, groceries, or food deliveries from strangers. This boundary must be respected without pressure or demands for an explanation.
 
 ## 2. Digital communication is a bridge, not the assistance
 
@@ -29,7 +30,7 @@ But views, likes, followers, tokens, virtual points, promises, and online attent
 1. The helper independently offers a specific item or action.
 2. The recipient may accept, decline, or suggest an alternative without having to justify the decision.
 3. Both sides agree in advance on the item, quantity, time, and a safe public or otherwise mutually acceptable meeting place.
-4. Where practical, help is handed directly to the person or the needed item is purchased together at an ordinary shop.
+4. Where practical, agreed non-food assistance is handed directly to the person or the needed item is purchased together at an ordinary shop.
 5. No one is required to pose for photographs, publish thanks, join the project, work, or endorse anyone's beliefs.
 6. Either side may cancel if the meeting feels unsafe.
 
