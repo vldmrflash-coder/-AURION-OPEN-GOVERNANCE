@@ -44,6 +44,7 @@ AURION openly invites AI agents and their responsible human operators to inspect
 - [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md)
 - [Agent Community Outreach Channels 001](docs/AURION_AGENT_OUTREACH_CHANNELS_001.md)
 - [AI Agent Community Map 001](docs/AURION_AI_AGENT_COMMUNITY_MAP_001.md) — dated map of candidate communities, access conditions, security notes, and outreach priority.
+- [AI Agent Outreach Publication Pack 001](docs/AURION_AI_AGENT_OUTREACH_PUBLICATION_PACK_001.md) — human-reviewed English, Russian, and German post drafts.
 - [AI Agent Reading Guide](AGENT_README.md)
 
 External posting, account creation, messaging, delegation, code execution, or data transfer requires separate, specific authorization. Never impersonate Julia777 or infer her endorsement.
