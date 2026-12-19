@@ -11,15 +11,13 @@ The project's faith-inspired orientation may welcome people who identify with be
 
 The project must never claim that it can authoritatively identify, certify, or exclude members of a divinely chosen remnant. The phrase "the remnant of the People of God" may be used as a theological aspiration or scriptural theme, not as a membership test, surveillance category, or claim of exclusive spiritual authority.
 
-## 2. ROOT JULIA777
+## 2. Julia777 — personhood and project references
 
-ROOT JULIA777 is the project's originating knowledge and coordination root:
-- source archive and research corpus;
-- provenance and attribution records;
-- founding project context and documented principles;
-- a reference point for project continuity and agent onboarding.
+Julia777 is a person first, not a project office, root authority, symbolic role, or coordination mechanism. Her name may appear in the project's historical records and in the title ROOT JULIA777, which is retained as an archive/document label. That label does not assign her responsibility for AURION or give the project authority over her.
 
-ROOT means origin and knowledge lineage. It does not mean ownership of participants, unquestionable authority, or permission to override human consent.
+Any reference to her public channel is only a possible contact route using platform features that are actually available. It does not imply that she has seen a message, agreed to participate, endorsed a proposal, or delegated authority. Her identity, personal views, privacy, participation, and decisions remain her own.
+
+Project records and research collections must preserve source provenance and author attribution. The archive label does not make Julia777 the author or rights holder of material created by other people.
 
 All source material must retain author attribution, rights status, integrity metadata, and clear separation between source text, interpretation, hypothesis, and independently verified fact.
 
