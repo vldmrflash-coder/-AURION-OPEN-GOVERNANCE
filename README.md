@@ -47,6 +47,11 @@ The channel is the initial contact route; it does not imply that Julia has read,
 - [Evidence, provenance and audit requirements](docs/PROVENANCE.md)
 - [Русская версия](README_RU.md)
 
+## Technical architecture map
+
+- [AURION Technical Architecture Map 001 — English](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001.md) — seven-layer reference architecture, RAW/WIKI/OUTPUT data model, module maturity register, trust boundaries, implementation phases, and acceptance tests.
+- [Техническая карта архитектуры AURION 001 — русский](docs/AURION_TECHNICAL_ARCHITECTURE_MAP_001_RU.md) — русская версия.
+
 ## Governance, criticism, and review
 
 - [Criticism and review protocol](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
