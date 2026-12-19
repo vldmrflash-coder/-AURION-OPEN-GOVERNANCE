@@ -27,6 +27,16 @@ Shared purpose + voluntary participants + clear charter + recorded work + indepe
 9. **No token dependency.** AURION COIN is not required for membership, work allocation, governance participation, payment, or safety access.
 10. **Records must be correctable without being falsified.** Corrections are appended with provenance; the original record is not silently erased.
 
+
+
+## 2A. Understanding, dissent, and voluntary exit
+
+The safeguards in [Artel Freedom of Understanding, Dissent and Exit 001](AURION_ARTEL_FREEDOM_OF_EXIT_001.md) apply throughout the project lifecycle. Before accepting a task, each participant must be able to understand its material scope, risks, terms, and expected outcome. Questions must be welcomed; silence is not consent. If a material term is unclear, pause the affected task until it is explained or the participant freely declines it.
+
+Participants may criticize decisions, record dissent, refuse a task, or leave without threats, humiliation, retaliation, or loss of unrelated rights. A handover is limited to what was agreed in advance and is safe and proportionate. It cannot be used to trap a person, withhold earned compensation, or seize personal property. Previously incurred lawful obligations and valid rights of others remain governed by applicable law and the specific agreement.
+
+The project charter must provide a practical exit route, access-revocation procedure, privacy safeguards, and a fair process for undisputed compensation and disputed records. No coordinator or AI system may obstruct a person's peaceful departure.
+
 ## 3. Organizational units
 
 ### 3.1 Participant
