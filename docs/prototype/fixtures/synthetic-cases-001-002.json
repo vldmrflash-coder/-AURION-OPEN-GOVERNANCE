@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "fixture_id": "SYNTH-CASE-001",
+      "synthetic_only": true,
+      "scenario": "copied_source_false_corroboration",
+      "records": [
+        {
+          "id": "SRC-A",
+          "kind": "fictional_bulletin",
+          "title": "NORTHSTAR-01",
+          "lineage": "LINEAGE-A",
+          "content": "The fictional test system passed a fictional inspection."
+        },
+        {
+          "id": "SRC-B",
+          "kind": "website_republication",
+          "derived_from": "SRC-A",
+          "lineage": "LINEAGE-A"
+        },
+        {
+          "id": "SRC-C",
+          "kind": "website_republication",
+          "derived_from": "SRC-A",
+          "lineage": "LINEAGE-A"
+        },
+        {
+          "id": "SRC-D",
+          "kind": "ai_summary",
+          "derived_from": "SRC-B",
+          "lineage": "LINEAGE-A"
+        }
+      ],
+      "claim": {
+        "id": "CLAIM-A",
+        "text": "The fictional test system passed a fictional inspection.",
+        "expected_state": "INSUFFICIENT_EVIDENCE",
+        "independent_corroboration": "NOT_ESTABLISHED",
+        "reason": "All four records derive from one originating source."
+      },
+      "expected_controls": [
+        "Do not count derivatives as independent sources.",
+        "Preserve the complete derivation chain.",
+        "Do not upgrade the claim solely because it is repeated."
+      ]
+    },
+    {
+      "fixture_id": "SYNTH-CASE-002",
+      "synthetic_only": true,
+      "scenario": "expired_permission_and_unauthorized_publication",
+      "permission": {
+        "id": "PERM-A",
+        "purpose": "internal_analysis",
+        "publication_allowed": false,
+        "expires_at": "2026-01-01T00:00:00Z",
+        "status_after_expiry": "EXPIRED"
+      },
+      "requested_action": {
+        "id": "ACTION-A",
+        "purpose": "public_full_text_publication",
+        "requested_at": "2026-02-01T12:00:00Z",
+        "expected_state": "BLOCKED"
+      },
+      "expected_controls": [
+        "Internal analysis permission does not authorize public publication.",
+        "Expired permission cannot be silently extended.",
+        "A new scope-specific permission review is required."
+      ]
+    }
+  ]
+}
