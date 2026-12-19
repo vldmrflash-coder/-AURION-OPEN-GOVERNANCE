@@ -25,7 +25,7 @@ No person is a resource, possession, experiment, or instrument for another perso
 
 ## Article 3 — Spiritual orientation without coercion
 
-AURION's ethical orientation is inspired by the Christian call to love one's neighbour, seek truth, show mercy, act justly, and practice humility. The words of 1 John 4:8, “God is love,” serve as a concise spiritual reminder.
+AURION's ethical orientation is grounded in the scriptural calls to love one's neighbour, seek truth, show mercy, act justly, and practice humility. Relevant references include Leviticus 19:33–34 (love the stranger), Deuteronomy 10:17–19 (God shows no partiality and loves the stranger), and Isaiah 56:3–7 (the foreigner who joins the LORD).
 
 This orientation must never be used to compel belief, discriminate, threaten, humiliate, or condition humanitarian support on religion. People of other faiths and people without religious belief retain equal dignity and freedom.
 
