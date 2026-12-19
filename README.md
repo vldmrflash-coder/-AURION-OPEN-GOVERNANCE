@@ -73,6 +73,8 @@ The channel is the initial contact route; it does not imply that Julia has read,
 
 ## Data schema and record contracts
 
+- [AURION KNOWLEDGE CORE 001](docs/architecture/AURION_KNOWLEDGE_CORE_001.md) — provenance-aware knowledge layers, claim states, source evaluation, AI research controls, correction history, and implementation gates.
+- [AURION TRUTH LAB 001](docs/architecture/AURION_TRUTH_LAB_001.md) — claim investigation, counter-evidence, independent review, bounded findings, appeals, and correction protocol.
 - [AURION Data Schema 001 — English](docs/AURION_DATA_SCHEMA_001.md) — common record envelope and eight record classes: SOURCE, CLAIM, EVIDENCE, ARTIFACT, PERMISSION, AUDIT_EVENT, AGENT_MESSAGE, HUMAN_APPROVAL.
 - [Protective AI Agent Activation & Enrolment 001](docs/AURION_PROTECTIVE_AI_AGENT_ACTIVATION_AND_ENROLMENT_001.md) — how independent agents are reviewed, enrolled, connected, tested, activated for bounded tasks, suspended, and revoked.
 - [Единая схема данных AURION 001 — русский](docs/AURION_DATA_SCHEMA_001_RU.md) — русская версия.
@@ -80,8 +82,6 @@ The channel is the initial contact route; it does not imply that Julia has read,
 
 ## Governance, criticism, and review
 
-- [AURION KNOWLEDGE CORE 001](docs/architecture/AURION_KNOWLEDGE_CORE_001.md) — provenance-aware knowledge layers, claim states, source evaluation, AI research controls, correction history, and implementation gates.
-- [AURION TRUTH LAB 001](docs/architecture/AURION_TRUTH_LAB_001.md) — claim investigation, counter-evidence, independent review, bounded findings, appeals, and correction protocol.
 - [Criticism and review protocol](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
 - [Evidence and claim standard](docs/EVIDENCE_AND_CLAIM_STANDARD.md)
 - [AI Agent Constitution](docs/AI_AGENT_CONSTITUTION.md)
@@ -106,6 +106,7 @@ The channel is the initial contact route; it does not imply that Julia has read,
 
 ## Multi-agent architecture and verification
 
+- [AURION Agent Federation & Trust Architecture 001](docs/architecture/AURION_AGENT_FEDERATION_TRUST_001.md) — independent nodes, identity, message provenance, NCC-001 controls, permissions, delegation, revocation, threat model, and implementation gates.
 - [Multi-agent governance architecture](docs/MULTI_AGENT_GOVERNANCE.md)
 - [Truth Verification Engine](docs/TRUTH_VERIFICATION_ENGINE.md)
 - [Human Sovereignty Protection](docs/HUMAN_SOVEREIGNTY_PROTECTION.md)
