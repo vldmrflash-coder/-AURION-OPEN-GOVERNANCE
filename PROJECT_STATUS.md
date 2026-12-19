@@ -46,8 +46,8 @@ Always check the live pull-request state and the files on `main` before relying 
 - Bilingual landing-page source: published at `docs/index.html`.
 - GitHub Pages: published; public URL and successful deployment recorded above.
 - Search-engine indexing, search impressions, AI ingestion, and audience reach: NOT VERIFIED.
-- `robots.txt` and `sitemap.xml`: being added in this discovery update; verify their live availability after deployment.
-- English/Russian landing page: published; German entry page is being added in this discovery update.
+- `robots.txt` and `sitemap.xml`: added in PR #81; verify their live availability after deployment.
+- English/Russian landing page: published; German entry page is included in PR #81 and awaits deployment.
 - GitHub Discussions: disabled in the snapshot.
 
 See [Global Visibility and Discovery Strategy 001](docs/AURION_GLOBAL_VISIBILITY_AND_DISCOVERY_STRATEGY_001.md).
@@ -59,7 +59,6 @@ The repository does not claim that the following are currently deployed:
 - an autonomous GitHub security monitor;
 - a live multi-agent network connected to Julia777;
 - a payment processor, project treasury, donation wallet, or registered charity;
-- a public GitHub Pages website, unless separately enabled and verified at its public URL;
 - a validated quantum communication network or neural interface;
 - a verified international audience, active global membership, or independent institutional endorsement.
 
