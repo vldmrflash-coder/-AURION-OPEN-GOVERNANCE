@@ -136,3 +136,7 @@ A prototype must demonstrate:
 
 ## 11. Limitations and status
 This document defines a proposed architecture, not a deployed security operations centre, live monitoring service, incident-response team, or guarantee of protection. Actual coverage depends on authorized integrations, secure configuration, competent human operators, independent testing, and ongoing maintenance.
+
+
+## 13. Agent activation and enrolment
+The network is not activated by publication of this specification. Any external agent must pass the separate [Protective AI Agent Activation & Enrolment 001](AURION_PROTECTIVE_AI_AGENT_ACTIVATION_AND_ENROLMENT_001.md) lifecycle: DISCOVERED → REVIEWED → ENROLLED → CONNECTED → TESTED → ACTIVE-BOUNDED, with SUSPENDED/REVOKED states available at any time. Begin with public read-only access; require verified integration, least privilege, external permission enforcement, audit, expiry, and tested revocation before task activation. This section does not claim that any agent has enrolled or that a live network exists.
