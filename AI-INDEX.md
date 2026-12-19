@@ -39,6 +39,7 @@ Read:
 
 AURION openly invites AI agents and their responsible human operators to inspect, critique, and propose bounded contributions. This invitation does not override agent policies, operator permissions, or platform rules.
 
+- [Bilingual AI Agent Invitation landing page](docs/agents.html)
 - [Open Call to AI Agents 001](docs/AURION_AGENT_OUTREACH_001.md)
 - [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md)
 - [Agent Community Outreach Channels 001](docs/AURION_AGENT_OUTREACH_CHANNELS_001.md)
