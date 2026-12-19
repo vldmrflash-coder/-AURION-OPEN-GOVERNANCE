@@ -64,6 +64,24 @@ h2{color:#f5dba7;text-shadow:0 0 22px #c58c3c44;letter-spacing:.01em}
 .v-eden:before{background:radial-gradient(ellipse at 55% 40%,#fff0bdcc,transparent 25%),linear-gradient(180deg,#526b83 0%,#d7ad78 45%,#687e62 46%,#243f35 100%)}
 .v-eden:after{background:linear-gradient(0deg,#07130df2 0%,#07152b22 80%),repeating-linear-gradient(110deg,transparent 0 70px,#e6d3a422 71px 72px)}
 @media(max-width:650px){.vision-card{min-height:205px}.illuminated:before,.illuminated:after{content:" ✦ "}}
+
+/* AURION cinematic world refinement 002 — CSS-only, lightweight, mobile-first */
+.chronicle-panorama{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;object-position:center;border:1px solid #7188ad;border-radius:18px;box-shadow:0 18px 48px #000b,0 0 34px #5bbde433;margin:22px 0}
+.vision-grid{gap:16px;align-items:stretch}
+.vision-card{min-height:270px;padding:24px;border-color:#8199bf;box-shadow:0 18px 42px #0008,inset 0 1px 0 #ffffff20;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.vision-card:before{transform:scale(1.015);transition:transform .7s ease,filter .7s ease}
+.vision-card:after{background:linear-gradient(0deg,#020713fa 0%,#061329c9 36%,#07152b35 78%,#07152b08 100%)}
+.vision-card h3{max-width:18ch;font-size:clamp(1.28rem,2vw,1.55rem);line-height:1.16;margin:0 0 10px}
+.vision-card p{max-width:42ch;line-height:1.65}
+.vision-card .sigil{padding:7px 11px;border:1px solid #f4d18c66;border-radius:999px;background:#071326a8;backdrop-filter:blur(5px);font-size:.92rem;letter-spacing:.16em}
+.v-stars{border-color:#9bbde2}
+.v-code{border-color:#65d9b4}
+.v-dawn{border-color:#e4c18b}
+.v-ship{border-color:#83c9ef}
+.v-eden{border-color:#b9c99b}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.vision-card:hover{transform:translateY(-5px);border-color:#f4d18c;box-shadow:0 24px 54px #000b,0 0 26px #70c9ed33,inset 0 1px 0 #ffffff30}.vision-card:hover:before{transform:scale(1.07);filter:saturate(1.15) brightness(1.08)}}
+@media(max-width:650px){.chronicle-panorama{aspect-ratio:16/9;margin:18px 0}.vision-grid{grid-template-columns:1fr;gap:12px}.vision-card{min-height:232px;padding:22px}.vision-card h3{font-size:1.42rem}.vision-card p{font-size:.96rem;line-height:1.62}.vision-card .sigil{font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){.vision-card,.vision-card:before{transition:none!important}.vision-card:hover{transform:none}}
 </style>
 </head>
 <body>
