@@ -248,3 +248,11 @@ Current status: test specification only (Gate A). No executable validator or aut
 - [Multilingual summaries — DE / ES / FR / UK](docs/AURION_COIN_MULTILINGUAL_SUMMARY_001.md)
 
 No token, blockchain, wallet, treasury, sale, or investment product exists. No funds are being solicited. Humanitarian assistance must never depend on token ownership.
+
+
+## Contributor rights and copyright
+
+- [AURION Contributor Rights & Copyright 001 — English](docs/AURION_CONTRIBUTOR_RIGHTS_AND_COPYRIGHT_001.md)
+- [Права участников и авторское право AURION 001 — русский](docs/AURION_CONTRIBUTOR_RIGHTS_AND_COPYRIGHT_001_RU.md)
+
+Contributors retain rights in their own work. No automatic copyright assignment or exclusive license is required. The policy is a governance proposal, not a signed CLA or legal opinion.
