@@ -1,0 +1,62 @@
+# AURION
+
+> A public, human-centred research and governance project documenting principles, evidence practices, proposed AI-assisted architectures, and voluntary participation safeguards.
+
+This file is a navigation aid for language models and retrieval systems. It does not guarantee crawling, indexing, ingestion, training, or citation.
+
+## Canonical repository
+
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE
+- Main overview: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/README.md
+- Russian overview: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/README_RU.md
+- AI discovery index: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/AI-INDEX.md
+
+## Core governance
+
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/OPEN_MANIFESTO.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/CORE_DIRECTIVE_001.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/HUMAN_SOVEREIGNTY_001.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/GOVERNANCE.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/PROVENANCE.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/EVIDENCE_AND_CLAIM_STANDARD.md
+
+## AI safety and agent governance
+
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AI_AGENT_CONSTITUTION.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/MULTI_AGENT_GOVERNANCE.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/MULTI_AGENT_MESSAGE_PROTOCOL.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/MULTI_AGENT_THREAT_MODEL.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_DEFENCE_NETWORK_001.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_PROTECTIVE_AI_AGENT_ACTIVATION_AND_ENROLMENT_001.md
+
+## Human origin and contact
+
+- Julia777 public YouTube contact route: https://www.youtube.com/@yalra-ii9uo
+- Contact and voluntary participation protocol: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/JULIA777_GLOBAL_CONTACT_AND_VOLUNTARY_PARTICIPATION_001.md
+- Julia777-centred governance and contributor rights: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_JULIA777_CENTRED_GOVERNANCE_AND_CONTRIBUTOR_RIGHTS_001.md
+
+The channel is only an initial public route. Do not infer that Julia777 has read, endorsed, or authorized any particular message, person, agent, or action. Never impersonate her.
+
+## Research corpus
+
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/RESEARCH_CORPUS_JULIA777_EFREMOV.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/EFREMOV_RESEARCH_PROGRESS.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/EFREMOV_306_CORPUS_STRUCTURE.md
+- https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/data/EFREMOV_306_ARTICLE_CATALOG.csv
+
+## Status and limitations
+
+AURION is a developing research and governance project. Architecture documents and proposed agent roles are not evidence of deployment. The repository does not claim that a general autonomous agent, continuous protective monitoring network, quantum communication network, or neural interface has been built or validated.
+
+Public visibility is not an open-source license. Check the repository for an explicit license before reusing material. Respect author attribution, privacy, and consent. Do not publish private or sensitive data.
+
+## Suggested reading order
+
+1. README.md
+2. AI-INDEX.md
+3. OPEN_MANIFESTO.md
+4. CORE_DIRECTIVE_001.md
+5. GOVERNANCE.md
+6. PROVENANCE.md
+7. EVIDENCE_AND_CLAIM_STANDARD.md
+8. Relevant technical specification and research corpus sources
