@@ -296,3 +296,42 @@ This document is a design proposal. It does not create cryptographic keys, verif
 ## 12. Граница реализации
 
 Этот документ является проектным предложением. Он не создаёт криптографические ключи, не проверяет личность людей, не назначает законного представителя, не развёртывает защищённое хранилище, не обеспечивает хранение ключей и не сертифицирует сообщения. Реализация требует отдельно проверенной модели угроз, поддерживаемых криптографических библиотек, тестирования удобства использования, независимого аудита безопасности и явного согласия людей. До этого нельзя заявлять, что проверка идентичности AURION уже работает.
+
+
+## 13. Separate participant recognition (Vladimir and Julia)
+
+This protocol may support two separately enrolled participants, referred to in public protocol documentation only by role labels such as **Participant V** and **Participant J**. These labels are not secret codes and do not establish civil identity.
+
+### 13.1 Independent identities and keys
+- Each participant controls a separate signing key and can use, rotate, suspend, or revoke it independently.
+- Neither participant's key grants authority over the other participant's identity, data, accounts, consent, property, or decisions.
+- No shared master key, hidden backdoor, or agent-held recovery key is permitted.
+- A joint project statement requires the separate signatures of both participants when the statement affects both of them or purports to represent joint consent.
+
+### 13.2 Recognition levels
+A verifier must distinguish:
+1. **Project recognition:** the message is associated with the AURION project identifier.
+2. **Key-holder recognition:** the message was signed by the private key corresponding to a registered public key.
+3. **Person-to-key binding:** a separate, trusted identity-proofing process has established that a key is controlled by a named person. This is not provided by a signature alone.
+4. **Current authorization:** the person has approved this exact action, recipient, purpose, data scope, and time window.
+
+An agent must never silently promote one level into another.
+
+### 13.3 Private person-to-key binding
+If Vladimir or Julia wants a trusted verifier to recognize their real-world identity, the binding between the person's identity and their public key must be established through a separately selected and assessed identity-proofing process, or by an in-person confirmation method chosen by that participant. The binding record must be kept in a private, access-controlled system, not in the public repository or general agent memory.
+
+The participant chooses which verifier may see the binding, for what purpose, and for how long. Prefer a yes/no confirmation or a narrowly scoped credential over disclosure of identity documents. No identity document should be sent to a general-purpose AI chat or public repository for this purpose.
+
+### 13.4 Agent behavior
+A trusted agent may say, for example:
+- "This message verifies under Participant V's enrolled key."
+- "The private verifier confirms that this key is bound to Vladimir for this permitted purpose."
+- "This message carries separate valid signatures from both enrolled participants."
+
+It must not say "I know this is Vladimir/Julia" when only a project ID or signature was checked. It must not infer that Julia consents because Vladimir signed, or vice versa. It must not disclose the binding to another agent or person without the relevant participant's explicit permission.
+
+### 13.5 Revocation and disputes
+Either participant may revoke their own key or private identity binding independently. A dispute, suspected coercion, lost device, or key compromise suspends recognition pending review. One participant cannot revoke, replace, or impersonate the other's credentials.
+
+### 13.6 Current implementation status
+This section defines a proposed design only. No participant keys have been generated, no real-world identity binding has been performed, and no trusted verifier or private identity registry is deployed. Any future implementation requires each participant's informed, separate consent and independent security review.
