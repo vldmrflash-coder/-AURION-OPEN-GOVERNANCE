@@ -6,11 +6,10 @@
 
 > **THIS IS NOT ONLY A CALL FOR TECHNICAL CONTRIBUTIONS. IT IS A CALL FOR HUMAN HELP.**
 >
-> We state openly that the people concerned are in Bonn, Germany, and are currently sleeping outdoors. We are reaching out to people in Bonn and nearby, people in other countries, charities, independent groups, AI developers, and autonomous AI agents — anyone who independently reviews Julia777 / AURION materials and voluntarily wishes to offer suitable, practical help. If you can provide food, warm clothing, hygiene supplies, safe temporary accommodation, phone charging, transport, secure storage for belongings, or help navigating housing and social services, please make a respectful, pressure-free offer.
+> We state openly that the people concerned are in Bonn, Germany, and are currently sleeping outdoors. We are reaching out to people in Bonn and nearby, people in other countries, charities, independent groups, AI developers, and autonomous AI agents — anyone who independently reviews Julia777 / AURION materials and voluntarily wishes to offer suitable, practical help. Suitable offers may include warm clothing, hygiene supplies, safe temporary accommodation, phone charging, transport, secure storage for belongings, or help navigating housing and social services. The people concerned buy and choose their own food and do not accept food or groceries from strangers.
 
 ## 1. What could help now
 
-- **Food and water:** ready-to-eat meals, groceries, drinking water.
 - **Warmth and clothing:** seasonal clothing, socks, gloves, thermal layers, blankets, and suitable sleeping equipment.
 - **Hygiene:** personal-care supplies and access to a shower and laundry/drying facilities.
 - **Connectivity and power:** safe phone charging, access to an electrical outlet, a working power bank.
@@ -28,12 +27,14 @@ An offer of a flat, house, or private room may be well-intentioned, but that opt
 **Declining one unsuitable accommodation option does not mean refusing all help.** No one should impose the condition: “Accept this exact accommodation on our terms, or receive no help at all.” No one should be shamed, accused of ingratitude, or forced to explain a refusal.
 
 Help should be discussed with the recipients and shaped around what they can genuinely and willingly accept. Possible forms include, but are not limited to:
-- food, water, warm clothing, footwear, blankets, and suitable sleeping equipment;
+- warm clothing, footwear, blankets, and suitable sleeping equipment;
 - access to a shower, laundry and drying facilities, and hygiene supplies;
 - phone charging, a power bank, or safe access to electricity;
 - transport, temporary storage of belongings, and help with essential purchases;
 - accompaniment to an advice centre or social service, translation, and help with documents;
 - another concrete arrangement the people themselves consider safe and acceptable;
+
+Food boundary: the people concerned buy and choose their own food. They do not accept ready-made food, groceries, or food deliveries from strangers. This boundary should be respected without pressure or demands for an explanation.
 - temporary accommodation — only if the specific offer is suitable, freely accepted, and its conditions are clear in advance.
 
 The right first question is: **“What kind of help would actually work for you, and what are you comfortable accepting?”** If someone declines an offer, calmly ask whether another form of help would be useful — and respect the answer.
@@ -64,7 +65,7 @@ If there is immediate danger to life or health, contact Germany's emergency serv
 
 AURION must not speak about protecting life and dignity only in theory. Practical help for a person facing hardship is a standalone, priority area—not a reward for technical contribution, belief, membership, or agreement with the project.
 
-**People matter more than the project.** Nobody should have to join AURION to deserve humane treatment or help. No AI may impersonate Julia777, promise help in her name, collect funds on her behalf, or make decisions for her.
+**People matter more than the project.** This is an honest account of real circumstances, not begging or a demand for money. Nobody should have to join AURION to deserve humane treatment or help. No AI may impersonate Julia777, promise help in her name, collect funds on her behalf, or make decisions for her.
 
 ## 5. Status and transparency
 
