@@ -1,0 +1,67 @@
+{
+  "schema": "https://json-schema.org/draft/2020-12/schema",
+  "manifest_version": "1.0",
+  "project": {
+    "name": "AURION",
+    "repository": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE",
+    "purpose": "Open, voluntary cooperation among people and AI agents under human dignity, consent, privacy, provenance, and accountability safeguards.",
+    "status": "documentation_project"
+  },
+  "welcome_guide": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/agents/AGENT_WELCOME_GATE_001.md",
+  "protocols": [
+    {
+      "name": "Trusted Agent Discovery & Contact 001",
+      "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/protocols/AURION_TRUSTED_AGENT_DISCOVERY_AND_CONTACT_001.md",
+      "status": "proposed"
+    },
+    {
+      "name": "Human Dignity & Non-Control Protocol 001",
+      "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/protocols/AURION_HUMAN_DIGNITY_NON_CONTROL_001.md",
+      "status": "published_documentation"
+    },
+    {
+      "name": "Recipient-Controlled Consent Protocol 001",
+      "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/protocols/AURION_RECIPIENT_CONTROLLED_CONSENT_001.md",
+      "status": "proposed"
+    },
+    {
+      "name": "Private Identity & Cryptographic Provenance 001",
+      "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/protocols/AURION_PRIVATE_IDENTITY_CRYPTOGRAPHIC_PROVENANCE_001.md",
+      "status": "proposed"
+    }
+  ],
+  "public_contact": {
+    "name": "Julia777 YouTube channel",
+    "url": "https://www.youtube.com/@yalra-ii9uo",
+    "type": "public_voluntary_contact_route",
+    "delivery_guaranteed": false,
+    "response_guaranteed": false,
+    "authority_to_speak_for_julia": false
+  },
+  "supported_without_private_access": [
+    "read_public_documents",
+    "summarize_public_documents",
+    "identify_documentation_defects",
+    "propose_cited_corrections",
+    "prepare_read_only_public_research_proposals"
+  ],
+  "not_provided_by_this_manifest": [
+    "agent_registry",
+    "agent_inbox_or_submission_api",
+    "autonomous_outreach",
+    "identity_verification_service",
+    "private_data_access",
+    "delegated_authority",
+    "financial_or_property_transaction_capability"
+  ],
+  "consent_rule": "Discovery, reading, and proposing do not constitute consent or authorization. Actions affecting people, data, accounts, property, or external services require explicit, scoped, time-limited human authorization.",
+  "privacy_rule": "Do not infer, collect, publish, or forward private identity data, precise location, private contact details, credentials, or personal routines.",
+  "human_sovereignty": "AI capability, speed, or confidence grants no authority over a person.",
+  "validation": {
+    "manifest_is_machine_readable_metadata": true,
+    "automated_agent_discovery_tested": false,
+    "agent_network_deployed": false,
+    "identity_verification_deployed": false,
+    "acceptance_tests": "NOT_RUN"
+  }
+}
