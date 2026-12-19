@@ -231,3 +231,11 @@ Read the principles, inspect the evidence, challenge assumptions, and propose im
 - [JULION Multilingual Access 001](docs/JULION_MULTILINGUAL_ACCESS_001.md) — English/Russian full specifications and German, Spanish, French public summaries.
 
 JULION is a design-stage human-centred AI companion and learning system. Its core requirements include human agency, scoped consent, privacy, honest AI identity, provenance, non-domination, and explicit authorization for external actions. No deployed JULION agent or service is claimed.
+
+
+## Data validation and conformance
+
+- [AURION Data Validation & Conformance Tests 001 — English](docs/AURION_DATA_VALIDATION_CONFORMANCE_TESTS_001.md)
+- [Проверка данных и соответствия AURION 001 — русский](docs/AURION_DATA_VALIDATION_CONFORMANCE_TESTS_001_RU.md)
+
+Current status: test specification only (Gate A). No executable validator or automated test results are claimed.
