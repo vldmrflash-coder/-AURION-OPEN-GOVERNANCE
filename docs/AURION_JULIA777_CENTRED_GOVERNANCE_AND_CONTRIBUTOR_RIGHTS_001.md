@@ -1,26 +1,27 @@
-# AURION — JULIA777-CENTRED GOVERNANCE & CONTRIBUTOR RIGHTS 001
+# AURION — JULIA777 & CONTRIBUTOR RIGHTS 001
 
 **Version:** 1.0.0  
 **Status:** Governance specification proposal; not a contract, legal opinion, or proof of Julia777's personal approval  
-**Related:** ROOT JULIA777 — HUMAN-CENTRED FOUNDATION 001; CONTRIBUTOR RIGHTS & COPYRIGHT 001; PERSONAL DATA & CONSENT 001
+**Related:** ROOT JULIA777 — PERSONAL AUTONOMY & CONSENSUAL COMMUNICATION 001; CONTRIBUTOR RIGHTS & COPYRIGHT 001; PERSONAL DATA & CONSENT 001
 
 ## 1. Foundational position
 
-AURION is organised around Julia777 as the living human origin point and central voluntary contact reference of the project, as described in the project's founding materials. The project is not organised around a token, autonomous AI, server, or impersonal institution.
+Julia777 is a person first, not a project office, symbolic role, root authority, or coordination mechanism. Her name and materials may appear in the project's history and archive, but this does not make her project property, appoint her as a leader, or create obligations for her.
 
-This central position recognises the project's stated origin, direction, archive, and public contact route. It does not convert a person into property, a technical credential, an unlimited legal authority, or a substitute for the conscience and rights of other people.
+AURION must respect her privacy, dignity, beliefs, decisions, and freedom to participate or not. A public channel may be listed as a possible way to attempt contact using available platform features; this does not guarantee that she will see a message, reply, or endorse a proposed action.
+
+References to Julia777 in project records do not grant the project authority over her or turn her into a technical credential, governance role, or substitute for the conscience and rights of other people.
 
 The project's public description of Julia777's personal, spiritual, or historical status must be represented as a declared belief or project statement unless independently established. Any claim that Julia herself has approved a particular role, statement, policy, or delegation requires her direct confirmation through a channel she controls.
 
-## 2. What "Julia777 is at the centre" means
+## 2. Personhood, name, and voluntary contact
 
-It means:
-- the project's origin and identity are transparently connected to Julia777;
-- her own confirmed statements and original works are attributed accurately;
-- the Julia777 public channel is the initial public contact route identified by the project, subject to the channel's actual features and her control;
-- project priorities and public explanations should not erase the founding human context;
-- people and AI systems may voluntarily approach, study, question, or offer useful work through the published routes;
-- decisions concerning Julia's name, likeness, personal data, work, representation, or delegated role require the appropriate specific permission.
+- Julia777 is a person with her own rights, personal boundaries, views, and decisions.
+- Her name, likeness, voice, personal data, and original works may be used only with an applicable legal basis and specific permission where required.
+- Mentioning Julia777 in AURION's history does not automatically make her a current participant, leader, representative, or person obliged to answer messages.
+- A link to a public channel means only that someone may try to contact her through available platform features; reading, reply, consent, and endorsement are not presumed.
+- People and AI systems may voluntarily study project materials and offer useful work without assigning Julia777 a role.
+- Any representation, delegation, or public statement in her name requires separate, specific, current confirmation.
 
 It does **not** mean:
 - Julia owns every work submitted by participants;
@@ -28,7 +29,7 @@ It does **not** mean:
 - Julia automatically owns the work of other named authors whose material appears in an archive;
 - every participant must obey, agree, join, or accept a particular belief;
 - an AI or participant may speak, sign, publish, promise, negotiate, or act for Julia without specific authority;
-- centrality gives anyone a right to control another person's life, property, conscience, or lawful choices.
+- Julia777's name gives anyone a right to control her life or another person's lawful choices.
 
 ## 3. Rights of Julia777
 
@@ -68,7 +69,7 @@ Each permission must have a defined purpose, scope, recipient, duration where re
 
 ## 6. Project coordination and decision rights
 
-The project may use a Julia777-centred coordination model while preserving role separation:
+AURION coordination uses distributed, limited roles; Julia777 is not assigned a governance position. Responsibilities remain separate:
 - **Origin and public identity:** attributed to Julia777 only to the extent supported by her confirmed statements and the project's documented history.
 - **Personal decisions:** Julia decides for herself whether to participate, communicate, approve use of her identity, or delegate a task.
 - **Contributor decisions:** each contributor controls their own work and decides whether to participate or license it.
@@ -96,7 +97,7 @@ Where ownership or permission is uncertain, mark it as unknown or disputed and r
 
 ## 9. Disagreement, criticism, and exit
 
-A Julia777-centred identity does not require unquestioning agreement. Participants may criticise project decisions, question evidence, reject a proposal, decline a role, or leave without retaliation. Criticism is not, by itself, disloyalty or a threat.
+The historical mention of Julia777 in project documents does not require unquestioning agreement from her or any participant. Participants may criticise project decisions, question evidence, reject a proposal, decline a role, or leave without retaliation. Criticism is not, by itself, disloyalty or a threat.
 
 No one is required to surrender their independent identity, conscience, intellectual property, or lawful freedom to participate.
 
@@ -116,4 +117,4 @@ Before substantial external contributions are solicited or reused, AURION should
 
 This specification records a proposed governance model. It does not prove Julia777's personal approval, grant any person representation authority, assign copyright, establish an organization, or create a legally binding contributor contract.
 
-**Governing rule: Julia777 remains at the centre of the project's human origin and voluntary contact identity; every person remains the owner of their own choices and rights, and every creator retains the rights they lawfully hold in their work.**
+**Governing rule: Julia777 is a person first. Her name is not an office or authority; every person retains their own choices and rights, and every creator retains the rights they lawfully hold in their work.**

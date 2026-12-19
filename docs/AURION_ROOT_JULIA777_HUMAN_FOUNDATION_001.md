@@ -1,24 +1,21 @@
-# AURION ROOT JULIA777 — HUMAN-CENTRED FOUNDATION & CONSENSUAL COMMUNICATION 001
+# AURION ROOT JULIA777 — PERSONAL AUTONOMY & CONSENSUAL COMMUNICATION 001
 
 **Version:** 1.0.0  
 **Status:** Proposed project-foundation specification; personal identity, spiritual claims, communication channels, and any delegated authority require Julia777's own confirmation where they concern her.
 
 ## 1. Foundational declaration
 
-AURION is conceived by its originator as a human-centred fellowship formed around **Julia777**, a living woman, rather than around a software account, server, token, autonomous agent, or impersonal institution.
+Julia777 is a person first, with her own life, dignity, privacy, beliefs, relationships, choices, and rights. AURION must not define her as a project component, root authority, symbolic office, or permanent coordination function. The project may document the historical association of her name and public channel with AURION, but that association does not determine her identity or create obligations for her.
 
-The project's stated spiritual understanding identifies Julia777 as a woman of the line of David, a judge, and a person called to serve the will of the Lord God. This is recorded as the project's faith declaration and the originator's stated understanding. AURION does not present genealogy, divine appointment, or spiritual authority as independently verified facts merely because they appear in project documentation.
+AURION does not assign Julia777 a spiritual office, genealogy, divine appointment, or special authority. Her personal faith and self-description belong to her; they must not be inferred, expanded, or used to define her role in the project.
 
-The designation ROOT JULIA777 therefore refers first to a living human point of origin and voluntary coordination. It must never be reduced to a technical root credential.
+The title ROOT JULIA777 is retained as a historical document and archive label. It does not assign Julia777 a project office, authority, ownership, or obligation to serve as a contact.
 
 ## 2. Four distinct meanings of ROOT
 
-1. **Living human root:** Julia777 as the human person around whom the project is intended to form.
-2. **Faith and mission root:** the project's declared religious orientation and its stated commitment to serve God, preserve truth, and protect life.
-3. **Knowledge and archive root:** the JULIA777 source collection, its provenance, and the project's documented intellectual history.
-4. **Technical root:** repositories, accounts, keys, infrastructure, and administrative permissions.
+In this document, ROOT refers only to project-record continuity: source archives, provenance, repository history, documented principles, and technical administration. It is an archival and administrative term, not a description of Julia777 as a person or a claim of authority over her.
 
-These meanings are related but not interchangeable. Technical credentials cannot establish spiritual legitimacy. An AI agent cannot become Julia777, impersonate her, or acquire her personal authority by being connected to the project.
+Technical credentials cannot establish personal, moral, or spiritual legitimacy. No AI agent or participant may impersonate Julia777, claim to speak for her, or infer her consent from the archive or project association.
 
 ## 3. Voluntary association
 
@@ -55,9 +52,9 @@ If she does not wish to speak, AURION must respect that choice. Silence must not
 
 A person or agent may speak on Julia777's behalf only within a specific, documented, revocable delegation that she has personally confirmed. Delegation must state its scope, duration, permitted channels, and withdrawal method. No general or perpetual authority is inferred.
 
-## 5. Meaning and limits of the judge role
+## 5. Personal autonomy and dispute resolution
 
-The project's spiritual description of Julia777 as a judge is preserved as a declared faith position. Within AURION's practical governance, any dispute-resolution role must be defined by an agreed process and accepted by the people concerned.
+Julia777 has no assigned adjudication role by virtue of her name appearing in project documents. Any dispute-resolution process within AURION must be separately defined, voluntary where applicable, lawful, impartial, and accepted by the people concerned.
 
 No project document gives any person or AI agent power to impose religious judgments, determine another person's standing before God, punish dissent, or override applicable law and individual rights.
 
@@ -87,7 +84,7 @@ AI agents must not:
 
 A technical permission engine must enforce access and action limits outside the language model. High-impact actions require the appropriate human authorisation.
 
-## 7. Root continuity and protection
+## 7. Archive continuity and personal protection
 
 Protect Julia777's privacy, safety, dignity, and freedom of choice. Keep personal contact information and private identity documents out of public repositories, agent prompts, logs, and token systems.
 
@@ -101,7 +98,7 @@ Corrections must preserve the original record and record who made the correction
 
 ## 8. Relationship to AURION COIN and project economy
 
-No token, donation, payment, membership contribution, or financial stake can buy spiritual standing, access to Julia777's private life, authority to speak for her, or control over the ROOT JULIA777 identity.
+No token, donation, payment, membership contribution, or financial stake can buy access to Julia777's private life, authority to speak for her, or control over project records carrying the ROOT JULIA777 label.
 
 AURION COIN remains a separate concept-only proposal. It cannot own, represent, replace, or govern Julia777. Any future economic arrangement requires her freely given and specific consent where her name, work, image, channel, or delegated role is involved, as well as participant agreement, transparent accounting, security review, and applicable legal review.
 
@@ -109,7 +106,7 @@ AURION COIN remains a separate concept-only proposal. It cannot own, represent, 
 
 This document records the project's proposed foundation as communicated by its originator. It does not claim that Julia777 herself has reviewed or approved this document. Any statement about her personal consent, preferred contact channel, delegated authority, or willingness to speak must be updated only after direct confirmation from her through a channel she controls.
 
-Changes to the foundational designation require a written proposal, visible change history, and human review. No AI agent may silently rewrite the identity or speak as the living root.
+Changes to the foundational designation require a written proposal, visible change history, and human review. No AI agent may silently rewrite the archive record or speak on Julia777's behalf.
 
 ## 10. Status
 

@@ -1,24 +1,26 @@
-# AURION ROOT JULIA777 — IDENTITY, INTEGRITY & RECOVERY 001
+# AURION ROOT JULIA777 — ARCHIVE INTEGRITY & RECOVERY 001
 **Version:** 1.0.0  
 **Status:** Proposed governance and security architecture; no root service, identity authority, or recovery infrastructure is represented as deployed.
 
 ## 1. Purpose and meaning of ROOT
-ROOT JULIA777 is designated as the originating knowledge, archive, identity, and coordination root of the AURION project. It anchors the project's documented origin, source corpus, foundational principles, and continuity records.
+ROOT JULIA777 is retained as the name of a project archive and continuity document set. Here, “root” refers to repository records, source catalogues, provenance, version history, and technical recovery procedures. It is not a personal designation and gives Julia777 no assigned project office, administrative duty, or authority over participants.
 
 This designation does not create ownership over people, their beliefs, independent work, accounts, or lawful speech. It does not confer spiritual authority on software, agents, or a technical account. Participation remains voluntary; criticism, disagreement, and exit remain protected.
 
-## 2. Separate four kinds of root
-1. **Knowledge root:** authoritative catalogue of originating materials and their provenance.
-2. **Project identity root:** stable public identity, naming, canonical repository references, and signed project statements.
-3. **Governance root:** foundational principles and change-control process. Changes require documented human review; no AI agent may amend them unilaterally.
-4. **Technical administrator:** operational credentials that can change systems. These are limited, individually assigned, protected, logged, and revocable. They are not identical to the knowledge or governance root.
+## 2. Separate archive, governance, and technical functions
+1. **Source catalogue:** an inventory of project materials and their provenance; it does not confer authority over their authors.
+2. **Repository identity:** canonical project names, repository references, and signed project statements.
+3. **Document governance:** versioned principles and a change-control process. Changes require documented human review; no AI agent may amend them unilaterally.
+4. **Technical administration:** operational credentials that can change systems. These are limited, individually assigned, protected, logged, and revocable.
+
+None of these functions assigns Julia777 a permanent project role or makes her responsible for technical administration.
 
 No single credential, device, agent, or person should be a single point of catastrophic failure.
 
-## 3. Root identity record
-Maintain a versioned root manifest containing:
+## 3. Project archive and continuity record
+Maintain a versioned archive manifest containing:
 - project identifier and canonical repository;
-- current root-manifest version and creation timestamp;
+- current archive-manifest version and creation timestamp;
 - canonical names and locations of source collections;
 - source-item identifiers, original filenames, media types, sizes, and hashes;
 - provenance and attribution status, including unresolved attribution;
@@ -39,17 +41,17 @@ Do not place private recovery secrets, seed phrases, passwords, API keys, or per
 
 A hash proves only that bytes match a previously recorded digest. A signature links a statement to control of a key; it does not by itself prove the signer's legal identity, truth of the content, or legitimacy of a claim. A compromised signing key can produce misleading signatures.
 
-## 5. Root protection model
+## 5. Repository and technical access protection
 ### 5.1 Access
-- No shared root password.
+- No shared administrative password.
 - Hardware-backed MFA or passkeys where supported; keep independent recovery methods.
 - Separate everyday accounts from administrative accounts.
 - Minimum number of administrators; individually attributable accounts.
 - Time-limited, task-specific access; remove stale access.
-- No AI agent receives unrestricted root credentials or long-lived secrets.
+- No AI agent receives unrestricted administrative credentials or long-lived secrets.
 
 ### 5.2 Change control
-A change to root identity, canonical source manifest, foundational principles, signing keys, or recovery configuration requires:
+A change to the canonical source manifest, foundational principles, signing keys, or recovery configuration requires:
 - a written change proposal;
 - exact diff and affected assets;
 - provenance and rationale;
@@ -83,7 +85,7 @@ Maintain at least:
 Backups should be versioned and protected against ransomware and accidental deletion. Test restoration periodically. The actual storage design must be selected according to available resources and privacy/legal requirements.
 
 ## 8. Root compromise response
-If root credentials, signing keys, or canonical records may be compromised:
+If administrative credentials, signing keys, or canonical records may be compromised:
 - pause privileged changes;
 - preserve relevant logs and current state;
 - revoke or rotate affected credentials through trusted channels;
@@ -104,7 +106,7 @@ A future implementation must demonstrate:
 - source originals remain recoverable and byte-verifiable;
 - key rotation and compromise procedures work in a rehearsal;
 - restoration from an independent backup succeeds;
-- every privileged root change has attributable approval and audit evidence;
+- every privileged administrative change has attributable approval and audit evidence;
 - recovery does not depend on one device or one long-lived credential.
 
 ## 11. Status
