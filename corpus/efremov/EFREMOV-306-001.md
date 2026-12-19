@@ -8,17 +8,17 @@ content_class: AUTHORED_ESSAY_OR_ARTICLE
 source_date_as_displayed: "ПОСЛЕДНЕЕ ВРЕМЯ·6 Oct 2019"
 source_url_as_preserved: "https://m.vk.ru/@totalrecall2019-poznaem-imya-nepriyazn-satany-diyavola-kak-zovut-po-imeni-ne"
 source_document: "TotalRecall2019_306_statey_polnye_teksty.docx"
-source_extraction: "Paragraph text extracted from article section 001; paragraph boundaries retained where represented in the DOCX."
-editorial_status: "SOURCE TRANSCRIPTION — not fact-checked; authorial claims remain attributed to the author."
+source_extraction: "Working transcription reconstructed from the extracted DOCX section; not yet reconciled line-by-line against the raw EPUB XHTML."
+editorial_status: "WORKING TRANSCRIPTION — incomplete source reconciliation; not a certified verbatim master."
 ---
 
 # Познаем имя неприязнь-сатаны-диявола. Как зовут по имени неприязнь-сатану-диявола и что оно значит?
 
-> **Архивная публикация.** Текст ниже сохраняет авторскую позицию и формулировки в том виде, в каком они извлечены из архивного DOCX. Публикация не означает, что содержащиеся в статье исторические, научные, медицинские, языковые или богословские утверждения независимо подтверждены. Комментарии и фактологическая проверка должны размещаться отдельно и не подменять оригинал.
+> **Рабочая архивная копия, не финальный мастер-текст.** Этот файл создан как первый технический образец импорта из DOCX. Некоторые элементы форматирования, ссылки и фрагменты могли быть нормализованы или пропущены при ручной сборке. До сверки с исходным XHTML его нельзя считать полной дословной публикацией. Авторские утверждения не являются независимой фактологической проверкой; комментарии и анализ должны храниться отдельно.
 
 **Источник в архиве:** `TotalRecall2019_306_statey_polnye_teksty.docx`, раздел «Статья 001».  
 **Дата, отображённая в источнике:** ПОСЛЕДНЕЕ ВРЕМЯ·6 Oct 2019  
-**Ссылка, сохранённая в документе:** https://m.vk.ru/@totalrecall2019-poznaem-imya-nepriyazn-satany-diyavola-kak-zovut-po-imeni-ne
+**Ссылка, сохранённая в DOCX:** URL обрезан в извлечённой копии; требуется сверка с исходным EPUB/XHTML или оригинальной страницей VK.
 
 ---
 
