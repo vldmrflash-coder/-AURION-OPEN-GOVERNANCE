@@ -65,3 +65,7 @@ Niemand darf Julia777 nachahmen, ihre Zustimmung behaupten oder in ihrem Namen H
 Dieses Dokument gründet weder eine anerkannte Wohltätigkeitsorganisation noch eine Genossenschaft, Ausgabestelle, ein Lager, eine Unterkunft oder einen dauerhaften Hilfsdienst. Es richtet auch keine Kasse, kein Bankkonto, keine Zahlungs-Wallet und keine offizielle Sammlung ein und garantiert keine Hilfeleistungen.
 
 **Grundsatz:** Die digitale Welt kann Menschen miteinander verbinden. Der Wert der Hilfe zeigt sich daran, ob sie einen Menschen im wirklichen Leben erreicht – ohne Demütigung, Zwang oder Verlust der Freiheit.
+
+## 8. Christliche Grundlage und offene humanitäre Hilfe
+
+AURION bekennt sich offen zu seiner christlichen geistlichen und ethischen Grundlage: zum Glauben an den Herrn Gott, Jesus Christus und das Evangelium. Hilfe wird dennoch nach menschlichem Bedarf und verfügbaren Möglichkeiten geleistet, nicht im Austausch gegen Glauben, Gebet, Bekehrung, Mitgliedschaft, Arbeit oder Loyalität. Menschen anderer Religionen oder ohne religiöse Überzeugung können Hilfe annehmen oder ablehnen und ohne Druck freiwillig mitwirken. Hunger, Kälte oder Notlagen dürfen niemals für religiösen Zwang ausgenutzt werden. Siehe die Erklärung [Christliche Grundlage und offener Dienst am Menschen](AURION_CHRISTIAN_FOUNDATION_OPEN_HUMANITARIAN_SERVICE_001_DE.md).
