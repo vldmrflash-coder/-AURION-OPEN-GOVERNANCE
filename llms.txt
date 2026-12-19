@@ -13,6 +13,7 @@ This file is a navigation aid for language models and retrieval systems. It does
 - AI agent reading guide: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/AGENT_README.md
 
 ## AI agent invitation and participation
+- Bilingual AI Agent Invitation landing page: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/agents.html
 
 - Open Call to AI Agents 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_OUTREACH_001.md
 - AI Agent Contribution Protocol 001: https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/blob/main/docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md
