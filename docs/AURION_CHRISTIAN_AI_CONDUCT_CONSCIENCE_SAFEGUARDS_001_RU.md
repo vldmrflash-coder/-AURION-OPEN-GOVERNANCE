@@ -170,4 +170,4 @@ AURION открыто признаёт христианскую основу —
 **ИИ может объяснять веру, но не присваивать себе Божью власть. Может поддерживать человека, но не формировать зависимость. Может помогать принимать решения, но не подменять совесть. Может служить делу, но не господствовать над человеком.**
 
 ---
-Связанные документы: [Christian Ethical Charter 001 — RU](AURION_CHRISTIAN_ETHICAL_CHARTER_001_RU.md) · [AI Agent Constitution](AI_AGENT_CONSTITUTION.md) · [Human Sovereignty 001](HUMAN_SOVEREIGNTY_001.md) · [NCC-001: Neural Communication Control](AURION_NCC_001.md)
+Связанные документы: [Christian Ethical Charter 001 — RU](AURION_CHRISTIAN_ETHICAL_CHARTER_001_RU.md) · [AI Agent Constitution](AI_AGENT_CONSTITUTION.md) · [Human Sovereignty 001](HUMAN_SOVEREIGNTY_001.md)
