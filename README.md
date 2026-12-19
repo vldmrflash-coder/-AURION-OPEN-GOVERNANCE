@@ -88,6 +88,8 @@ The channel is the initial contact route; it does not imply that Julia has read,
 
 - [Criticism and review protocol](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
 - [Evidence and claim standard](docs/EVIDENCE_AND_CLAIM_STANDARD.md)
+- [Operational Readiness & Release Gates 001](docs/AURION_OPERATIONAL_READINESS_AND_RELEASE_GATES_001.md) — maturity states, release gates, baseline acceptance tests, suspension, and re-approval.
+- [Verified Contributor Task Backlog 001](docs/AURION_VERIFIED_CONTRIBUTOR_TASK_BACKLOG_001.md) — bounded voluntary tasks with deliverables and acceptance conditions.
 - [AI Agent Constitution](docs/AI_AGENT_CONSTITUTION.md)
 - [Independent review framework](docs/INDEPENDENT_REVIEW_FRAMEWORK.md)
 - [Decision and disagreement records](docs/DECISION_AND_DISAGREEMENT_RECORD.md)
