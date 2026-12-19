@@ -35,6 +35,27 @@ section{margin-top:58px}.section-intro{max-width:800px;color:var(--muted)}.grid{
 .artel-flow div{padding:14px;border:1px solid #435b7b;border-radius:14px;background:#0b1930;color:#dce9f8}
 .artel-flow b{display:block;color:#9ce7e5;margin-bottom:4px}
 
+
+/* CINEMATIC CONTRAST 001 — dramatic but readable, mobile-first */
+.hero{min-height:clamp(520px,72vh,760px);padding:clamp(30px,6.5vw,88px);border:1px solid #8ca6c7;border-radius:26px;background-image:linear-gradient(90deg,#020817f7 0%,#041126e8 34%,#06142b9c 60%,#06142b22 100%),linear-gradient(0deg,#020817c9 0%,transparent 42%),url('./docs/assets/aurion-galaxy.svg?v=aurion-cinematic-001');background-position:center,center,right center;background-size:cover,cover,cover;box-shadow:0 32px 100px #000d,0 0 0 1px #e4c78b22,0 0 65px #4ba8df20;isolation:isolate}
+.hero:after{width:min(60vw,690px);right:-5%;top:-9%;background:radial-gradient(circle at 42% 42%,#fffde8 0 1%,#f3d19a 2%,#c2a0ed 5%,#4bb7e5 12%,#1a477e 24%,#07132900 68%);filter:drop-shadow(0 0 60px #69cfffaa);opacity:1}
+.hero:before{right:1%;top:12%;width:min(51vw,570px);border:1px solid #d5eaff88;box-shadow:0 0 0 18px #9acfff12,0 0 0 48px #9acfff0b,0 0 0 90px #9acfff08;filter:drop-shadow(0 0 18px #6ac8ff66)}
+.hero .eyebrow{display:inline-block;padding:7px 12px;border:1px solid #83e5ed77;border-radius:999px;background:#031326b8;box-shadow:0 0 24px #48c8e522;text-shadow:0 1px 8px #000}
+.hero h1{max-width:780px;color:#fff8e9;text-shadow:0 3px 28px #000,0 0 42px #79baff33;letter-spacing:-.045em}
+.hero .lead{max-width:700px;color:#e5efff;text-shadow:0 2px 14px #000;line-height:1.62}
+.hero .notice{background:linear-gradient(100deg,#07172be8,#10253bd9);border:1px solid #d3b47a88;border-left:4px solid var(--gold);box-shadow:0 14px 40px #0008;backdrop-filter:blur(10px)}
+.hero .btn{box-shadow:0 8px 28px #53cde555,0 0 0 1px #fff3 inset}
+.hero .btn.secondary{background:#07162bdc;border-color:#a9c8ef99;backdrop-filter:blur(8px)}
+.chronicle-panorama{max-height:clamp(260px,42vw,480px);border:1px solid #bca06e;border-radius:22px;box-shadow:0 24px 70px #000b,0 0 45px #5aa8d533;filter:saturate(1.16) contrast(1.08)}
+.vision-card{min-height:clamp(240px,27vw,330px);border-color:#9bb2d0;box-shadow:0 18px 48px #0009,0 0 24px #72caff13;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.vision-card:hover{transform:translateY(-4px);border-color:#f0d39a;box-shadow:0 25px 60px #000b,0 0 34px #72caff28}
+.vision-card:before{filter:saturate(1.28) contrast(1.12)}
+.vision-card:after{background:linear-gradient(0deg,#020713 0%,#030b1bdc 34%,#06152b66 70%,#07152b08 100%)}
+.vision-card h3{font-size:clamp(1.18rem,2vw,1.42rem);text-shadow:0 3px 18px #000,0 1px 3px #000}
+.vision-card p{color:#e4edfa;text-shadow:0 2px 9px #000}
+@media(max-width:650px){.hero{min-height:560px;padding:28px 22px;background-position:center,center,62% center;border-radius:19px}.hero:after{width:105vw;right:-44%;top:12%;opacity:.72}.hero:before{width:90vw;right:-25%;top:22%;opacity:.5}.hero .lead{max-width:100%}.chronicle-panorama{max-height:260px;border-radius:15px}.vision-card{min-height:220px}}
+@media(prefers-reduced-motion:reduce){.vision-card{transition:none}.vision-card:hover{transform:none}}
+
 @media(max-width:650px){.top{min-height:66px}.brand small{display:block;font-size:.62rem}.hero{min-height:440px;border-radius:20px}.hero:after{width:85vw;right:-30%;top:12%;opacity:.65}.hero:before{width:75vw;right:-20%;top:24%}.actions .btn{width:100%}.card{min-height:160px}}
 @media(prefers-reduced-motion:no-preference){.hero:after{animation:glow 14s ease-in-out infinite alternate}@keyframes glow{from{transform:scale(.97);filter:drop-shadow(0 0 35px #52c7f588)}to{transform:scale(1.04);filter:drop-shadow(0 0 65px #52c7f5bb)}}}
 
