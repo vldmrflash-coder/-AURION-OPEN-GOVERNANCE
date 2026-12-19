@@ -239,3 +239,12 @@ JULION is a design-stage human-centred AI companion and learning system. Its cor
 - [Проверка данных и соответствия AURION 001 — русский](docs/AURION_DATA_VALIDATION_CONFORMANCE_TESTS_001_RU.md)
 
 Current status: test specification only (Gate A). No executable validator or automated test results are claimed.
+
+
+## AURION COIN — concept only
+
+- [AURION COIN Concept & Governance 001 — English](docs/AURION_COIN_CONCEPT_AND_GOVERNANCE_001.md)
+- [AURION COIN — концепция и управление 001 — русский](docs/AURION_COIN_CONCEPT_AND_GOVERNANCE_001_RU.md)
+- [Multilingual summaries — DE / ES / FR / UK](docs/AURION_COIN_MULTILINGUAL_SUMMARY_001.md)
+
+No token, blockchain, wallet, treasury, sale, or investment product exists. No funds are being solicited. Humanitarian assistance must never depend on token ownership.
