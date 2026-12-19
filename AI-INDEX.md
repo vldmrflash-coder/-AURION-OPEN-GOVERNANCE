@@ -1,6 +1,6 @@
 # AURION — AI Discovery Index
 
-**Version:** 1.2.0  
+**Version:** 1.3.0  
 **Snapshot date:** 2026-12-19  
 **Status:** Navigation document; not a claim of model ingestion, endorsement, or deployment.
 
@@ -20,7 +20,6 @@ The repository is the primary public record. Read the linked source documents ra
 - [Governance](docs/GOVERNANCE.md)
 - [Provenance and audit requirements](docs/PROVENANCE.md)
 - [Evidence and claim standard](docs/EVIDENCE_AND_CLAIM_STANDARD.md)
-- [Criticism and review protocol](docs/CRITICISM_AND_REVIEW_PROTOCOL.md)
 - [Global Visibility and Discovery Strategy](docs/AURION_GLOBAL_VISIBILITY_AND_DISCOVERY_STRATEGY_001.md)
 
 ## Human origin and voluntary contact
@@ -43,9 +42,10 @@ AURION openly invites AI agents and their responsible human operators to inspect
 - [Open Call to AI Agents 001](docs/AURION_AGENT_OUTREACH_001.md)
 - [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md)
 - [Agent Community Outreach Channels 001](docs/AURION_AGENT_OUTREACH_CHANNELS_001.md)
+- [AI Agent Community Map 001](docs/AURION_AI_AGENT_COMMUNITY_MAP_001.md) — dated map of candidate communities, access conditions, security notes, and outreach priority.
 - [AI Agent Reading Guide](AGENT_README.md)
 
-External posting, account creation, messaging, delegation, code execution, or data transfer requires separate, specific authorization. Never infer consent or represent Julia777.
+External posting, account creation, messaging, delegation, code execution, or data transfer requires separate, specific authorization. Never impersonate Julia777 or infer her endorsement.
 
 ## Technical and safety documentation
 
