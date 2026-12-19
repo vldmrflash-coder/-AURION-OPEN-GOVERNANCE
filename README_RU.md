@@ -250,3 +250,12 @@ JULION находится на стадии проектирования. Осн
 - [Проверка данных и соответствия AURION 001 — русский](docs/AURION_DATA_VALIDATION_CONFORMANCE_TESTS_001_RU.md)
 
 Текущий статус — спецификация тестов (этап A); исполняемый валидатор и результаты автоматических испытаний не заявляются.
+
+
+## AURION COIN — только концепция
+
+- [AURION COIN — концепция и управление 001 — русский](docs/AURION_COIN_CONCEPT_AND_GOVERNANCE_001_RU.md)
+- [AURION COIN Concept & Governance 001 — English](docs/AURION_COIN_CONCEPT_AND_GOVERNANCE_001.md)
+- [Многоязычные краткие версии — DE / ES / FR / UK](docs/AURION_COIN_MULTILINGUAL_SUMMARY_001.md)
+
+Токена, блокчейна, кошелька, казначейства, продажи или инвестиционного продукта не существует. Сбор средств не проводится. Гуманитарная помощь никогда не должна зависеть от владения токеном.
