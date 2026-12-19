@@ -112,6 +112,7 @@ The channel is the initial contact route; it does not imply that Julia has read,
 
 - [Author-centered research framework](docs/EFREMOV_AUTHOR_RESEARCH_FRAMEWORK.md)
 - [306-item corpus structure and inspection findings](docs/EFREMOV_306_CORPUS_STRUCTURE.md)
+- [306-item corpus provenance, attribution, and import status](docs/EFREMOV_306_CORPUS_PROVENANCE_IMPORT_STATUS_001.md) — verified file counts and hashes, distinction between 278 article records and 28 text editions, authorship checks, and public redistribution gate.
 - [Machine-readable 306-item article catalog](data/EFREMOV_306_ARTICLE_CATALOG.csv)
 - [Claim analysis and verification standard](docs/EFREMOV_CLAIM_ANALYSIS_STANDARD.md)
 - [Source-faithful dossiers for articles 001–003](docs/EFREMOV_ARTICLE_DOSSIERS_001_003.md)
