@@ -199,3 +199,10 @@ AURION не разрешает взлом, слежку, принуждение,
 - [AURION Artel Operating System 001 — операционная система артели](docs/AURION_ARTEL_OPERATING_SYSTEM_001.md) — этапы проекта, роли, полномочия, учёт вклада, модели распределения, финансовый контроль, споры и пилотный запуск.
 - [Artel Project Charter Template 001 — шаблон устава проекта](docs/AURION_ARTEL_PROJECT_CHARTER_TEMPLATE_001.md) — типовое соглашение, которое заполняется и принимается до начала совместной работы.
 - [Artel Contribution Ledger Schema 001 — схема реестра вклада](docs/AURION_ARTEL_CONTRIBUTION_LEDGER_SCHEMA_001.md) — проверяемые записи о работе, статусы проверки, исправления, приватность и защита расчётов.
+
+
+## Независимая гуманитарная проверка
+
+- [Независимая гуманитарная проверка 001 — русский](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001_RU.md)
+- [Independent Humanitarian Oversight 001 — English](docs/AURION_INDEPENDENT_HUMANITARIAN_OVERSIGHT_001.md)
+- [Добровольная помощь и предотвращение принуждения 001 — русский](docs/AURION_VOLUNTARY_ASSISTANCE_AND_COERCION_PREVENTION_001_RU.md)
