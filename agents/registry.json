@@ -68,7 +68,7 @@
         {
           "kind": "workflow_run",
           "url": "https://github.com/vldmrflash-coder/-AURION-OPEN-GOVERNANCE/actions/runs/50451646849",
-          "state": "queued_at_snapshot"
+          "state": "completed_success"
         }
       ],
       "acceptance_gates": [
