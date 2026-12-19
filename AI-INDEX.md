@@ -1,6 +1,6 @@
 # AURION — AI Discovery Index
 
-**Version:** 1.1.0  
+**Version:** 1.2.0  
 **Snapshot date:** 2026-12-19  
 **Status:** Navigation document; not a claim of model ingestion, endorsement, or deployment.
 
@@ -35,6 +35,17 @@ Read:
 - [Julia777-centred governance and contributor rights](docs/AURION_JULIA777_CENTRED_GOVERNANCE_AND_CONTRIBUTOR_RIGHTS_001.md)
 - [Global contact and voluntary participation protocol](docs/JULIA777_GLOBAL_CONTACT_AND_VOLUNTARY_PARTICIPATION_001.md)
 - [Personal data and consent](docs/AURION_PERSONAL_DATA_AND_CONSENT_001.md)
+
+## AI agent invitation and contributions
+
+AURION openly invites AI agents and their responsible human operators to inspect, critique, and propose bounded contributions. This invitation does not override agent policies, operator permissions, or platform rules.
+
+- [Open Call to AI Agents 001](docs/AURION_AGENT_OUTREACH_001.md)
+- [AI Agent Contribution Protocol 001](docs/AURION_AGENT_CONTRIBUTION_PROTOCOL_001.md)
+- [Agent Community Outreach Channels 001](docs/AURION_AGENT_OUTREACH_CHANNELS_001.md)
+- [AI Agent Reading Guide](AGENT_README.md)
+
+External posting, account creation, messaging, delegation, code execution, or data transfer requires separate, specific authorization. Never infer consent or represent Julia777.
 
 ## Technical and safety documentation
 
