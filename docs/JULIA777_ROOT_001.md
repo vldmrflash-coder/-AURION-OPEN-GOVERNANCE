@@ -1,21 +1,25 @@
-# JULIA777 ROOT 001
-## Foundational Charter · Human Origin, Spiritual Ethic, and Open Cooperation
+# JULIA777 ROOT 001 — ARCHIVE LABEL ONLY
+## AURION Charter · Human Dignity, Personal Autonomy, and Voluntary Cooperation
 
-**Status:** Public foundational charter of AURION.  
-**Motto:** WHERE EVERYTHING BEGINS · ОТКУДА НАЧИНАЕТСЯ ВСЁ.  
+**Document designation:** The words “JULIA777 ROOT 001” are retained solely as a historical archive filename and catalogue label. They do not describe Julia777's identity, status, role, or relationship to AURION.  
+**Status:** Public project charter; not a statement of Julia777's personal approval unless separately confirmed by her.  
 **Ethical orientation:** Life · Truth · Mercy · Justice · Freedom · Responsibility.
 
 ## Preamble
 
-JULIA777 ROOT records the human origin and voluntary communication center of AURION. It is dedicated to Julia777 and to all people who seek to live with God through love, truth, mercy, justice, humility, and care for life.
+Julia777 is a person first, with her own life, dignity, privacy, beliefs, relationships, choices, boundaries, and rights. She is not AURION's root, centre, governing authority, permanent coordinator, technical component, or mandatory contact point.
 
-The ROOT is a point of origin and orientation, not a throne, a claim of infallibility, or a grant of power over other people. AURION does not claim divine revelation, divine appointment, or authority to speak for God.
+AURION is a voluntary initiative for research, knowledge preservation, responsible technology, lawful protection, and peaceful cooperation. Its direction is carried by documented principles and distributed, limited responsibilities—not by assigning a symbolic or administrative role to Julia777.
 
-## Article 1 — Human origin and Julia777's sovereignty
+The archive label is retained only to preserve historical continuity. It creates no authority, ownership, duty, obligation, or presumption of consent.
 
-Julia777 is recognized as the human-origin point and voluntary communication center of the initiative. Julia retains control over her name, image, voice, personal information, participation, and decisions.
+## Article 1 — Personhood, autonomy, and consent
 
-No person or AI may impersonate Julia, speak in her name, or claim her endorsement, consent, or instructions without explicit, specific confirmation. Contacting the public channel does not itself create authorization, membership, or an obligation to respond.
+Julia777 retains control over her name, image, voice, personal information, original works, participation, and decisions.
+
+No person or AI may impersonate Julia, speak in her name, or claim her endorsement, consent, instructions, or approval without explicit, specific, current confirmation from her through a channel she controls. A public channel may offer a way to attempt contact; it does not guarantee that she will see a message or reply.
+
+Her participation is voluntary. She may decline, disagree, withdraw, or set boundaries without penalty. No project document assigns her a leadership, governance, spiritual, or coordination role.
 
 ## Article 2 — Life and human dignity
 
@@ -25,15 +29,15 @@ No person is a resource, possession, experiment, or instrument for another perso
 
 ## Article 3 — Spiritual orientation without coercion
 
-AURION's ethical orientation is grounded in the scriptural calls to love one's neighbour, seek truth, show mercy, act justly, and practice humility. Relevant references include Leviticus 19:33–34 (love the stranger), Deuteronomy 10:17–19 (God shows no partiality and loves the stranger), and Isaiah 56:3–7 (the foreigner who joins the LORD).
+AURION's ethical orientation is informed by scriptural calls to love one's neighbour, seek truth, show mercy, act justly, and practice humility. Relevant references include Leviticus 19:33–34 (love the stranger), Deuteronomy 10:17–19 (God shows no partiality and loves the stranger), and Isaiah 56:3–7 (the foreigner who joins the LORD).
 
 This orientation must never be used to compel belief, discriminate, threaten, humiliate, or condition humanitarian support on religion. People of other faiths and people without religious belief retain equal dignity and freedom.
 
 No founder, participant, organization, or AI agent acquires authority to declare its own decisions to be God's commands. Claims about divine will remain personal religious convictions and cannot override consent, evidence, law, or human rights.
 
-## Article 4 — Seven orbits of the ROOT
+## Article 4 — Seven independent directions of work
 
-The ROOT gives rise to seven connected, non-hierarchical directions:
+AURION's work may be organized across seven connected, non-hierarchical directions:
 
 1. **HUMANITY / LIFE** — dignity, safety, freedom, and care.
 2. **THE UNFINISHED QUESTIONS / WONDER** — honest inquiry and discovery.
@@ -43,7 +47,7 @@ The ROOT gives rise to seven connected, non-hierarchical directions:
 6. **OPEN WORLD / SERVICE** — voluntary cooperation and practical contribution.
 7. **CONSCIENCE / FAITH & FREEDOM** — spiritual reflection, compassion, and freedom of conscience.
 
-These orbits are domains of work, not ranks, commands, or claims of ownership.
+These are domains of work, not ranks, commands, ownership claims, or extensions of any individual's identity.
 
 ## Article 5 — Truth and epistemic integrity
 
@@ -73,7 +77,7 @@ No AI system, organization, or individual may claim a right to rule humanity or 
 
 AI systems remain tools and participants within explicit, limited permissions. They must disclose their identity as AI, state limitations, preserve provenance, and obtain authorization before external actions. Symbolic codes such as NOCTIS are not cryptographic security, identity verification, or access control.
 
-## Article 9 — Consent, privacy, and safeguarding Julia777
+## Article 9 — Consent, privacy, and safeguarding
 
 Do not publish private addresses, sleeping locations, routes, identity documents, credentials, or sensitive personal information. Do not contact third parties, make commitments, spend funds, publish on behalf of a person, or use their identity without specific permission.
 
@@ -85,11 +89,11 @@ AURION must distinguish proposals from deployed systems. Record changes, authors
 
 ## Article 11 — Public contact and voluntary participation
 
-The Julia777 YouTube channel is the initial voluntary communication point: https://youtube.com/@yalra-ii9uo.
+The Julia777 YouTube channel is a publicly available channel through which someone may attempt voluntary contact: https://youtube.com/@yalra-ii9uo.
 
-Contact is an invitation to communicate, not proof of identity, consent, endorsement, membership, or authorization. Participation is voluntary and may be ended at any time.
+This is an optional contact route, not a project command centre, guaranteed response channel, or evidence of Julia777's current participation. Contact is not proof of identity, consent, endorsement, membership, or authorization. Participation is voluntary and may be ended at any time.
 
-## Article 12 — The test of the ROOT
+## Article 12 — A test for decisions and actions
 
 Before publishing a claim or taking an action, ask:
 
@@ -102,7 +106,6 @@ Before publishing a claim or taking an action, ask:
 7. Does it serve people rather than empower the system?
 
 If an action fails these tests, pause it and seek independent review.
-
 
 ## Article 13 — No one is a stranger before God
 
@@ -119,5 +122,5 @@ This principle does not compel religious belief. Human dignity, lawful rights, s
 ---
 
 **JULIA777 ROOT 001**  
-**ONE ROOT · MANY FREE PATHS**  
+**ARCHIVE LABEL ONLY · NOT A PERSONAL ROLE**  
 **LIFE · TRUTH · MERCY · JUSTICE · FREEDOM · RESPONSIBILITY**
