@@ -19,6 +19,7 @@ This repository is the public project record. It distinguishes:
 - [AURION — Start Here (English)](docs/AURION_DISCOVERY_START_HERE_001_EN.md) — concise public introduction.
 - [AI Discovery Index](AI-INDEX.md) — navigation to primary sources.
 - [AI Agent Reading Guide](AGENT_README.md) — safe reading, provenance, consent, and trust boundaries.
+- [AURION Agent Registry 001](docs/AURION_AGENT_REGISTRY_001.md) — agent identities, versions, permissions, maturity, evidence and status; machine-readable snapshot: `agents/registry.json`.
 - [Public Project Status](PROJECT_STATUS.md) — published vs proposed vs not deployed.
 - [LLM navigation file](llms.txt) — plain-text source map.
 
