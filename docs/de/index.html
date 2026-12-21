@@ -25,6 +25,45 @@ p,li{color:#dce5f3}.muted{color:var(--muted)}a{color:#a9d2ff;text-underline-offs
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-block;padding:11px 16px;border:1px solid #8296b8;border-radius:999px;text-decoration:none;font-weight:700}.primary{background:linear-gradient(110deg,#a5eee6,#f0d39a);color:#091425;border:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.tile{padding:18px;border:1px solid #405476;border-radius:14px;background:#0a1429}.tile h3{color:#f4dfb4;margin:0 0 8px}.tile p{margin:0;color:var(--muted)}
 .notice{border-left:3px solid var(--gold);padding:12px 16px;background:#f0ce8b12;border-radius:8px}footer{border-top:1px solid #ffffff22;padding:24px 0 38px;color:var(--muted);font-size:.9rem}
+
+/* AURION-HUD-001 — German locale visual parity */
+:root{--bg:#050b14;--panel:#0a1724;--line:#24516a;--text:#e5f5fa;--muted:#91aebb;--cyan:#69e4ef;--gold:#e5bd75}
+html{background:#030912!important}
+body{background-color:#030912!important;background-image:radial-gradient(ellipse at 50% 0%,#12344b 0,transparent 48%),radial-gradient(ellipse at 88% 40%,#0b2936 0,transparent 42%),linear-gradient(180deg,#06111d,#030912 74%,#07111b)!important;color:var(--text);font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif}
+body:before{opacity:.34;background-image:linear-gradient(180deg,#020a12aa,#020a12dd),linear-gradient(90deg,#56cfe20b 1px,transparent 1px),linear-gradient(#56cfe20b 1px,transparent 1px),url('../assets/aurion-visual-chronicle.svg');background-position:center,center,center,center top;background-size:100% 100%,44px 44px,44px 44px,min(100%,1600px) auto;background-repeat:no-repeat,repeat,repeat,no-repeat}
+body:after{opacity:.045!important;filter:none!important;animation:none!important}
+header{background:#050e19ed!important;border-bottom:1px solid #34718a!important;box-shadow:0 8px 32px #0009!important}
+.brand{font-family:Inter,"Segoe UI",sans-serif!important;color:#d9faff!important;text-shadow:0 0 18px #42c8e855!important;letter-spacing:.22em!important}
+.brand small{color:#77b7c7!important}
+.top:after{content:"SCIENTIFIC OPERATIONS  /  HUMAN-CONTROLLED  /  OPEN RESEARCH";font:700 .62rem ui-monospace,monospace;letter-spacing:.13em;color:#6da8b8;border-left:1px solid #28566a;padding-left:16px;margin-left:auto}
+.lang{border-radius:7px!important;border-color:#28576c!important;background:#091b29!important}
+.lang[aria-pressed=true]{color:var(--cyan)!important;border-color:var(--cyan)!important}
+.hero{border:1px solid #34758b!important;border-radius:14px!important;background-color:#071725!important;background-image:linear-gradient(90deg,#06111df7 0%,#071927e8 46%,#07192770 100%),url('../assets/aurion-galaxy.svg?v=aurion-hud-001')!important;background-position:center,right center!important;background-size:cover,cover!important;box-shadow:0 24px 70px #000b,inset 0 1px #b4f7ff18!important}
+.hero:before{border-color:#69e4ef55!important;box-shadow:0 0 0 22px #69e4ef0a,0 0 0 54px #69e4ef08!important}
+.hero:after{background:radial-gradient(circle,#fff7d6 0 1%,#e5bd75 2%,#57d6e9 8%,#17638a 19%,#0a2b48 35%,transparent 69%)!important;filter:drop-shadow(0 0 44px #39cce988)!important;opacity:.76!important}
+.eyebrow{font:700 .72rem ui-monospace,monospace!important;color:var(--cyan)!important;letter-spacing:.2em!important}
+.eyebrow:before{content:"◉  AURION / HUD-001     ";color:#8aaeb9}
+h1{font-family:Inter,"Segoe UI",sans-serif!important;font-weight:750!important;letter-spacing:-.045em!important;background:linear-gradient(100deg,#f1fdff,#7be8ef 42%,#e6c27f 82%,#f7edcf)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+h2{font-family:Inter,"Segoe UI",sans-serif!important;color:#c9f3f6!important}
+h2:before{content:"// ";font:700 .8em ui-monospace,monospace;color:#62d8e6}
+h3{font-family:Inter,"Segoe UI",sans-serif!important;color:#e3f7fa!important}
+.btn{border-radius:7px!important;background:linear-gradient(110deg,#8cebf0,#d9bd7d)!important;color:#07141b!important;font:750 .78rem ui-monospace,monospace!important}
+.btn.secondary{background:#081b29d9!important;color:#c8f4f7!important;border:1px solid #34768a!important}
+.notice{border:1px solid #8e7547!important;border-left:3px solid var(--gold)!important;border-radius:8px!important;background:linear-gradient(100deg,#d9b66d17,#47c6d40b)!important}
+.card,.artel-card,.step{border:1px solid #24536a!important;border-radius:11px!important;background:linear-gradient(145deg,#0d2231f5,#07131ff7 78%)!important;box-shadow:inset 0 1px #b7f5ff12,0 12px 30px #0006!important}
+.card h3,.artel-card h3{font-family:Inter,"Segoe UI",sans-serif!important;color:#dff8f9!important}
+.card p,.artel-card p,.muted{color:#93adb8!important}
+.num{font:700 .67rem ui-monospace,monospace!important;color:#e7c783!important}
+.vision-card{border-radius:11px!important;border-color:#34758b!important}
+.vision-card h3{font-family:Inter,"Segoe UI",sans-serif!important;color:#e5faff!important}
+.vision-card .sigil{font:700 .68rem ui-monospace,monospace!important;color:#8feaf0!important;border-color:#58cbd866!important}
+.artel-principle{border-radius:11px!important;border-color:#a17c49!important;background:linear-gradient(110deg,#d4ad6417,#42c5d40c)!important}
+.rule,footer{border-color:#24536a!important}
+a{color:#8de5ec}a:hover{color:#fff}
+@media(max-width:850px){.top:after{display:none}}
+@media(max-width:650px){.hero{border-radius:11px!important}.actions .btn{width:100%}}
+/* End AURION-HUD-001 */
+
 </style>
 </head>
 <body>
