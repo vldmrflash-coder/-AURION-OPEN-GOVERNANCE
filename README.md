@@ -286,3 +286,13 @@ Contributors retain rights in their own work. No automatic copyright assignment 
 - [Deutsch](docs/AURION_ARTEL_FREEDOM_OF_EXIT_001_DE.md)
 
 Questions are welcome; unclear terms can pause the affected work; disagreement and peaceful exit carry no penalty.
+
+
+## Efremov corpus — source preservation and publication rights
+
+- [Source Preservation, Rights & Release Gate 001 — English](docs/EFREMOV_CORPUS_SOURCE_PRESERVATION_RIGHTS_RELEASE_GATE_001.md)
+- [Сохранение источников, права и допуск к публикации 001 — русский](docs/EFREMOV_CORPUS_SOURCE_PRESERVATION_RIGHTS_RELEASE_GATE_001_RU.md)
+
+Defines item-level attribution and permission checks, release states R0–R5/HOLD, separate review for images and biblical editions, immutable source/derivative handling, and a human publication checklist. This is a governance proposal, not a legal opinion.
+
+- [306-item rights review register (CSV)](data/EFREMOV_306_RIGHTS_REVIEW_REGISTER_001.csv) — conservative initial states; full-text release remains on hold pending item-level review.
